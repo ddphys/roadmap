@@ -178,7 +178,6 @@ a{color:var(--accent)}
 .art .a-spr{stroke:var(--ink);stroke-width:1.3;fill:none;stroke-linejoin:round}
 .art .a-arr{stroke:var(--exam);stroke-width:2;fill:none}
 .art .a-arr2{stroke:var(--muted);stroke-width:1.5;fill:none}
-.art .a-ahd{fill:var(--muted)}
 .art .a-arc{stroke:var(--muted);stroke-width:1;fill:none}
 .art .a-cut{stroke:var(--b-W);stroke-width:2.2}
 .art .a-man{fill:none;stroke:var(--ink);stroke-width:1.6}
@@ -295,6 +294,14 @@ table.reg button.lnk{border:0;background:none;color:var(--accent);padding:0;curs
 .catpill{display:inline-block;font-size:11px;font-weight:600;line-height:1;padding:3px 6px;border-radius:999px;margin-right:6px;border:1px solid var(--line-strong);color:var(--muted)}
 .catpill.c1{background:var(--ink);color:var(--paper,#fff);border-color:transparent}
 </style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="art-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path fill="var(--muted)" d="M0,0L10,5L0,10z"/>
+    </marker>
+  </defs>
+</svg>
 
 <div class="app">
   <header class="toolbar">
@@ -4299,7 +4306,7 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     "горизонтальная сила на наклонной",
     "полная сила реакции опоры"
    ],
-   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"a-ahd\" d=\"M0,0L10,5L0,10z\"/></marker></defs><path class=\"a-h\" d=\"M20,96l-7,7M29,96l-7,7M38,96l-7,7M47,96l-7,7M56,96l-7,7M65,96l-7,7M74,96l-7,7M83,96l-7,7M92,96l-7,7M101,96l-7,7M110,96l-7,7M119,96l-7,7M128,96l-7,7M137,96l-7,7M146,96l-7,7M155,96l-7,7M164,96l-7,7M173,96l-7,7M182,96l-7,7M191,96l-7,7M200,96l-7,7M209,96l-7,7M218,96l-7,7\"/><path class=\"a-ln\" d=\"M16,96H220\"/><rect class=\"a-body\" x=\"80\" y=\"66\" width=\"60\" height=\"30\" rx=\"2\"/><path class=\"a-arr\" d=\"M140,74L196,40\" marker-end=\"url(#ah)\"/><text class=\"a-t\" x=\"198\" y=\"40\">F</text><path class=\"a-ln\" d=\"M140,74H176\" stroke-dasharray=\"3 3\"/><path class=\"a-arc\" d=\"M163,74A23,23 0 0 0 159,62\"/><text class=\"a-t s\" x=\"165\" y=\"70\">α</text><path class=\"a-arr2\" d=\"M110,66L110,34\" marker-end=\"url(#ah)\"/><text class=\"a-t\" x=\"114\" y=\"36\">N</text><path class=\"a-arr2\" d=\"M80,90L48,90\" marker-end=\"url(#ah)\"/><text class=\"a-t\" x=\"40\" y=\"84\">F<tspan baseline-shift=\"sub\" font-size=\"8\">тр</tspan></text><text class=\"a-t s\" x=\"84\" y=\"114\">N = mg − F·sin α</text></svg>"
+   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><path class=\"a-h\" d=\"M20,96l-7,7M29,96l-7,7M38,96l-7,7M47,96l-7,7M56,96l-7,7M65,96l-7,7M74,96l-7,7M83,96l-7,7M92,96l-7,7M101,96l-7,7M110,96l-7,7M119,96l-7,7M128,96l-7,7M137,96l-7,7M146,96l-7,7M155,96l-7,7M164,96l-7,7M173,96l-7,7M182,96l-7,7M191,96l-7,7M200,96l-7,7M209,96l-7,7M218,96l-7,7\"/><path class=\"a-ln\" d=\"M16,96H220\"/><rect class=\"a-body\" x=\"80\" y=\"66\" width=\"60\" height=\"30\" rx=\"2\"/><path class=\"a-arr\" d=\"M140,74L196,40\" marker-end=\"url(#art-arrow)\"/><text class=\"a-t\" x=\"198\" y=\"40\">F</text><path class=\"a-ln\" d=\"M140,74H176\" stroke-dasharray=\"3 3\"/><path class=\"a-arc\" d=\"M163,74A23,23 0 0 0 159,62\"/><text class=\"a-t s\" x=\"165\" y=\"70\">α</text><path class=\"a-arr2\" d=\"M110,66L110,34\" marker-end=\"url(#art-arrow)\"/><text class=\"a-t\" x=\"114\" y=\"36\">N</text><path class=\"a-arr2\" d=\"M80,90L48,90\" marker-end=\"url(#art-arrow)\"/><text class=\"a-t\" x=\"40\" y=\"84\">F<tspan baseline-shift=\"sub\" font-size=\"8\">тр</tspan></text><text class=\"a-t s\" x=\"84\" y=\"114\">N = mg − F·sin α</text></svg>"
   },
   {
    "id": "I",
@@ -4311,7 +4318,7 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     "вверх и вниз: путь, время",
     "график v(t)"
    ],
-   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"a-ahd\" d=\"M0,0L10,5L0,10z\"/></marker></defs><path class=\"a-fill\" d=\"M20,104H220V34Z\"/><path class=\"a-h\" d=\"M20,104l-7,7M29,104l-7,7M38,104l-7,7M47,104l-7,7M56,104l-7,7M65,104l-7,7M74,104l-7,7M83,104l-7,7M92,104l-7,7M101,104l-7,7M110,104l-7,7M119,104l-7,7M128,104l-7,7M137,104l-7,7M146,104l-7,7M155,104l-7,7M164,104l-7,7M173,104l-7,7M182,104l-7,7M191,104l-7,7M200,104l-7,7M209,104l-7,7M218,104l-7,7\"/><path class=\"a-ln\" d=\"M16,104H220\"/><g transform=\"translate(130,66.2) rotate(-19.3)\"><rect class=\"a-body\" x=\"-22\" y=\"-16\" width=\"44\" height=\"16\" rx=\"2\"/></g><path class=\"a-arr\" d=\"M156,51L190,39\" marker-end=\"url(#ah)\"/><text class=\"a-t\" x=\"190\" y=\"34\">v</text><path class=\"a-arr2\" d=\"M106,74L78,84\" marker-end=\"url(#ah)\"/><text class=\"a-t\" x=\"58\" y=\"82\">F<tspan baseline-shift=\"sub\" font-size=\"8\">тр</tspan></text><path class=\"a-arc\" d=\"M52,104A32,32 0 0 0 50,93\"/><text class=\"a-t s\" x=\"58\" y=\"100\">α</text><text class=\"a-t s\" x=\"112\" y=\"118\">вверх: a = g(sin α + μcos α)</text></svg>"
+   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><path class=\"a-fill\" d=\"M20,104H220V34Z\"/><path class=\"a-h\" d=\"M20,104l-7,7M29,104l-7,7M38,104l-7,7M47,104l-7,7M56,104l-7,7M65,104l-7,7M74,104l-7,7M83,104l-7,7M92,104l-7,7M101,104l-7,7M110,104l-7,7M119,104l-7,7M128,104l-7,7M137,104l-7,7M146,104l-7,7M155,104l-7,7M164,104l-7,7M173,104l-7,7M182,104l-7,7M191,104l-7,7M200,104l-7,7M209,104l-7,7M218,104l-7,7\"/><path class=\"a-ln\" d=\"M16,104H220\"/><g transform=\"translate(130,66.2) rotate(-19.3)\"><rect class=\"a-body\" x=\"-22\" y=\"-16\" width=\"44\" height=\"16\" rx=\"2\"/></g><path class=\"a-arr\" d=\"M156,51L190,39\" marker-end=\"url(#art-arrow)\"/><text class=\"a-t\" x=\"190\" y=\"34\">v</text><path class=\"a-arr2\" d=\"M106,74L78,84\" marker-end=\"url(#art-arrow)\"/><text class=\"a-t\" x=\"58\" y=\"82\">F<tspan baseline-shift=\"sub\" font-size=\"8\">тр</tspan></text><path class=\"a-arc\" d=\"M52,104A32,32 0 0 0 50,93\"/><text class=\"a-t s\" x=\"58\" y=\"100\">α</text><text class=\"a-t s\" x=\"112\" y=\"118\">вверх: a = g(sin α + μcos α)</text></svg>"
   },
   {
    "id": "C",
@@ -4324,7 +4331,7 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     "наклонная + висящий груз",
     "покой: границы массы"
    ],
-   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"a-ahd\" d=\"M0,0L10,5L0,10z\"/></marker></defs><path class=\"a-h\" d=\"M14,60l-7,7M23,60l-7,7M32,60l-7,7M41,60l-7,7M50,60l-7,7M59,60l-7,7M68,60l-7,7M77,60l-7,7M86,60l-7,7M95,60l-7,7M104,60l-7,7M113,60l-7,7M122,60l-7,7M131,60l-7,7M140,60l-7,7M149,60l-7,7M158,60l-7,7\"/><path class=\"a-ln\" d=\"M10,60H160\"/><path class=\"a-h\" d=\"M160,60l7,7M160,69l7,7M160,78l7,7M160,87l7,7M160,96l7,7M160,105l7,7M160,114l7,7\"/><path class=\"a-ln\" d=\"M160,56V116\"/><rect class=\"a-body\" x=\"64\" y=\"34\" width=\"50\" height=\"26\" rx=\"2\"/><path class=\"a-rope\" d=\"M114,47H168M177,56V82\"/><circle class=\"a-pul\" cx=\"168\" cy=\"56\" r=\"9\"/><circle class=\"a-ax\" cx=\"168\" cy=\"56\" r=\"2\"/><rect class=\"a-body\" x=\"168\" y=\"82\" width=\"18\" height=\"24\" rx=\"2\"/><path class=\"a-arr2\" d=\"M64,28L30,28\" marker-end=\"url(#ah)\"/><text class=\"a-t\" x=\"36\" y=\"22\">a</text><path class=\"a-arr2\" d=\"M198,86L198,112\" marker-end=\"url(#ah)\"/><text class=\"a-t\" x=\"203\" y=\"106\">a</text><text class=\"a-t s\" x=\"14\" y=\"82\">одна нить: одно T, одно a</text></svg>"
+   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><path class=\"a-h\" d=\"M14,60l-7,7M23,60l-7,7M32,60l-7,7M41,60l-7,7M50,60l-7,7M59,60l-7,7M68,60l-7,7M77,60l-7,7M86,60l-7,7M95,60l-7,7M104,60l-7,7M113,60l-7,7M122,60l-7,7M131,60l-7,7M140,60l-7,7M149,60l-7,7M158,60l-7,7\"/><path class=\"a-ln\" d=\"M10,60H160\"/><path class=\"a-h\" d=\"M160,60l7,7M160,69l7,7M160,78l7,7M160,87l7,7M160,96l7,7M160,105l7,7M160,114l7,7\"/><path class=\"a-ln\" d=\"M160,56V116\"/><rect class=\"a-body\" x=\"64\" y=\"34\" width=\"50\" height=\"26\" rx=\"2\"/><path class=\"a-rope\" d=\"M114,47H168M177,56V82\"/><circle class=\"a-pul\" cx=\"168\" cy=\"56\" r=\"9\"/><circle class=\"a-ax\" cx=\"168\" cy=\"56\" r=\"2\"/><rect class=\"a-body\" x=\"168\" y=\"82\" width=\"18\" height=\"24\" rx=\"2\"/><path class=\"a-arr2\" d=\"M64,28L30,28\" marker-end=\"url(#art-arrow)\"/><text class=\"a-t\" x=\"36\" y=\"22\">a</text><path class=\"a-arr2\" d=\"M198,86L198,112\" marker-end=\"url(#art-arrow)\"/><text class=\"a-t\" x=\"203\" y=\"106\">a</text><text class=\"a-t s\" x=\"14\" y=\"82\">одна нить: одно T, одно a</text></svg>"
   },
   {
    "id": "S",
@@ -4336,7 +4343,7 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     "пружина на наклонной",
     "пружина и трение покоя"
    ],
-   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"a-ahd\" d=\"M0,0L10,5L0,10z\"/></marker></defs><path class=\"a-h\" d=\"M14,38l-7,7M23,38l-7,7M32,38l-7,7M41,38l-7,7M50,38l-7,7M59,38l-7,7M68,38l-7,7M77,38l-7,7M86,38l-7,7M95,38l-7,7M104,38l-7,7M113,38l-7,7M122,38l-7,7M131,38l-7,7\"/><path class=\"a-ln\" d=\"M10,38H140\"/><path class=\"a-h\" d=\"M140,38l7,7M140,47l7,7M140,56l7,7M140,65l7,7M140,74l7,7M140,83l7,7M140,92l7,7M140,101l7,7M140,110l7,7\"/><path class=\"a-ln\" d=\"M140,34V116\"/><rect class=\"a-body\" x=\"56\" y=\"16\" width=\"46\" height=\"22\" rx=\"2\"/><path class=\"a-rope\" d=\"M102,27H148M157,36V50\"/><circle class=\"a-pul\" cx=\"148\" cy=\"36\" r=\"9\"/><circle class=\"a-ax\" cx=\"148\" cy=\"36\" r=\"2\"/><rect class=\"a-body\" x=\"148\" y=\"50\" width=\"18\" height=\"16\" rx=\"2\"/><path class=\"a-spr\" d=\"M157,66l6,3l-12,5l12,5l-12,5l12,5l-6,3\"/><rect class=\"a-body\" x=\"148\" y=\"92\" width=\"18\" height=\"16\" rx=\"2\"/><text class=\"a-t\" x=\"176\" y=\"84\">kx</text><text class=\"a-t s\" x=\"20\" y=\"66\">длина постоянна:</text><text class=\"a-t s\" x=\"20\" y=\"80\">у всех одно a</text></svg>"
+   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><path class=\"a-h\" d=\"M14,38l-7,7M23,38l-7,7M32,38l-7,7M41,38l-7,7M50,38l-7,7M59,38l-7,7M68,38l-7,7M77,38l-7,7M86,38l-7,7M95,38l-7,7M104,38l-7,7M113,38l-7,7M122,38l-7,7M131,38l-7,7\"/><path class=\"a-ln\" d=\"M10,38H140\"/><path class=\"a-h\" d=\"M140,38l7,7M140,47l7,7M140,56l7,7M140,65l7,7M140,74l7,7M140,83l7,7M140,92l7,7M140,101l7,7M140,110l7,7\"/><path class=\"a-ln\" d=\"M140,34V116\"/><rect class=\"a-body\" x=\"56\" y=\"16\" width=\"46\" height=\"22\" rx=\"2\"/><path class=\"a-rope\" d=\"M102,27H148M157,36V50\"/><circle class=\"a-pul\" cx=\"148\" cy=\"36\" r=\"9\"/><circle class=\"a-ax\" cx=\"148\" cy=\"36\" r=\"2\"/><rect class=\"a-body\" x=\"148\" y=\"50\" width=\"18\" height=\"16\" rx=\"2\"/><path class=\"a-spr\" d=\"M157,66l6,3l-12,5l12,5l-12,5l12,5l-6,3\"/><rect class=\"a-body\" x=\"148\" y=\"92\" width=\"18\" height=\"16\" rx=\"2\"/><text class=\"a-t\" x=\"176\" y=\"84\">kx</text><text class=\"a-t s\" x=\"20\" y=\"66\">длина постоянна:</text><text class=\"a-t s\" x=\"20\" y=\"80\">у всех одно a</text></svg>"
   },
   {
    "id": "B",
@@ -4349,7 +4356,7 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     "соскальзывание за время t",
     "блок на стене"
    ],
-   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"a-ahd\" d=\"M0,0L10,5L0,10z\"/></marker></defs><path class=\"a-h\" d=\"M16,98l-7,7M25,98l-7,7M34,98l-7,7M43,98l-7,7M52,98l-7,7M61,98l-7,7M70,98l-7,7M79,98l-7,7M88,98l-7,7M97,98l-7,7M106,98l-7,7M115,98l-7,7M124,98l-7,7M133,98l-7,7M142,98l-7,7M151,98l-7,7M160,98l-7,7M169,98l-7,7M178,98l-7,7M187,98l-7,7M196,98l-7,7M205,98l-7,7M214,98l-7,7M223,98l-7,7\"/><path class=\"a-ln\" d=\"M12,98H226\"/><rect class=\"a-fill2\" x=\"36\" y=\"84\" width=\"160\" height=\"14\" rx=\"2\"/><rect class=\"a-body\" x=\"112\" y=\"62\" width=\"38\" height=\"22\" rx=\"2\"/><path class=\"a-arr\" d=\"M196,91L230,91\" marker-end=\"url(#ah)\"/><text class=\"a-t\" x=\"222\" y=\"84\">F</text><path class=\"a-arr2\" d=\"M116,52L136,52\" marker-end=\"url(#ah)\"/><text class=\"a-t s\" x=\"140\" y=\"56\">a₁ ≤ μg</text><path class=\"a-arr2\" d=\"M40,74L80,74\" marker-end=\"url(#ah)\"/><text class=\"a-t s\" x=\"44\" y=\"68\">a₂</text><text class=\"a-t s\" x=\"36\" y=\"116\">как одно целое или проскальзывание?</text></svg>"
+   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><path class=\"a-h\" d=\"M16,98l-7,7M25,98l-7,7M34,98l-7,7M43,98l-7,7M52,98l-7,7M61,98l-7,7M70,98l-7,7M79,98l-7,7M88,98l-7,7M97,98l-7,7M106,98l-7,7M115,98l-7,7M124,98l-7,7M133,98l-7,7M142,98l-7,7M151,98l-7,7M160,98l-7,7M169,98l-7,7M178,98l-7,7M187,98l-7,7M196,98l-7,7M205,98l-7,7M214,98l-7,7M223,98l-7,7\"/><path class=\"a-ln\" d=\"M12,98H226\"/><rect class=\"a-fill2\" x=\"36\" y=\"84\" width=\"160\" height=\"14\" rx=\"2\"/><rect class=\"a-body\" x=\"112\" y=\"62\" width=\"38\" height=\"22\" rx=\"2\"/><path class=\"a-arr\" d=\"M196,91L230,91\" marker-end=\"url(#art-arrow)\"/><text class=\"a-t\" x=\"222\" y=\"84\">F</text><path class=\"a-arr2\" d=\"M116,52L136,52\" marker-end=\"url(#art-arrow)\"/><text class=\"a-t s\" x=\"140\" y=\"56\">a₁ ≤ μg</text><path class=\"a-arr2\" d=\"M40,74L80,74\" marker-end=\"url(#art-arrow)\"/><text class=\"a-t s\" x=\"44\" y=\"68\">a₂</text><text class=\"a-t s\" x=\"36\" y=\"116\">как одно целое или проскальзывание?</text></svg>"
   },
   {
    "id": "W",
@@ -4360,7 +4367,7 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     "тело покоится на ускоряющемся клине",
     "брусок равномерно скользит по клину"
    ],
-   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"a-ahd\" d=\"M0,0L10,5L0,10z\"/></marker></defs><path class=\"a-h\" d=\"M16,100l-7,7M25,100l-7,7M34,100l-7,7M43,100l-7,7M52,100l-7,7M61,100l-7,7M70,100l-7,7M79,100l-7,7M88,100l-7,7M97,100l-7,7M106,100l-7,7M115,100l-7,7M124,100l-7,7M133,100l-7,7M142,100l-7,7M151,100l-7,7M160,100l-7,7M169,100l-7,7M178,100l-7,7M187,100l-7,7M196,100l-7,7M205,100l-7,7M214,100l-7,7M223,100l-7,7\"/><path class=\"a-ln\" d=\"M12,100H226\"/><path class=\"a-fill\" d=\"M40,100H172V36Z\"/><g transform=\"translate(118,62.4) rotate(-25.9)\"><rect class=\"a-body\" x=\"-15\" y=\"-15\" width=\"30\" height=\"15\" rx=\"2\"/></g><path class=\"a-arr\" d=\"M178,82L224,82\" marker-end=\"url(#ah)\"/><text class=\"a-t\" x=\"214\" y=\"76\">a</text><path class=\"a-arc\" d=\"M70,100A30,30 0 0 0 67,87\"/><text class=\"a-t s\" x=\"76\" y=\"96\">α</text><text class=\"a-t s\" x=\"20\" y=\"20\">ускорение тела = ускорению клина</text></svg>"
+   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><path class=\"a-h\" d=\"M16,100l-7,7M25,100l-7,7M34,100l-7,7M43,100l-7,7M52,100l-7,7M61,100l-7,7M70,100l-7,7M79,100l-7,7M88,100l-7,7M97,100l-7,7M106,100l-7,7M115,100l-7,7M124,100l-7,7M133,100l-7,7M142,100l-7,7M151,100l-7,7M160,100l-7,7M169,100l-7,7M178,100l-7,7M187,100l-7,7M196,100l-7,7M205,100l-7,7M214,100l-7,7M223,100l-7,7\"/><path class=\"a-ln\" d=\"M12,100H226\"/><path class=\"a-fill\" d=\"M40,100H172V36Z\"/><g transform=\"translate(118,62.4) rotate(-25.9)\"><rect class=\"a-body\" x=\"-15\" y=\"-15\" width=\"30\" height=\"15\" rx=\"2\"/></g><path class=\"a-arr\" d=\"M178,82L224,82\" marker-end=\"url(#art-arrow)\"/><text class=\"a-t\" x=\"214\" y=\"76\">a</text><path class=\"a-arc\" d=\"M70,100A30,30 0 0 0 67,87\"/><text class=\"a-t s\" x=\"76\" y=\"96\">α</text><text class=\"a-t s\" x=\"20\" y=\"20\">ускорение тела = ускорению клина</text></svg>"
   },
   {
    "id": "P",
@@ -4373,7 +4380,7 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     "двойная машина Атвуда",
     "каскады блоков"
    ],
-   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"a-ahd\" d=\"M0,0L10,5L0,10z\"/></marker></defs><path class=\"a-h\" d=\"M40,12l7,7M49,12l7,7M58,12l7,7M67,12l7,7M76,12l7,7M85,12l7,7M94,12l7,7M103,12l7,7M112,12l7,7M121,12l7,7M130,12l7,7M139,12l7,7M148,12l7,7M157,12l7,7M166,12l7,7M175,12l7,7M184,12l7,7M193,12l7,7M202,12l7,7\"/><path class=\"a-ln\" d=\"M36,12H210\"/><path class=\"a-rope\" d=\"M168,12V23\"/><circle class=\"a-pul\" cx=\"168\" cy=\"32\" r=\"9\"/><circle class=\"a-ax\" cx=\"168\" cy=\"32\" r=\"2\"/><path class=\"a-rope\" d=\"M141,12V82M159,82V32M177,32V66\"/><circle class=\"a-pul\" cx=\"150\" cy=\"82\" r=\"9\"/><circle class=\"a-ax\" cx=\"150\" cy=\"82\" r=\"2\"/><path class=\"a-rope\" d=\"M150,84V96\"/><rect class=\"a-body\" x=\"138\" y=\"96\" width=\"24\" height=\"18\" rx=\"2\"/><rect class=\"a-body\" x=\"169\" y=\"66\" width=\"16\" height=\"20\" rx=\"2\"/><text class=\"a-t\" x=\"110\" y=\"108\">M</text><text class=\"a-t\" x=\"190\" y=\"80\">m</text><text class=\"a-t\" x=\"20\" y=\"44\">aₘ = 2a</text><text class=\"a-t s\" x=\"20\" y=\"60\">на блок: 2T</text></svg>"
+   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><path class=\"a-h\" d=\"M40,12l7,7M49,12l7,7M58,12l7,7M67,12l7,7M76,12l7,7M85,12l7,7M94,12l7,7M103,12l7,7M112,12l7,7M121,12l7,7M130,12l7,7M139,12l7,7M148,12l7,7M157,12l7,7M166,12l7,7M175,12l7,7M184,12l7,7M193,12l7,7M202,12l7,7\"/><path class=\"a-ln\" d=\"M36,12H210\"/><path class=\"a-rope\" d=\"M168,12V23\"/><circle class=\"a-pul\" cx=\"168\" cy=\"32\" r=\"9\"/><circle class=\"a-ax\" cx=\"168\" cy=\"32\" r=\"2\"/><path class=\"a-rope\" d=\"M141,12V82M159,82V32M177,32V66\"/><circle class=\"a-pul\" cx=\"150\" cy=\"82\" r=\"9\"/><circle class=\"a-ax\" cx=\"150\" cy=\"82\" r=\"2\"/><path class=\"a-rope\" d=\"M150,84V96\"/><rect class=\"a-body\" x=\"138\" y=\"96\" width=\"24\" height=\"18\" rx=\"2\"/><rect class=\"a-body\" x=\"169\" y=\"66\" width=\"16\" height=\"20\" rx=\"2\"/><text class=\"a-t\" x=\"110\" y=\"108\">M</text><text class=\"a-t\" x=\"190\" y=\"80\">m</text><text class=\"a-t\" x=\"20\" y=\"44\">aₘ = 2a</text><text class=\"a-t s\" x=\"20\" y=\"60\">на блок: 2T</text></svg>"
   },
   {
    "id": "M",
@@ -4384,7 +4391,7 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     "пружина + нить",
     "стержень + сжатая пружина"
    ],
-   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"a-ahd\" d=\"M0,0L10,5L0,10z\"/></marker></defs><path class=\"a-h\" d=\"M70,12l7,7M79,12l7,7M88,12l7,7M97,12l7,7M106,12l7,7M115,12l7,7M124,12l7,7M133,12l7,7M142,12l7,7M151,12l7,7M160,12l7,7M169,12l7,7\"/><path class=\"a-ln\" d=\"M66,12H170\"/><path class=\"a-spr\" d=\"M120,12v6l7,3l-14,5l14,5l-14,5l14,5l-7,3v6\"/><rect class=\"a-body\" x=\"106\" y=\"50\" width=\"28\" height=\"18\" rx=\"2\"/><path class=\"a-rope\" d=\"M120,68V90\"/><path class=\"a-cut\" d=\"M113,74l14,10M127,74l-14,10\"/><rect class=\"a-body\" x=\"110\" y=\"90\" width=\"20\" height=\"16\" rx=\"2\"/><text class=\"a-t\" x=\"140\" y=\"62\">m₁</text><text class=\"a-t\" x=\"136\" y=\"102\">m₂</text><text class=\"a-t s\" x=\"14\" y=\"40\">в первый момент</text><text class=\"a-t s\" x=\"14\" y=\"54\">пружина тянет</text><text class=\"a-t s\" x=\"14\" y=\"68\">как раньше</text></svg>"
+   "art": "<svg class=\"art\" viewBox=\"0 0 240 120\" role=\"img\" aria-hidden=\"true\"><path class=\"a-h\" d=\"M70,12l7,7M79,12l7,7M88,12l7,7M97,12l7,7M106,12l7,7M115,12l7,7M124,12l7,7M133,12l7,7M142,12l7,7M151,12l7,7M160,12l7,7M169,12l7,7\"/><path class=\"a-ln\" d=\"M66,12H170\"/><path class=\"a-spr\" d=\"M120,12v6l7,3l-14,5l14,5l-14,5l14,5l-7,3v6\"/><rect class=\"a-body\" x=\"106\" y=\"50\" width=\"28\" height=\"18\" rx=\"2\"/><path class=\"a-rope\" d=\"M120,68V90\"/><path class=\"a-cut\" d=\"M113,74l14,10M127,74l-14,10\"/><rect class=\"a-body\" x=\"110\" y=\"90\" width=\"20\" height=\"16\" rx=\"2\"/><text class=\"a-t\" x=\"140\" y=\"62\">m₁</text><text class=\"a-t\" x=\"136\" y=\"102\">m₂</text><text class=\"a-t s\" x=\"14\" y=\"40\">в первый момент</text><text class=\"a-t s\" x=\"14\" y=\"54\">пружина тянет</text><text class=\"a-t s\" x=\"14\" y=\"68\">как раньше</text></svg>"
   }
  ],
  "nodes": [
@@ -6627,7 +6634,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
    "src": "",
    "labels": [],
    "url": "https://3.shkolkovo.online/catalog/10463/78751",
-   "fig": "fig/78751.png",
    "excluded": "Олимпиада «Физтех», 2018, 9 класс (найдено поиском).",
    "foundExcl": true,
    "text": "На гладкой горизонтальной поверхности расположена доска массой 3m, на которой лежит брусок массой m. Коэффициент трения между бруском и доской μ. Какую минимальную горизонтальную силу F надо приложить к доске, чтобы относительно неё начал двигаться брусок? Обоснуйте применимость законов, используемых для решения задачи.",
@@ -6751,7 +6757,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
    "src": "",
    "labels": [],
    "url": "https://3.shkolkovo.online/catalog/10463/52211",
-   "fig": "fig/52211.png",
    "excluded": "Олимпиада «Физтех», 2015, 10–11 класс (найдено поиском).",
    "foundExcl": true,
    "text": "На гладкой горизонтальной поверхности стола находится доска массой 5 кг. На доске находится брусок массой 0,2 кг. Коэффициент трения между бруском и доской равен 0,25. К бруску прикладывают горизонтальную силу 0,7 Н. Найдите ускорение доски. Какие законы Вы используете для решения задачи? Обоснуйте их применение.",
@@ -7004,7 +7009,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
    "src": "",
    "labels": [],
    "url": "https://3.shkolkovo.online/catalog/10463/52213",
-   "fig": "fig/52213.png",
    "excluded": "Вступительный экзамен МФТИ, 2001 (найдено поиском).",
    "foundExcl": true,
    "text": "Систему из доски массой m, бруска массой 5m и груза массой 3m удерживают в покое (см. рисунок). Затем систему отпускают, и доска движется по горизонтальной поверхности стола, а брусок движется по доске. Через время t = 1,4 с брусок достигает края доски, а доска ещё не доходит до блока. Коэффициент трения скольжения бруска о доску μ₁ = 0,1, а доски о стол μ₂ = 0,3. 1) Определить ускорение бруска относительно стола при движении бруска по доске. 2) На каком расстоянии от края доски находился брусок до начала движения? Массу нити, блока и трение в оси блока не учитывать.",
@@ -7054,7 +7058,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10463/25393",
-   "fig": "fig/25393.png",
    "excluded": "Вступительный экзамен вуза: МФТИ, 2001. Убрано по решению преподавателя.",
    "text": "Систему из груза массой m, бруска массой 2m и доски массой 3m удерживают в покое (рис.). Брусок находится на расстоянии S = 49 см от края доски. Систему отпускают и брусок движется по доске, а доска – по горизонтальной поверхности стола. Коэффициент трения скольжения между бруском и доской μ₁ = 0,35, а между доской и столом μ₂ = 0,10. 1) Определить ускорение бруска относительно стола при движении бруска по доске. 2) Через какое время брусок достигнет края доски? Считать, что за время опыта доска не достигает блока. Массу нити, блока и трение в оси блока не учитывать.",
    "cat": 3
@@ -7284,7 +7287,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10463/19210",
-   "fig": "fig/19210.png",
    "excluded": "Олимпиадный источник: Всеросс., 2017, МЭ, 10.",
    "cat": 3
   },
@@ -7381,7 +7383,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
    "src": "",
    "labels": [],
    "url": "https://3.shkolkovo.online/catalog/10463/19211",
-   "fig": "fig/19211.png",
    "excluded": "Вступительный экзамен МФТИ, 1998 (найдено поиском).",
    "foundExcl": true,
    "text": "Человеку массой m требуется подтянуть к стене ящик массой M = 3m с помощью каната, перекинутого через блок. Если человек стоит на горизонтальном полу, то для достижения цели ему нужно тянуть канат с минимальной силой F₁ = 600 Н (см. рисунок). С какой минимальной силой F₂ придётся тянуть этому человеку канат, если он упрётся в ящик ногами? Части каната, не соприкасающиеся с блоком, горизонтальны. Массами блока и каната пренебречь. Какие законы Вы используете для решения задачи? Обоснуйте их применение.",
@@ -7642,7 +7643,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10463/205135",
-   "fig": "fig/205135.png",
    "excluded": "Вступительный экзамен вуза: МФТИ 1995. Убрано по решению преподавателя.",
    "text": "Шары с массами m₁, m₂ и m₃ подвешены к потолку с помощью двух невесомых пружин и лёгкой нити (см. рисунок). Система покоится. 1) Определить силу натяжения нити. 2) Определить ускорение (направление и модуль) шара массой m₁ сразу после пережигания нити",
    "cat": 3
@@ -7654,7 +7654,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
    "src": "",
    "labels": [],
    "url": "https://3.shkolkovo.online/catalog/10464/126094",
-   "fig": "fig/126094.png",
    "excluded": "Вступительный экзамен МФТИ, 1995 (найдено поиском).",
    "foundExcl": true,
    "text": "Призма находится на горизонтальной поверхности шероховатого стола (см. рисунок). На поверхность призмы, наклонённую под углом α к горизонту, положили брусок массой m и отпустили. Он стал соскальзывать, а призма осталась в покое. Коэффициент трения скольжения между бруском и призмой равен μ. Найти силу трения между призмой и столом. Обоснуйте применимость законов, используемых для решения задачи.",
@@ -7667,7 +7666,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
    "src": "",
    "labels": [],
    "url": "https://3.shkolkovo.online/catalog/10464/86862",
-   "fig": "fig/86862.png",
    "excluded": "Вступительный экзамен МФТИ, 1995 (найдено поиском).",
    "foundExcl": true,
    "text": "Призма находится на горизонтальной поверхности шероховатого стола (см. рисунок). На поверхность призмы, наклонённую под углом α = 30° к горизонту, положили брусок массой m = 5 кг и отпустили. Он стал соскальзывать, а призма осталась в покое. Коэффициент трения скольжения между бруском и призмой равен μ = 0,1. Найти силу трения между призмой и столом. Какие физические законы Вы использовали при решении задачи? Обоснуйте их применение в данном случае.",
@@ -7840,7 +7838,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
    "src": "",
    "labels": [],
    "url": "https://3.shkolkovo.online/catalog/10464/84096",
-   "fig": "fig/84096.png",
    "excluded": "Вступительный экзамен МФТИ, 1995 (найдено поиском).",
    "foundExcl": true,
    "text": "На гладкий клин, расположенный на гладком столе, положили шайбу массой m = 0,1 кг и начали действовать на неё с горизонтальной силой F = 5 Н (см. рисунок). Клин упирается в гладкую стенку. Найдите силу, с которой клин давит на боковую стенку при движении шайбы вверх, если угол наклона клина равен α = 30°. Сделайте рисунок с указанием сил, действующих на шайбу и клин, укажите искомую силу давления на боковую стенку. Какие законы Вы использовали для описания движения? Обоснуйте их применение к данному случаю.",
@@ -7997,7 +7994,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
    "src": "",
    "labels": [],
    "url": "https://3.shkolkovo.online/catalog/10464/19212",
-   "fig": "fig/19212.png",
    "excluded": "Всероссийская олимпиада, 2019, школьный этап (найдено поиском).",
    "foundExcl": true,
    "text": "Два одинаковых маленьких бруска массами m = 0,6 кг каждый соединили друг с другом лёгкой пружиной жёсткостью k = 80 Н/м и положили на наклонную плоскость, образующую угол α = 30° с горизонтом так, как показано на рисунке. Коэффициент трения между брусками и плоскостью равен μ = 0,8. При какой максимальной деформации Δx пружины эта система может находиться в покое? Считайте, что g = 10 м/с². Какие законы Вы используете для решения задачи? Обоснуйте их применение.",
@@ -8222,7 +8218,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10464/25407",
-   "fig": "fig/25407.png",
    "excluded": "Олимпиадный источник: «Физтех», 2017, 10.",
    "cat": 3
   },
@@ -8238,7 +8233,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10464/27621",
-   "fig": "fig/27621.png",
    "excluded": "Вступительный экзамен вуза: МФТИ, 2004. Убрано по решению преподавателя.",
    "text": "Бруски с массами m и 2m связаны лёгкой нитью, перекинутой через блок, и находятся на наклонной и горизонтальной поверхностях призмы (см. рисунок). Угол наклона к горизонту одной из поверхностей призмы равен α (sin α = 3/5). Коэффициент трения скольжения бруска о горизонтальную поверхность μ = 1/6, а о наклонную поверхность – 2μ. При перемещении призмы с некоторым минимальным горизонтальным ускорением a брусок с массой 2m начинает скользить по призме влево при натянутой нити. Найти отношение a/g, где g – ускорение свободного падения. Трением в оси блока пренебречь. Какие законы Вы используете для решения задачи? Обоснуйте их применение.",
    "cat": 3
@@ -8255,7 +8249,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10464/52214",
-   "fig": "fig/52214.png",
    "excluded": "Вступительный экзамен вуза: МФТИ, 1998. Убрано по решению преподавателя.",
    "text": "Человек массой m, упираясь ногами в ящик массой M, подтягивает его с помощью каната, перекинутого через блок, по наклонной плоскости с углом наклона α (см. рисунок). С какой минимальной силой надо тянуть канат человеку, чтобы подтянуть ящик к блоку? Коэффициент трения скольжения между ящиком и наклонной плоскостью равен k. Части каната, не соприкасающиеся с блоком, параллельны наклонной плоскости. Массами блока и каната пренебречь",
    "cat": 3
@@ -8272,7 +8265,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10464/25408",
-   "fig": "fig/25408.png",
    "excluded": "Вступительный экзамен вуза: МФТИ, 2001. Убрано по решению преподавателя.",
    "text": "Ящик с шайбой удерживают в покое на наклонной плоскости с углом наклона к горизонту α = 30° (см. рисунок). Ящик и шайбу одновременно отпускают, и ящик начинает скользить по наклонной плоскости, а шайба — по дну ящика. Через время t = 1 с шайба ударяется о нижнюю стенку ящика. Коэффициент трения скольжения между шайбой и ящиком μ₁ = 0,23, а между ящиком и наклонной плоскостью μ₂ = 0,27. Масса ящика вдвое больше массы шайбы. 1) Определить ускорение шайбы относительно наклонной плоскости при скольжении шайбы по ящику. 2) На каком расстоянии L от нижней стенки ящика находилась шайба до начала движения?",
    "cat": 3
@@ -8305,7 +8297,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10464/146324",
-   "fig": "fig/146324.png",
    "excluded": "Олимпиадный источник: Ломоносов 2005.",
    "cat": 3
   },
@@ -8321,7 +8312,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10464/146325",
-   "fig": "fig/146325.png",
    "excluded": "Вступительный экзамен вуза: ДВИ МГУ 2007. Убрано по решению преподавателя.",
    "text": "На гладком горизонтальном полу находится прямоугольный клин, упираясь торцом в неподвижную вертикальную стенку (см. рис.). По наклонной грани клина соскальзывает без трения брусок массой m = 0,1 кг. С какой силой клин давит на стенку, если ускорение бруска a = 6 м/с²? Сделайте рисунок с указанием сил, действующих на тела. Какие законы Вы используете для решения задачи? Обоснуйте их применение.",
    "cat": 3
@@ -8338,7 +8328,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10464/146328",
-   "fig": "fig/146328.png",
    "excluded": "Вступительный экзамен вуза: МФТИ, 2004. Убрано по решению преподавателя.",
    "text": "Грузы с массами m и 2m связаны лёгкой нитью, перекинутой через блок, и находятся на наклонённых под углами α (sin α = 4/5) и β = 90° − α к горизонту поверхностях горки (см. рисунок). Поверхность BD гладкая, коэффициент трения скольжения груза о поверхность AB равен μ = 1/3. С каким минимальным горизонтальным ускорением a надо двигать горку, чтобы груз массой 2m поднимался вверх по поверхности BD? Трением в оси блока пренебречь. Какие законы Вы используете для решения задачи? Обоснуйте их применение.",
    "cat": 3
@@ -8355,7 +8344,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10464/146330",
-   "fig": "fig/146330.png",
    "excluded": "Вступительный экзамен вуза: МФТИ, 2002. Убрано по решению преподавателя.",
    "text": "Брусок массой m = 0,5 кг соединён с толстой однородной верёвкой массой 3m лёгкой нитью, перекинутой через блок (см. рисунок). Коэффициент трения скольжения между бруском и наклонной плоскостью μ = 0,4. Угол наклона плоскости к горизонту β = 30°. 1) Найти ускорение верёвки. 2) Найти силу натяжения верёвки в точке B, для которой BD = AD/6. Массой блока и трением в его оси пренебречь. Сделайте рисунок с указанием сил, действующих на тела. Какие законы Вы используете для решения задачи? Обоснуйте их применение.",
    "cat": 3
@@ -8372,7 +8360,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10464/146331",
-   "fig": "fig/146331.png",
    "excluded": "Вступительный экзамен вуза: МФТИ, 1998. Убрано по решению преподавателя.",
    "text": "К концам троса, перекинутого через блок, привязаны бруски с массами m и M = 4m, находящиеся на гладкой наклонной плоскости с углом наклона α = 30° (см. рисунок). При каком минимальном значении коэффициента трения k между брусками они будут покоиться? Какие законы Вы используете для решения задачи? Обоснуйте их применение.",
    "cat": 3
@@ -8499,7 +8486,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10465/47217",
-   "fig": "fig/47217.png",
    "excluded": "Олимпиадный источник: Физтех, 2018, 9.",
    "cat": 3
   },
@@ -8515,7 +8501,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10465/147387",
-   "fig": "fig/147387.png",
    "excluded": "Олимпиадный источник: Физтех, 2018, 9.",
    "cat": 3
   },
@@ -8568,7 +8553,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10465/53848",
-   "fig": "fig/53848.png",
    "excluded": "Олимпиадный источник: Физтех, 2019, 9.",
    "cat": 3
   },
@@ -8673,7 +8657,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10465/23085",
-   "fig": "fig/23085.png",
    "excluded": "Вступительный экзамен вуза: ДВИ МГУ 2018. Убрано по решению преподавателя.",
    "text": "Брусок массой M = 2 кг располагается на неподвижной наклонной плоскости, образующей с горизонтом угол α = 30°. К бруску привязана нить, перекинутая через два идеальных блока: неподвижный 1 и подвижный 2 (см. рис). Отрезки нити, идущие к подвижному блоку 2 вертикальны, а отрезок нити от бруска до неподвижного блока 1 параллелен наклонной плоскости. К оси подвижного блока подвешен груз, масса m которого неизвестна. Когда систему предоставили самой себе, груз начал двигаться вниз с ускорением a = 0,5 м/с². Какова масса груза m? Коэффициент трения между бруском и наклонной плоскостью μ = 0,2. Нить считайте невесомой и нерастяжимой, трением в оси блоков пренебрегите. Ускорение свободного падения примите равным g = 10 м/с². Какие законы Вы используете для решения задачи? Обоснуйте их применение.",
    "cat": 3
@@ -8685,7 +8668,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
    "src": "",
    "labels": [],
    "url": "https://3.shkolkovo.online/catalog/10465/47220",
-   "fig": "fig/47220.png",
    "excluded": "ДВИ МГУ, 2011–2017 (сборник физфака МГУ, найдено поиском).",
    "foundExcl": true,
    "text": "На гранях закрепленной призмы находятся два груза массами m₁ = 2 кг и m₂ = 1 кг, соединенные друг с другом и неподвижной опорой невесомыми и нерастяжимыми нитями через систему невесомых блоков (см. рис.). Правая грань призмы гладкая, левая – шероховатая с коэффициентом трения μ = 0,6. Тело массой m₁ начинает соскальзывать вниз. Определите модуль ускорения левого груза a₁. Углы при основании призмы α = 60°, β = 30°. Ускорение свободного падения примите равным g = 10 м/с². Какие законы Вы использовали для описания движения тел? Обоснуйте их применимость к данному случаю.",
@@ -8698,7 +8680,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
    "src": "",
    "labels": [],
    "url": "https://3.shkolkovo.online/catalog/10465/168380",
-   "fig": "fig/168380.png",
    "excluded": "ДВИ МГУ, 2011–2017 (вариант задачи из сборника физфака МГУ, найдено поиском).",
    "foundExcl": true,
    "text": "На гранях закрепленной призмы находятся два груза массами m₁ и m₂, соединенные друг с другом и неподвижной опорой невесомыми и нерастяжимыми нитями через систему невесомых блоков (см. рис.). Правая грань призмы гладкая, левая – шероховатая с коэффициентом трения μ = 0,6. Тело массой m₁ начинает соскальзывать вниз. Определите отношение масс грузов m₁ к m₂, если модуль ускорения левого груза a₁ = 0,2 м/с². Углы при основании призмы α = 60°, β = 30°. Ускорение свободного падения примите равным g = 10 Н/кг. Какие законы Вы использовали для описания движения тел? Обоснуйте их применимость к данному случаю.",
@@ -8727,7 +8708,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10465/53845",
-   "fig": "fig/53845.png",
    "excluded": "Олимпиадный источник: Всеросс., 2018, МЭ, 10.",
    "cat": 3
   },
@@ -8764,7 +8744,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
    "src": "",
    "labels": [],
    "url": "https://3.shkolkovo.online/catalog/10465/19910",
-   "fig": "fig/19910.png",
    "excluded": "Статика: медленное вытаскивание яхты, простые механизмы (выигрыш в силе). Статику в этот проход не берём. Источник не указан.",
    "cat": 3
   },
@@ -8780,7 +8759,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10465/28056",
-   "fig": "fig/28056.png",
    "excluded": "Олимпиадный источник: Всеросс., 2017, МЭ, 10.",
    "cat": 3
   },
@@ -8796,7 +8774,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10465/147442",
-   "fig": "fig/147442.png",
    "excluded": "Олимпиадный источник: Росатом, 2011, 9.",
    "cat": 3
   },
@@ -8812,7 +8789,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10465/147453",
-   "fig": "fig/147453.png",
    "excluded": "Олимпиадный источник: Курчатов, 2015, 10.",
    "cat": 3
   },
@@ -8828,7 +8804,6 @@ function stubFalse(){return false}module.exports=stubFalse},{}],279:[function(re
     }
    ],
    "url": "https://3.shkolkovo.online/catalog/10465/170312",
-   "fig": "fig/170312.png",
    "excluded": "Олимпиадный источник: Росатом, 2020, 11.",
    "cat": 3
   }
@@ -9261,7 +9236,7 @@ function select(id, opts){
 }
 
 // ---------- side card ----------
-const CAT_TXT = {1:'Категория 1: в исходном банке указан экзамен, демоверсия, ЕГКР или сборник ФИПИ', 2:'Категория 2: архив, тренировочный вариант или источник не подтверждён', 3:'Категория 3: найдено только в олимпиадах'};
+const CAT_TXT = {1:'Категория 1: в исходном банке указан экзамен, демоверсия, ЕГКР или сборник ФИПИ', 2:'Категория 2: архив, тренировочный вариант или источник не подтверждён', 3:'Категория 3: исключена из карты. Причина указана в реестре'};
 function condBlock(id, extra){
   const t = TASKS[id];
   const labs = t.labels.length ? t.labels.map(l => `<span>${esc(l.text)} <span class="muted">(${REP_TXT[l.type]}${l.found ? ', найдено поиском' : ''})</span>${l.found && l.url ? ` <a href="${l.url}" target="_blank" rel="noopener">где ↗</a>` : ''}</span>`).join('') : '<span>Источник не найден</span>';
@@ -9463,7 +9438,7 @@ function routeHTML(){
     <h3>Основной маршрут · ${core.length} шагов</h3>
     <ul class="route-list">${core.map(n => routeRow(n, n.order)).join('')}</ul>
     <h3>Критерий завершения</h3>
-    <p>Маршрут пройден, когда ученик без подсказки решает по одной новой задаче из «дополнительной практики» каждого основного шага и сам распознаёт модели:</p>
+    <p>Маршрут пройден, когда ученик без подсказки решает по одной новой задаче на приём каждого основного шага (если в карточке есть дополнительная практика, задачу можно взять оттуда) и сам распознаёт модели:</p>
     <ul class="plain"><li>сила под углом: N ≠ mg; натяжение через «систему + одно тело»;</li><li>наклонная вверх и вниз с проверкой «останется ли / поедет ли обратно»;</li><li>связка через неподвижный блок: выбор направления движения, покой с трением покоя, внутренние силы (давление, натяжение, сила на ось, пружина);</li><li>доска и брусок: условие «как одно целое», кто задаёт предел, проскальзывание с относительной кинематикой, связь через блок на стене;</li><li>тело на ускоряющемся клине; подвижный блок со связью 2:1; мгновенное ускорение после пережигания нити.</li></ul>
     <p class="muted small">Прохождение карты не гарантирует баллы за №26: в этом проходе не учтены законы сохранения, статика и обоснование применимости законов.</p>
     <h3>Расширенный маршрут: полезно после основного · ${ext.length}</h3>
@@ -9541,12 +9516,12 @@ function coverageHTML(){
     </div>
     <p class="small">Включённые задачи по лучшей метке источника: реальный экзамен ${srcCount.exam||0}, официальные материалы ${srcCount.official||0}, тренировочные ${srcCount.training||0}, вариант задачи с известным источником ${srcCount.variant||0}, есть в других банках без источника ${srcCount.bank||0}, источник не найден ${srcCount.none||0}.</p>
     <h3>Поиск источников</h3>
-    <p class="small">У ${s.foundSrc + s.noSrc} включённых задач в исходном банке не было источника. Поиском по интернету (Решу ЕГЭ, подборки реальных вариантов ЕГЭ, сборники задач) источник или место, где задача встречается, найдено у ${s.foundSrc}; не найдено у ${s.noSrc}. Ещё ${s.excludedFound} ${plural(s.excludedFound,'задача оказалась','задачи оказались','задач оказались')} олимпиадными или вступительными и ${plural(s.excludedFound,'исключена','исключены','исключены')}. У части задач с источником найдены дополнительные экзаменационные метки. Найденное помечено в карточке «найдено поиском» со ссылкой.</p>
+    <p class="small">У ${s.foundSrc + s.noSrc} включённых задач в исходном банке не было источника. Поиском по интернету (Решу ЕГЭ, подборки реальных вариантов ЕГЭ, сборники задач) источник или место, где задача встречается, найдено у ${s.foundSrc}; не найдено у ${s.noSrc}. Ещё ${s.excludedFound} ${plural(s.excludedFound,'задача оказалась','задачи оказались','задач оказались')} олимпиадными или вступительными и ${plural(s.excludedFound,'исключена','исключены','исключены')}. У части задач с источником найдены дополнительные экзаменационные метки. В карточках есть пометка «найдено поиском». Ссылка «где» доступна, если сохранён адрес находки.</p>
     <h3>Чего ещё нет</h3>
     <ul class="plain"><li>Подтемы №26 вне динамики: законы сохранения, статика и другие разделы.</li><li>Новые задачи из «Решу ЕГЭ», открытого банка ФИПИ и других банков не добавлялись: эти банки использовались только для поиска источников.</li><li>Ответы и разборы на карту не выводятся. Ответы банка в выгрузке свёрнуты и не сверялись.</li></ul>
     <h3>Ограничения</h3>
     <ul class="plain">
-      <li>Происхождение задач взято из пометок «Источники» в банке задач без проверки по первоисточникам. Найденные поиском источники взяты со сторонних сайтов и тоже не сверялись с официальными КИМ; ссылка на место находки есть в карточке. Задача, найденная только в другом банке без источника, не считается экзаменационной.</li>
+      <li>Происхождение задач взято из пометок «Источники» в банке задач без проверки по первоисточникам. Найденные поиском источники взяты со сторонних сайтов и тоже не сверялись с официальными КИМ; сохранённые ссылки на места находок приведены в карточках. Задача, найденная только в другом банке без источника, не считается экзаменационной.</li>
       <li>Встречаемость дана только категориями меток. Частота на реальном ЕГЭ не установлена; число вариантов в банке не используется как вероятность.</li>
       <li>Для основных узлов проверены модель, нужные случаи и соответствие приёма решению; численные ответы на карту не выводятся.</li>
       <li>Сложность и приоритеты: методическая оценка, а не статистика.</li>
@@ -9558,7 +9533,7 @@ function coverageHTML(){
       <li>Обратные задачи (найти μ вместо F, массу вместо ускорения) объединены с прямыми: модель и логика решения те же.</li>
       <li>Задачи о покое (границы массы, трение покоя) оставлены в динамике: они стоят в подтемах динамики банка и используют трение покоя на границе движения. Задача про яхту (#19910) исключена как чистая статика.</li>
       <li>Задачи вступительных экзаменов вузов исключены по решению преподавателя.</li>
-      <li>Между ветками на карте нарисованы только 5 ключевых связей. Остальные межветочные предпосылки (например, «проекции на наклонной» или «машина Атвуда») показаны как стрелки между ветками на обзоре и перечислены в карточке задачи.</li>
+      <li>В режиме «Вся карта» между ветками показаны выбранные связи задач. Обзор объединяет обязательные связи между каждой парой веток. В карточке задачи перечислены все её обязательные и полезные связи.</li>
       <li>#71449 и #166023 (сила приложена к бруску) прикреплены к узлу #136822: структура уравнений та же, меняется только тело, к которому приложена сила.</li>
       <li>#47411 и #112655 разделены, хотя уравнения совпадают: разные формулировки («покоится» и «равномерно относительно клина»), обе с метками экзамена.</li>
       <li>#136136 (шайба на наклонной, график v(t)) оставлена: она была в демоверсии ЕГЭ 2002, хотя впервые встречается во вступительных МФТИ 1992.</li>
@@ -9601,7 +9576,7 @@ function wireRegistry(root){
 function howtoHTML(){
   return `<h3>Как добавить задачи</h3>
     <p>Для новой задачи нужны условие, рисунок и источник. Проверьте ID в реестре. Для новой модели добавьте узел и поясните его связи. Вариант уже известной модели добавьте в практику существующего узла.</p>
-    <p>Следующий раздел логично добавить так же, как этот: PDF подтем по законам сохранения и статике.</p>
+    <p>Следующий раздел — статика. Для него преподаватель передаст отдельный PDF банка задач.</p>
     <h3>Как устроены данные</h3>
     <p class="small">Все задачи, ветки и связи хранятся внутри этого HTML в <span class="mono">window.MAP_DATA</span>. ID узла совпадает с ID задачи в банке. У каждой связи есть тип (<span class="mono">req</span>: обязательная предпосылка, <span class="mono">use</span>: полезная связь) и объяснение. При сборке проверяется, что все ссылки между узлами разрешаются, а обязательные предпосылки не образуют циклов; основной маршрут идёт только через задачи основного маршрута и в порядке предпосылок.</p>`;
 }
