@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карта задач №22: статика</title>
+<style>
+:root{
+ --bg:#ffffff;--bg2:#f5f7fa;--card:#ffffff;--ink:#18202b;--ink2:#4a5566;--ink3:#8691a1;--line:#dfe4ea;--line2:#c7ced8;
+ --acc:#2f6fde;--req:#3b4656;--use:#9aa5b4;--shadow:0 6px 24px rgba(20,30,50,.10);
+ --A:#2f6fde;--B:#e2662b;--C:#0f9e8a;--D:#8a4fd8;--E:#d63a6a;
+ --c1:#1f8a4c;--c2:#b7791f;--figbg:#ffffff;
+}
+:root[data-theme="dark"]{
+ --bg:#11151b;--bg2:#171c24;--card:#1b212b;--ink:#e8ecf2;--ink2:#b3bccb;--ink3:#7d8899;--line:#2a323e;--line2:#3a4452;
+ --acc:#6a9cff;--req:#c7cfdb;--use:#5d6878;--shadow:0 6px 24px rgba(0,0,0,.45);
+ --A:#5b8fff;--B:#ff8a52;--C:#2cc7ae;--D:#a97cff;--E:#ff6b94;--c1:#3fbf75;--c2:#e0a53a;--figbg:#f4f6f9;
+}
+@media (prefers-color-scheme: dark){
+ :root:not([data-theme="light"]){
+  --bg:#11151b;--bg2:#171c24;--card:#1b212b;--ink:#e8ecf2;--ink2:#b3bccb;--ink3:#7d8899;--line:#2a323e;--line2:#3a4452;
+  --acc:#6a9cff;--req:#c7cfdb;--use:#5d6878;--shadow:0 6px 24px rgba(0,0,0,.45);
+  --A:#5b8fff;--B:#ff8a52;--C:#2cc7ae;--D:#a97cff;--E:#ff6b94;--c1:#3fbf75;--c2:#e0a53a;--figbg:#f4f6f9;
+ }
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.45 "Inter","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+header{position:fixed;top:0;left:0;right:0;height:56px;display:flex;align-items:center;gap:10px;padding:0 14px;background:var(--bg);border-bottom:1px solid var(--line);z-index:20}
+header h1{font-size:16px;margin:0 6px 0 0;white-space:nowrap;font-weight:700}
+.seg{display:flex;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:2px}
+.seg button{padding:5px 10px;border-radius:8px;font-size:13px;color:var(--ink2);white-space:nowrap}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600}
+.ib{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:var(--ink2)}
+.ib:hover{background:var(--bg2);color:var(--ink)}
+.ib svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sp{flex:1}
+.search{position:relative}
+.search input{width:190px;height:34px;border:1px solid var(--line);background:var(--bg2);border-radius:9px;padding:0 10px 0 30px;color:var(--ink);font:inherit;font-size:14px}
+.search svg{position:absolute;left:9px;top:9px;width:16px;height:16px;stroke:var(--ink3);fill:none;stroke-width:2}
+.sres{position:absolute;top:40px;right:0;width:340px;max-height:60vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);display:none}
+.sres.on{display:block}
+.sres button{display:block;width:100%;text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);font-size:13px}
+.sres button:hover{background:var(--bg2)}
+.sres b{font-weight:600}
+main{position:fixed;top:56px;left:0;right:0;bottom:0}
+#overview{position:absolute;inset:0;overflow:auto;padding:22px 18px 40px}
+.ovhead{max-width:1100px;margin:0 auto 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px}
+.ovhead h2{margin:0;font-size:22px}
+.ovhead .stat{color:var(--ink3);font-size:13px}
+.grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.bc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px;text-align:left;display:flex;flex-direction:column;gap:8px;transition:transform .12s,box-shadow .12s}
+.bc:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.bc .top{display:flex;align-items:center;gap:10px}
+.letter{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:15px;flex:none}
+.bc h3{margin:0;font-size:16px}
+.bc p{margin:0;color:var(--ink2);font-size:13.5px}
+.bc .meta{display:flex;gap:12px;color:var(--ink3);font-size:12.5px}
+.art{width:100%;height:auto;max-height:120px}
+.art .a-ln,.art .a-h{stroke:var(--ink3);stroke-width:1.4;fill:none}
+.art .a-body{fill:var(--bc);stroke:none}
+.art .a-fill{fill:var(--bc);opacity:.25}
+.art .a-rope{stroke:var(--ink);stroke-width:1.4;fill:none}
+.art .a-rod{stroke:var(--bc);stroke-width:5;stroke-linecap:round}
+.art .a-pul{fill:var(--card);stroke:var(--ink);stroke-width:1.6}
+.art .a-ax{fill:var(--ink)}
+.art .a-arr{stroke:var(--ink);stroke-width:1.8}
+.art .a-arr2{stroke:var(--ink2);stroke-width:1.4}
+.art .a-ahd{fill:var(--ink)}
+.art .a-arc{stroke:var(--ink2);fill:none;stroke-width:1.2}
+.art .a-t{fill:var(--ink);font:italic 13px Georgia,serif}
+.art .a-t.s{font:11.5px "Segoe UI",system-ui,sans-serif;fill:var(--ink2)}
+.allbtn{max-width:1100px;margin:16px auto 0;display:flex;gap:10px;flex-wrap:wrap}
+.pill{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13.5px;background:var(--card)}
+.pill:hover{border-color:var(--line2)}
+#graph{position:absolute;inset:0;overflow:hidden;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;display:none;background:var(--bg)}
+#graph.drag{cursor:grabbing}
+#graph svg.g{position:absolute;left:0;top:0;overflow:visible}
+.ghead{position:absolute;left:14px;top:12px;z-index:5;display:flex;align-items:center;gap:10px;background:color-mix(in srgb,var(--bg) 88%,transparent);padding:6px 10px 6px 6px;border-radius:12px;max-width:calc(100% - 28px)}
+.ghead h2{margin:0;font-size:17px}
+.zoom{position:absolute;right:14px;bottom:14px;z-index:5;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.zoom button{width:36px;height:34px;font-size:18px;color:var(--ink2)}
+.zoom button:hover{background:var(--bg2)}
+.nd rect.box{fill:var(--card);stroke:var(--line2);stroke-width:1}
+.nd .stripe{fill:var(--bc)}
+.nd text{fill:var(--ink);font-size:13px}
+.nd text.code{fill:var(--ink3);font-size:11px}
+.nd text.tt{font-size:18px;font-weight:600}
+.nd .figbox{fill:var(--figbg);stroke:var(--line)}
+.ghead .bl{display:flex;gap:6px;flex-wrap:wrap;margin-left:8px}
+.ghead .bl span{display:flex;align-items:center;gap:5px;font-size:12.5px;color:var(--ink2)}
+.ghead .bl i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.nd .dot{fill:var(--line2)}
+.nd .dot.on{fill:var(--bc)}
+.nd{cursor:pointer}
+.nd:hover rect.box{stroke:var(--bc);stroke-width:2}
+.nd.sel rect.box{stroke:var(--bc);stroke-width:2.5}
+.nd.dim{opacity:.28}
+.nd.ghost rect.box{stroke-dasharray:4 3;fill:var(--bg2)}
+.nd .badge{fill:var(--bc)}
+.nd .badget{fill:#fff;font-size:11px;font-weight:700}
+.nd .cat2{fill:none;stroke:var(--c2);stroke-width:1.5;stroke-dasharray:3 2}
+.ed{fill:none;stroke-width:1.6}
+.ed.req{stroke:var(--req)}
+.ed.use{stroke:var(--use);stroke-dasharray:5 4}
+.ed.dim{opacity:.15}
+.ed.hl{stroke-width:2.6;opacity:1}
+#panel{position:fixed;top:56px;right:0;bottom:0;width:min(520px,100%);background:var(--card);border-left:1px solid var(--line);box-shadow:var(--shadow);transform:translateX(105%);transition:transform .2s;z-index:15;overflow:auto;padding:16px 18px 40px}
+#panel.on{transform:none}
+#panel .x{position:sticky;top:0;float:right;margin:-6px -8px 0 0;background:var(--card)}
+.ph{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.ph h2{font-size:18px;margin:0;line-height:1.25}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.chip{font-size:12px;border-radius:999px;padding:2px 9px;border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
+.chip.exam{border-color:var(--c1);color:var(--c1)}
+.chip.official{border-color:var(--c1);color:var(--c1)}
+.chip.training,.chip.bank{border-color:var(--c2);color:var(--c2)}
+.chip.found{border-style:dashed}
+.chip.k1{background:var(--c1);border-color:var(--c1);color:#fff}
+.chip.k2{background:var(--c2);border-color:var(--c2);color:#fff}
+.chip.dyn{border-color:var(--acc);color:var(--acc)}
+dl.f{margin:8px 0 12px;display:grid;grid-template-columns:28px 1fr;gap:8px 8px}
+dl.f dt{color:var(--ink3);padding-top:1px}
+dl.f dt svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+dl.f dd{margin:0;font-size:14px}
+dl.f dd small{display:block;color:var(--ink3);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em}
+.task{border:1px solid var(--line);border-radius:12px;padding:12px 12px 10px;margin:10px 0;background:var(--bg)}
+.task.main{border-color:var(--bc)}
+.task .th{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink3);margin-bottom:6px;flex-wrap:wrap}
+.task .th b{color:var(--ink);font-size:13px}
+.task p{margin:0 0 8px;font-size:14.5px}
+.task img{display:block;max-width:100%;max-height:240px;margin:6px auto;border-radius:6px;background:var(--figbg)}
+.task .note{font-size:12.5px;color:var(--ink2);margin:4px 0}
+.task a{color:var(--acc);font-size:13px}
+.task.hidden{display:none}
+.tag{font-size:11.5px;color:var(--ink3)}
+.edges{margin:10px 0}
+.edges button{display:flex;gap:8px;align-items:flex-start;width:100%;text-align:left;padding:7px 4px;border-bottom:1px solid var(--line);font-size:13.5px}
+.edges button:hover{background:var(--bg2)}
+.edges .k{flex:none;width:44px;font-size:11px;font-weight:700;padding-top:2px}
+.edges .k.req{color:var(--req)}.edges .k.use{color:var(--use)}
+h4{margin:16px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink3)}
+.mini{display:inline-block;width:56px;height:38px;object-fit:contain;background:var(--figbg);border-radius:4px;vertical-align:middle;margin-right:8px}
+.modal{position:fixed;inset:0;background:rgba(10,15,25,.45);z-index:40;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.mbox{background:var(--card);border-radius:16px;max-width:760px;width:100%;max-height:86vh;overflow:auto;padding:18px 20px;box-shadow:var(--shadow)}
+.mbox h3{margin:0 0 10px}
+.lg{display:grid;grid-template-columns:70px 1fr;gap:10px 14px;align-items:center;font-size:14px}
+.lg svg{width:70px;height:34px}
+table.reg{width:100%;border-collapse:collapse;font-size:13px}
+table.reg th,table.reg td{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
+table.reg th{color:var(--ink3);font-weight:600;position:sticky;top:-18px;background:var(--card)}
+table.reg tr.ex td{color:var(--ink3)}
+table.reg button{color:var(--acc);text-align:left}
+.hint{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;font-size:14px;z-index:30;max-width:min(560px,calc(100% - 32px));display:none;gap:12px;align-items:center;box-shadow:var(--shadow)}
+.hint.on{display:flex}
+.hint button{background:var(--bg);color:var(--ink);border-radius:8px;padding:5px 12px;flex:none}
+.route{max-width:1100px;margin:18px auto 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.route h3{margin:0 0 8px;font-size:15px}
+.route ol{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.route li button{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:4px 10px 4px 4px;font-size:13px;background:var(--bg)}
+.route li .n{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:11.5px;font-weight:700}
+.route li.dim{opacity:.35}
+@media (max-width:760px){
+ header{height:auto;flex-wrap:wrap;gap:6px;padding:6px 8px}
+ header h1{display:none}
+ #mode{order:5;width:100%}
+ #mode button{flex:1}
+ .search{flex:1}
+ .search input{width:100%}
+ .sp{display:none}
+ .ib{width:32px}
+ .sres{position:fixed;left:8px;right:8px;top:92px;width:auto}
+ main,#panel{top:92px}
+ #panel{width:100%}
+ .ghead h2{display:none}
+ table.reg td:nth-child(2),table.reg th:nth-child(2){display:none}
+}
+.catalog-link{color:inherit;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;font:600 14px/1.5 system-ui;padding:5px 3px}.catalog-link:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+ <a href="../../index.html" class="catalog-link">Все карты</a>
+ <h1 id="ttl"></h1>
+ <div class="seg" id="mode" title="Источники">
+  <button data-m="1" class="on">Подтверждённые</button><button data-m="2">С сомнительными</button>
+ </div>
+ <div class="sp"></div>
+ <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" aria-label="Поиск задач" placeholder="Поиск" autocomplete="off"><div class="sres" id="sres"></div></div>
+ <button class="ib" id="bHome" title="Обзор веток"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></button>
+ <button class="ib" id="bAll" title="Вся карта"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7 7l4 9M17 7l-4 9M7.5 6h9"/></svg></button>
+ <button class="ib" id="bReg" title="Реестр задач"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+ <button class="ib" id="bLeg" title="Легенда"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></button>
+ <button class="ib" id="bTheme" title="Тема"><svg viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button>
+</header>
+<main>
+ <div id="overview"></div>
+ <div id="graph">
+  <div class="ghead" id="ghead"></div>
+  <svg class="g" id="gsvg"></svg>
+  <div class="zoom"><button id="zIn" title="Крупнее">+</button><button id="zOut" title="Мельче">−</button><button id="zFit" title="Вписать">⤢</button></div>
+ </div>
+</main>
+<aside id="panel"></aside>
+<div class="modal" id="mLeg"><div class="mbox" id="legBox"></div></div>
+<div class="modal" id="mReg"><div class="mbox" id="regBox" style="max-width:980px"></div></div>
+<div class="hint" id="hint"><span>Это вся карта. Колесо мыши или щипок меняют масштаб, перетаскивание двигает карту, клик по карточке открывает условия задач. Цифра в кружке: шаг основного маршрута.</span><button id="hintOk">Понятно</button></div>
+<script src="../../assets/vendor/dagre.js"></script>
+<script src="data.js"></script>
+<script>
+(function(){
+const D=window.MAP_DATA, T=D.tasks, NODES=D.nodes, EDGES=D.edges, BR=D.branches;
+const byId=Object.fromEntries(NODES.map(n=>[n.id,n])), brById=Object.fromEntries(BR.map(b=>[b.id,b]));
+const taskNode={};NODES.forEach(n=>[n.id,...n.practice].forEach(i=>taskNode[i]=n.id));
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const bc=b=>`var(--${b})`;
+let mode=+(store.get('s22mode')||1); let view={kind:'over'}; let selected=null;
+$('#ttl').textContent=D.meta.title;
+// theme
+const th=store.get('s22theme'); if(th) document.documentElement.dataset.theme=th;
+$('#bTheme').onclick=()=>{const cur=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');const nx=cur==='dark'?'light':'dark';document.documentElement.dataset.theme=nx;store.set('s22theme',nx)};
+// mode
+function visTask(i){const t=T[i];return t&&!t.excluded&&(mode===2||t.cat===1)}
+function nodeOn(n){return [n.id,...n.practice].some(visTask)}
+function setMode(m){mode=m;store.set('s22mode',m);document.querySelectorAll('#mode button').forEach(b=>b.classList.toggle('on',+b.dataset.m===m));refresh()}
+document.querySelectorAll('#mode button').forEach(b=>b.onclick=()=>setMode(+b.dataset.m));
+document.querySelectorAll('#mode button').forEach(b=>b.classList.toggle('on',+b.dataset.m===mode));
+const catChip=c=>c===1?'<span class="chip k1" title="ФИПИ и составители экзамена">кат. 1</span>':c===2?'<span class="chip k2" title="Архив и сомнительные">кат. 2</span>':'';
+const DOTS=d=>Array.from({length:5},(_,i)=>`<span style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:2px;background:${i<d?'var(--bc)':'var(--line2)'}"></span>`).join('');
+const RT={core:'основной',ext:'расширенный',later:'можно отложить'};
+// ---------- overview ----------
+function renderOverview(){
+ const s=D.meta.stats; const o=$('#overview');
+ let h=`<div class="ovhead"><h2>Ветки</h2><span class="stat">${s.included} задач · ${s.nodes} узлов · кат. 1: ${s.cat1} · кат. 2: ${s.cat2}</span></div><div class="grid">`;
+ for(const b of BR){
+  const ns=NODES.filter(n=>n.branch===b.id), on=ns.filter(nodeOn).length, nt=ns.reduce((a,n)=>a+[n.id,...n.practice].filter(visTask).length,0);
+  h+=`<button class="bc" style="--bc:${bc(b.id)}" data-b="${b.id}"><div class="top"><span class="letter" style="background:${bc(b.id)}">${b.id}</span><h3 style="color:${bc(b.id)}">${esc(b.title)}</h3></div>${b.art}<p>${esc(b.desc)}</p><div class="meta"><span>${ns.length} узл.</span><span>${ns.reduce((a,n)=>a+1+n.practice.length,0)} задач</span>${mode===1?`<span>кат. 1: ${ns.reduce((a,n)=>a+[n.id,...n.practice].filter(i=>T[i].cat===1).length,0)}</span>`:''}</div></button>`;
+ }
+ h+='</div>';
+ const core=NODES.filter(n=>n.route==='core').sort((a,b)=>a.order-b.order);
+ h+=`<div class="route"><h3>Основной маршрут</h3><ol>${core.map(n=>`<li class="${nodeOn(n)?'':'dim'}"><button data-n="${n.id}" style="--bc:${bc(n.branch)}"><span class="n" style="background:${bc(n.branch)}">${n.order}</span>${esc(n.title)}</button></li>`).join('')}</ol></div>`;
+ h+=`<div class="allbtn"><button class="pill" id="goAll">Вся карта</button><button class="pill" id="goReg">Реестр задач</button></div>`;
+ o.innerHTML=h;
+ o.querySelectorAll('.bc').forEach(e=>e.onclick=()=>openBranch(e.dataset.b));
+ o.querySelectorAll('.route button').forEach(e=>e.onclick=()=>{const n=byId[e.dataset.n];openBranch(n.branch,n.id)});
+ $('#goAll').onclick=()=>openAll(); $('#goReg').onclick=openReg;
+}
+// ---------- graph ----------
+const NW=300,NH=292; let TB=innerWidth<760; let tf={x:0,y:0,k:1}; let gbox={w:1,h:1};
+function layout(ids,edges){
+ const g=new dagre.graphlib.Graph();g.setGraph({rankdir:TB?'TB':'LR',nodesep:TB?30:34,ranksep:TB?60:110,marginx:30,marginy:70});g.setDefaultEdgeLabel(()=>({}));
+ ids.forEach(i=>g.setNode(i,{width:NW,height:NH}));edges.forEach(e=>g.setEdge(e.source,e.target));dagre.layout(g);return g;
+}
+function wrap(t,max){const w=t.split(' ');const L=[];let c='';for(const x of w){if((c+' '+x).trim().length>max&&c){L.push(c);c=x}else c=(c+' '+x).trim()}if(c)L.push(c);return L.slice(0,2).map((l,i,a)=>i===1&&L.length>2?l+'…':l)}
+let keepView=false;
+function drawGraph(ids,ghosts){
+ const idset=new Set(ids.concat(ghosts));
+ const es=EDGES.filter(e=>idset.has(e.source)&&idset.has(e.target)&&(ids.includes(e.source)||ids.includes(e.target)));
+ const g=layout([...idset],es); const svg=$('#gsvg'); let h='<g id="vp">';
+ for(const e of es){const a=g.node(e.source),b=g.node(e.target);let d;if(TB){const x1=a.x,y1=a.y+NH/2,x2=b.x,y2=b.y-NH/2-2,my=(y1+y2)/2;d=`M${x1},${y1} C${x1},${my} ${x2},${my} ${x2},${y2}`}else{const x1=a.x+NW/2,y1=a.y,x2=b.x-NW/2-2,y2=b.y,mx=(x1+x2)/2;d=`M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}`}
+  h+=`<path class="ed ${e.type}" data-s="${e.source}" data-t="${e.target}" d="${d}" marker-end="url(#m${e.type})"><title>${esc(e.why)}</title></path>`}
+ for(const i of idset){const n=byId[i],p=g.node(i),x=p.x-NW/2,y=p.y-NH/2,ghost=!ids.includes(i);const on=nodeOn(n);
+  const tl=wrap(n.title,28);
+  h+=`<g class="nd${ghost?' ghost':''}${on?'':' dim'}" data-id="${i}" style="--bc:${bc(n.branch)}" transform="translate(${x},${y})"><rect class="box" width="${NW}" height="${NH}" rx="10"/><rect class="stripe" width="5" height="${NH}" rx="2"/>`;
+  if(n.cat!==1) h+=`<rect class="cat2" x="2" y="2" width="${NW-4}" height="${NH-4}" rx="9"/>`;
+  h+=`<text class="code" x="16" y="21" style="font-size:14px">${esc(n.code)}${ghost?' · ветка '+n.branch:''}</text>`;
+  tl.forEach((l,k)=>h+=`<text class="tt" x="16" y="${44+k*21}">${esc(l)}</text>`);
+  for(let k=0;k<5;k++)h+=`<circle class="dot${k<n.diff?' on':''}" cx="${NW-52+k*10}" cy="16" r="3.5"/>`;
+  const mt=T[n.id];h+=`<rect class="figbox" x="14" y="76" width="${NW-28}" height="150" rx="6"/>`;
+  if(mt.fig)h+=`<image href="${mt.fig}" x="20" y="80" width="${NW-40}" height="142" preserveAspectRatio="xMidYMid meet"/>`;else h+=`<text class="code" x="${NW/2}" y="155" text-anchor="middle">рисунок не получен</text>`;
+  const pr=n.practice.filter(visTask);
+  if(pr.length){pr.slice(0,3).forEach((pi,k)=>{const pt=T[pi],px=14+k*92;h+=`<rect class="figbox" x="${px}" y="234" width="86" height="40" rx="4"/>`;if(pt.fig)h+=`<image href="${pt.fig}" x="${px+3}" y="236" width="80" height="36" preserveAspectRatio="xMidYMid meet"/>`;h+=`<text class="code" x="${px+43}" y="288" style="font-size:13px" text-anchor="middle">${esc(pt.code)}</text>`});
+   if(pr.length>3)h+=`<text class="code" x="${NW-14}" y="258" text-anchor="end">+${pr.length-3}</text>`}
+  else h+=`<text class="code" x="16" y="258" style="font-size:13px">без вариантов${n.practice.length?' в этом режиме':''}</text>`;
+  if(n.route==='core')h+=`<circle class="badge" cx="${NW}" cy="0" r="14"/><text class="badget" style="font-size:13px" x="${NW}" y="5" text-anchor="middle">${n.order}</text>`;
+  else if(n.route==='later')h+=`<text class="code" x="${NW-10}" y="${NH-8}" text-anchor="end" style="display:none">позже</text>`;
+  h+='</g>'}
+ h+='</g>';
+ svg.innerHTML=`<defs><marker id="mreq" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--req)"/></marker><marker id="muse" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--use)"/></marker></defs>`+h;
+ const gg=g.graph(); gbox={w:gg.width,h:gg.height};
+ svg.querySelectorAll('.nd').forEach(e=>{e.addEventListener('click',ev=>{if(moved)return;openNode(e.dataset.id)})});
+ if(!keepView){if(innerWidth>=760)fitWidth();else fit()}else apply();
+}
+function apply(){$('#vp')&&$('#vp').setAttribute('transform',`translate(${tf.x},${tf.y}) scale(${tf.k})`)}
+function fit(freeW){const r0=$('#graph').getBoundingClientRect();const r={width:freeW||r0.width,height:r0.height};const k=Math.min(1,Math.min(r.width/(gbox.w+20),(r.height-50)/(gbox.h+20)));tf.k=Math.max(.2,k);tf.x=(r.width-gbox.w*tf.k)/2;tf.y=Math.max(40,(r.height-gbox.h*tf.k)/2+20);apply()}
+function zoomAt(f,cx,cy){const nk=Math.min(3,Math.max(.15,tf.k*f));tf.x=cx-(cx-tf.x)*nk/tf.k;tf.y=cy-(cy-tf.y)*nk/tf.k;tf.k=nk;apply()}
+$('#zIn').onclick=()=>{const r=$('#graph').getBoundingClientRect();zoomAt(1.25,r.width/2,r.height/2)};
+$('#zOut').onclick=()=>{const r=$('#graph').getBoundingClientRect();zoomAt(.8,r.width/2,r.height/2)};
+$('#zFit').onclick=()=>fit();
+function fitWidth(){const r=$('#graph').getBoundingClientRect();tf.k=Math.max(.2,Math.min(1,(r.width-20)/(gbox.w+20)));tf.x=(r.width-gbox.w*tf.k)/2;tf.y=50;apply()}
+const G=$('#graph');let ptrs=new Map(),last=null,moved=false,pinch=null;
+G.addEventListener('wheel',e=>{e.preventDefault();const r=G.getBoundingClientRect();zoomAt(Math.exp(-e.deltaY*0.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+G.addEventListener('pointerdown',e=>{if(e.target.closest('.zoom,.ghead'))return;ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=false;last={x:e.clientX,y:e.clientY};if(ptrs.size===2){const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)}}});
+window.addEventListener('pointermove',e=>{if(!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(ptrs.size===2&&pinch){const [a,b]=[...ptrs.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);const r=G.getBoundingClientRect();zoomAt(d/pinch.d,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);pinch.d=d;moved=true;return}
+ const dx=e.clientX-last.x,dy=e.clientY-last.y;if(Math.abs(dx)+Math.abs(dy)>3||moved){moved=true;G.classList.add('drag');tf.x+=dx;tf.y+=dy;last={x:e.clientX,y:e.clientY};apply()}});
+const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(!ptrs.size){G.classList.remove('drag');setTimeout(()=>moved=false,0)}};
+window.addEventListener('pointerup',up);window.addEventListener('pointercancel',up);
+function show(which){$('#overview').style.display=which==='over'?'block':'none';G.style.display=which==='over'?'none':'block'}
+var openBranch;function openBranch0(b,sel){view={kind:'branch',b};show('g');const ids=NODES.filter(n=>n.branch===b).map(n=>n.id);
+ const ghosts=[...new Set(EDGES.filter(e=>e.type==='req'&&ids.includes(e.target)&&!ids.includes(e.source)).map(e=>e.source))];
+ const br=brById[b];$('#ghead').innerHTML=`<button class="ib" id="back" title="К веткам"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><span class="letter" style="background:${bc(b)}">${b}</span><h2 style="color:${bc(b)}">${esc(br.title)}</h2>`;
+ $('#back').onclick=goHome;drawGraph(ids,ghosts);if(sel)openNode(sel)}
+function openAll(sel){const first=view.kind!=='all';keepView=!first;view={kind:'all'};show('g');$('#ghead').innerHTML=`<h2>${esc(D.meta.title)}</h2><div class="bl">${BR.map(b=>`<span title="${esc(b.desc)}"><i style="background:${bc(b.id)}"></i>${esc(b.title)}</span>`).join('')}</div>`;drawGraph(NODES.map(n=>n.id),[]);keepView=false;if(sel)openNode(sel)}
+openBranch=function(b,sel){if(view.kind==='all'&&sel){openNode(sel)}else openAll(sel)};
+function goHome(){view={kind:'over'};closePanel();show('over');renderOverview()}
+$('#bHome').style.display='none';$('#bAll').style.display='none';
+// ---------- panel ----------
+function hl(id){document.querySelectorAll('.nd').forEach(e=>e.classList.toggle('sel',e.dataset.id===id));
+ document.querySelectorAll('.ed').forEach(e=>{const r=!id||e.dataset.s===id||e.dataset.t===id;e.classList.toggle('dim',!!id&&!r);e.classList.toggle('hl',!!id&&r)})}
+function srcChips(t){return t.labels.map(l=>`<span class="chip ${l.type}${l.found?' found':''}" title="${l.found?'найдено поиском':'из банка'}">${esc(l.text)}${l.found?' ⌕':''}</span>`).join('')||'<span class="chip">источник не указан</span>'}
+function taskHtml(i,main,note){const t=T[i],n=byId[taskNode[i]];
+ return `<div class="task${main?' main':''}${main||visTask(i)?'':' hidden'}" data-t="${i}"><div class="th"><b>${esc(t.code)}</b><span>#${esc(t.bank==='re'?'Решу ЕГЭ '+t.rid:t.id)}</span>${catChip(t.cat)}</div>
+ ${note?`<div class="note">${esc(note)}</div>`:''}<p>${esc(t.text)}</p>${t.fig?`<img src="${t.fig}" alt="Рисунок к задаче ${esc(t.code)}" loading="lazy">`:'<div class="note">Рисунок не получен.</div>'}${t.figNote?`<div class="tag">${esc(t.figNote)}</div>`:''}
+ <div class="chips">${srcChips(t)}</div>${t.url?`<a href="${t.url}" target="_blank" rel="noopener">Открыть оригинал ↗</a>`:''}</div>`}
+const IC={model:'<svg viewBox="0 0 24 24"><path d="M3 17h18M6 17l6-10 6 10"/></svg>',tech:'<svg viewBox="0 0 24 24"><path d="M14 4l6 6-10 10H4v-6z"/></svg>',why:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16v.01"/></svg>',before:'<svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>',idea:'<svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3 11v1h6v-1a6 6 0 0 0-3-11z"/></svg>',hard:'<svg viewBox="0 0 24 24"><path d="M4 20l6-8 4 4 6-10"/></svg>',route:'<svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a4 4 0 0 0 0-8h-4a4 4 0 0 1 0-8h6"/></svg>',dyn:'<svg viewBox="0 0 24 24"><path d="M4 12h12M12 6l6 6-6 6"/></svg>'};
+function openNode(id){const n=byId[id];selected=id;const P=$('#panel');P.style.setProperty('--bc',bc(n.branch));
+ const ins=EDGES.filter(e=>e.target===id),outs=EDGES.filter(e=>e.source===id);
+ const row=(ic,lab,txt)=>txt?`<dt title="${lab}">${IC[ic]}</dt><dd><small>${lab}</small>${txt}</dd>`:'';
+ let h=`<button class="ib x" id="pX" title="Закрыть"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+ <div class="ph"><span class="letter" style="background:${bc(n.branch)}">${n.branch}</span><h2>${esc(n.title)}</h2></div>
+ <div class="chips"><span class="chip">${RT[n.route]}${n.route==='core'?' · шаг '+n.order:''}</span><span class="chip" title="${esc(n.diffWhy)}">сложность ${DOTS(n.diff)}</span>${catChip(n.cat)}${n.fromDyn.map(x=>`<span class="chip dyn" title="Вход из карты динамики">${IC.dyn.replace('<svg','<svg style="width:11px;height:11px;vertical-align:-1px;stroke:currentColor;fill:none;stroke-width:2.5"')} ${esc(x)}</span>`).join('')}</div>
+ <dl class="f">${row('model','Модель',esc(n.model))}${row('tech','Приём',esc(n.technique))}${row('why','Зачем',esc(n.why))}${row('before','Уметь заранее',n.before.map(esc).join('; '))}${row('idea','Новая идея',esc(n.newIdea))}${row('hard','Что сложнее',esc(n.harder))}${row('route','Почему здесь',esc(n.routeWhy)+' <span class="tag">Сложность: '+esc(n.diffWhy)+'</span>')}</dl>`;
+ if(ins.length||outs.length){h+='<h4>Связи</h4><div class="edges">'+ins.map(e=>`<button data-n="${e.source}"><span class="k ${e.type}">${e.type==='req'?'нужно':'полезно'}</span><span><b>← ${esc(byId[e.source].title)}</b><br><span class="tag">${esc(e.why)}</span></span></button>`).join('')+outs.map(e=>`<button data-n="${e.target}"><span class="k ${e.type}">${e.type==='req'?'нужно':'полезно'}</span><span><b>→ ${esc(byId[e.target].title)}</b><br><span class="tag">${esc(e.why)}</span></span></button>`).join('')+'</div>'}
+ h+='<h4>Главная задача</h4>'+taskHtml(n.id,true);
+ if(n.practice.length){const hid=n.practice.filter(i=>!visTask(i)).length;h+=`<h4>Практика · ${n.practice.length}</h4>`+n.practice.map(i=>taskHtml(i,false,n.practiceNote[i])).join('')+(hid?`<div class="tag">Скрыто задач категории 2: ${hid}. Включите «С сомнительными».</div>`:'')}
+ P.innerHTML=h;P.classList.add('on');P.scrollTop=0;
+ const ne=document.querySelector(`.nd[data-id="${id}"]`);
+ if(ne){const r=ne.getBoundingClientRect(),gr=G.getBoundingClientRect();const free=innerWidth>=760?innerWidth-P.offsetWidth:gr.right;if(r.right>free-10||r.left<gr.left+10){tf.x+=((free+gr.left)/2)-(r.left+r.width/2);apply()}}
+ $('#pX').onclick=closePanel;P.querySelectorAll('.edges button').forEach(b=>b.onclick=()=>{const t=byId[b.dataset.n];if(view.kind==='branch'&&t.branch!==view.b)openBranch(t.branch,t.id);else openNode(t.id)});
+ hl(id)}
+function closePanel(){$('#panel').classList.remove('on');delete $('#panel').dataset.fitted;selected=null;hl(null)}
+// ---------- search ----------
+const Q=$('#q'),SR=$('#sres');
+Q.addEventListener('input',()=>{const q=Q.value.trim().toLowerCase();if(q.length<2){SR.classList.remove('on');return}
+ const res=[];for(const n of NODES){const hay=[n.title,n.model,n.technique,n.code].join(' ').toLowerCase();if(hay.includes(q))res.push({k:'n',id:n.id,txt:n.title,sub:'узел · '+brById[n.branch].title})}
+ for(const i in T){const t=T[i];if(t.excluded)continue;const hay=[t.text,t.id,t.code,t.rid||'',t.src].join(' ').toLowerCase();if(hay.includes(q))res.push({k:'t',id:i,txt:t.code+' · '+t.text.slice(0,70)+'…',sub:'задача · '+byId[taskNode[i]].title})}
+ SR.innerHTML=res.slice(0,30).map(r=>`<button data-k="${r.k}" data-id="${r.id}"><b>${esc(r.txt)}</b><br><span class="tag">${esc(r.sub)}</span></button>`).join('')||'<button disabled>Ничего не найдено</button>';SR.classList.add('on');
+ SR.querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{const nid=b.dataset.k==='n'?b.dataset.id:taskNode[b.dataset.id];SR.classList.remove('on');Q.value='';if(b.dataset.k==='t'&&mode===1&&T[b.dataset.id].cat===2)setMode(2);openBranch(byId[nid].branch,nid);if(b.dataset.k==='t'){const el=document.querySelector(`#panel .task[data-t="${b.dataset.id}"]`);el&&el.scrollIntoView({block:'start'})}})});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))SR.classList.remove('on')});
+// ---------- legend ----------
+function renderLeg(){const s=D.meta.stats;$('#legBox').innerHTML=`<button class="ib" style="float:right" data-close>✕</button><h3>Легенда</h3><div class="lg">
+ <svg viewBox="0 0 70 34"><rect x="2" y="4" width="66" height="26" rx="6" fill="var(--card)" stroke="var(--line2)"/><rect x="2" y="4" width="4" height="26" rx="2" fill="var(--A)"/></svg><span>Узел: одна модель или приём. Цветная полоса: ветка. Точки справа: сложность от 1 до 5.</span>
+ <svg viewBox="0 0 70 34"><rect x="2" y="6" width="60" height="24" rx="6" fill="var(--card)" stroke="var(--line2)"/><circle cx="62" cy="8" r="7" fill="var(--A)"/><text x="62" y="11" font-size="9" fill="#fff" text-anchor="middle" font-weight="700">3</text></svg><span>Номер шага основного маршрута. Без номера: расширенный маршрут или «позже».</span>
+ <svg viewBox="0 0 70 34"><rect x="2" y="4" width="66" height="26" rx="6" fill="var(--card)" stroke="var(--c2)" stroke-dasharray="3 2"/></svg><span>Главная задача узла из категории 2.</span>
+ <svg viewBox="0 0 70 34"><rect x="2" y="4" width="66" height="26" rx="6" fill="var(--bg2)" stroke="var(--line2)" stroke-dasharray="4 3"/></svg><span>Узел другой ветки, нужный как предпосылка.</span>
+ <svg viewBox="0 0 70 34"><path d="M4 17H60" stroke="var(--req)" stroke-width="2"/><path d="M58 12l8 5-8 5z" fill="var(--req)"/></svg><span>Обязательная связь: сначала левый узел.</span>
+ <svg viewBox="0 0 70 34"><path d="M4 17H60" stroke="var(--use)" stroke-width="2" stroke-dasharray="5 4"/><path d="M58 12l8 5-8 5z" fill="var(--use)"/></svg><span>Полезная связь.</span>
+ <span class="chip k1" style="justify-self:start">кат. 1</span><span>ФИПИ и составители экзамена: реальные экзамены с годом и волной, демоверсии, ЕГКР, Демидова, банк ФИПИ. Режим «Подтверждённые».</span>
+ <span class="chip k2" style="justify-self:start">кат. 2</span><span>Тренировочные задания, задачи без источника. Видны в режиме «С сомнительными».</span>
+ <span class="chip found" style="justify-self:start">⌕</span><span>Источник найден поиском, категорию не повышает.</span>
+ <span class="chip dyn" style="justify-self:start">→</span><span>Вход из карты динамики: что нужно уметь оттуда.</span></div>
+ <h4>Охват</h4><p style="font-size:13.5px;color:var(--ink2)">${esc(D.meta.coverage)} Разбор от ${esc(D.meta.analysisDate)}. Разметка категорий предварительная, без сверки с банком ФИПИ.</p>
+ <h4>Не завершено</h4><ul style="font-size:13.5px;color:var(--ink2);margin:0;padding-left:18px">${D.meta.notYet.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;bindClose('#mLeg')}
+function openReg(){const rows=Object.values(T).sort((a,b)=>(a.sec>b.sec?1:a.sec<b.sec?-1:a.n-b.n));
+ $('#regBox').innerHTML=`<button class="ib" style="float:right" data-close>✕</button><h3>Реестр задач · ${rows.length}</h3><table class="reg"><tr><th>Код</th><th>ID</th><th>Источник</th><th>Кат.</th><th>Узел</th></tr>${rows.map(t=>{const n=taskNode[t.id];return `<tr class="${t.excluded?'ex':''}"><td>${esc(t.code)}</td><td>${esc(t.rid?'Решу '+t.rid:t.id)}</td><td>${t.excluded?'Исключена: '+esc(t.excluded):t.labels.map(l=>esc(l.text)+(l.found?' (поиск)':'')).join('; ')||'не указан'}</td><td>${t.cat||'·'}</td><td>${n?`<button data-n="${n}">${esc(byId[n].title)}</button>`:''}</td></tr>`}).join('')}</table>`;
+ $('#mReg').classList.add('on');bindClose('#mReg');$('#regBox').querySelectorAll('button[data-n]').forEach(b=>b.onclick=()=>{$('#mReg').classList.remove('on');const n=byId[b.dataset.n];if(mode===1&&!nodeOn(n))setMode(2);openBranch(n.branch,n.id)})}
+function bindClose(m){const M=$(m);M.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>M.classList.remove('on'));M.onclick=e=>{if(e.target===M)M.classList.remove('on')}}
+$('#bLeg').onclick=()=>{renderLeg();$('#mLeg').classList.add('on')};$('#bReg').onclick=openReg;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.modal.on').forEach(m=>m.classList.remove('on'));closePanel()}});
+// ---------- refresh / hint ----------
+function refresh(){if(view.kind==='over')renderOverview();else if(view.kind==='branch')openBranch(view.b,selected);else openAll(selected)}
+window.addEventListener('resize',()=>{const nt=innerWidth<760;if(nt!==TB){TB=nt;if(view.kind!=='over')refresh()}else if(view.kind!=='over')fit()});
+openAll();
+if(!store.get('s22hint')){$('#hint').classList.add('on')}
+$('#hintOk').onclick=()=>{$('#hint').classList.remove('on');store.set('s22hint','1')};
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170">
+<rect width="320" height="170" fill="white"/>
+<g stroke="#33465d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M127.0 20V147H193.0V20"/><path d="M127.0 33 193.0 147" stroke="#43689b" stroke-width="7"/><path d="M153.4 78.6v27"/><circle cx="153.4" cy="113.6" r="8" fill="#e5eef9"/><path d="M127.0 59Q133.0 60 139.73684210526315 55"/></g>
+<g fill="#18293f" font-family="Georgia, serif" font-style="italic" font-size="16"><text x="131.0" y="73">α</text></g>
+</svg>
