@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Карта задач №26</title>
+<link rel="stylesheet" href="map.css">
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="art-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path fill="var(--muted)" d="M0,0L10,5L0,10z"/>
+    </marker>
+  </defs>
+</svg>
+
+<div class="app">
+  <header class="toolbar">
+    <a href="../../index.html" class="catalog-link">Все карты</a>
+    <div class="brand"><h1>№26 · Динамика</h1><span class="partial" id="partial"></span></div>
+    <nav class="crumbs" id="crumbs" aria-label="Навигация по уровням"></nav>
+    <div class="seg" role="group" aria-label="Маршрут">
+      <button id="rt-core" data-route="core" aria-pressed="false">Основной</button>
+      <button id="rt-ext" data-route="ext" aria-pressed="false">+ Расширенный</button>
+      <button id="rt-all" data-route="all" aria-pressed="true">Все</button>
+    </div>
+    <div class="seg" role="group" aria-label="Источники" title="Какие задачи показывать">
+      <button data-cat="A" aria-pressed="false">Подтверждённые</button>
+      <button data-cat="B" aria-pressed="true">С сомнительными</button>
+    </div>
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Поиск: тема, приём, ID задачи" autocomplete="off" aria-label="Поиск по теме, приёму и ID">
+      <div class="results" id="results" hidden></div>
+    </div>
+    <button class="tbtn" id="btn-thumbs" aria-pressed="true">Картинки</button>
+    <button class="tbtn" id="btn-route">Маршрут</button>
+    <button class="tbtn" id="btn-legend">Легенда</button>
+    <button class="tbtn" id="btn-reg">Реестр</button>
+  </header>
+  <div class="stage">
+    <div class="viewport" id="vp" aria-label="Карта задач">
+      <div class="world" id="world"></div>
+      <div class="hint" id="hint"><span id="hint-t"></span><button id="hint-x" aria-label="Скрыть подсказку">×</button></div>
+      <div class="zoomctl">
+        <button id="z-in" aria-label="Приблизить">+</button>
+        <button id="z-out" aria-label="Отдалить">−</button>
+        <button id="z-fit" class="fit" aria-label="Показать всё">всё</button>
+      </div>
+    </div>
+    <aside class="panel" id="panel" hidden aria-label="Карточка задачи"></aside>
+  </div>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="m-box" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <div class="m-head"><h2 id="m-title"></h2><div id="m-tabs"></div><button class="tbtn" id="m-close">Закрыть</button></div>
+    <div class="m-body" id="m-body"></div>
+  </div>
+</div>
+
+<script src="../../assets/vendor/dagre.js"></script>
+<script src="data.js"></script>
+<script src="map.js"></script>
+
+</body>
+</html>
