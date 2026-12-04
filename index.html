@@ -8833,7 +8833,6 @@ NODES.forEach(n => {
     : reqIn === 0 ? 'вход'
     : reqIn >= 2 ? 'объединяет'
     : anyOut === 0 ? 'конец ветки' : '';
-  n.isEnd = anyOut === 0 && anyIn > 0;
 });
 const code = id => { const t = TASKS[id]; return t.sec + '-' + String(t.n).padStart(2, '0'); };
 const ROUTE_TXT = {core:'Основной', ext:'Расширенный', later:'Можно отложить'};
@@ -9262,7 +9261,7 @@ function repText(n){
   const noSrc = [n.id].concat(n.practice).filter(i => !TASKS[i].labels.length);
   if (noSrc.length) lines.push(`<li><b>Источник не найден:</b> <span class="mono">${noSrc.map(i => '#' + i).join(', ')}</span></li>`);
   return `<ul class="plain small">${lines.join('')}</ul>
-    <p class="small muted">Частота на реальном ЕГЭ не установлена. Единица подсчёта: задача банка; в группе ${n.groupSize} ${plural(n.groupSize,'вариант','варианта','вариантов')}. Метка источника взята из банка задач и не проверялась по первоисточнику; число вариантов в банке не равно вероятности встретить задачу на экзамене.</p>`;
+    <p class="small muted">В банке у этой группы ${n.groupSize} ${plural(n.groupSize,'вариант','варианта','вариантов')}. Частота на реальном ЕГЭ не установлена. Метки собраны из банка и из результатов поиска. В условиях задач поисковые находки помечены отдельно. Сверка с первоисточниками ещё предстоит.</p>`;
 }
 function plural(n, a, b, c){ const m10 = n % 10, m100 = n % 100; if (m10 === 1 && m100 !== 11) return a; if (m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20)) return b; return c; }
 function renderPanel(){
@@ -9301,7 +9300,7 @@ function renderPanel(){
     <section class="sec"><h3>Встречаемость: на чём основана оценка</h3>${repText(n)}</section>
     ${n.practice.length ? `<section class="sec"><h3>Дополнительная практика · ${n.practice.length}</h3>
       <p class="small muted" style="margin-bottom:8px">Та же модель и логика решения; отличаются числа, обозначения или искомая величина.</p>
-      ${n.practice.map(p => { const t = TASKS[p]; const note = n.practiceNote[p]; return `<details class="pr" id="pr-${p}"><summary><span class="mono">${code(p)} · #${p}</span><span class="muted">${esc(t.src || 'источник не указан')}</span>${note?`<span class="note">${esc(note)}</span>`:''}</summary><div class="pr-body">${condBlock(p)}</div></details>`; }).join('')}
+      ${n.practice.map(p => { const t = TASKS[p]; const note = n.practiceNote[p]; return `<details class="pr" id="pr-${p}"><summary><span class="mono">${code(p)} · #${p}</span><span class="muted">${esc(t.src || 'в банке источник не указан')}</span>${note?`<span class="note">${esc(note)}</span>`:''}</summary><div class="pr-body">${condBlock(p)}</div></details>`; }).join('')}
     </section>` : ''}
   </div>`;
   panel.hidden = false;
@@ -9556,7 +9555,7 @@ function registryRows(){
     if (t.excluded){ status = 'Исключена'; stCode = 'ex'; reason = t.excluded; }
     else if (nodeById.has(t.id)){ const n = nodeById.get(t.id); status = 'Основной узел' + (n.order ? `, шаг ${n.order}` : ''); stCode = 'node'; model = `<span class="chip" style="--bc:${brColor(n.branch)}">${n.branch}</span> ${esc(n.title)}`; reason = n.practice.length ? `Группа из ${n.practice.length + 1}` : 'Единственная в группе'; }
     else { const n = nodeById.get(practiceOf.get(t.id)); status = 'Доп. практика'; stCode = 'pr'; model = `к <button class="lnk" data-go="${n.id}">${code(n.id)} ${esc(n.title)}</button>`; reason = n.practiceNote[t.id] || 'Та же модель; отличаются числа, обозначения или искомая величина.'; }
-    return {t, stCode, html:`<tr class="${stCode==='ex'?'ex':''}"><td class="mono">${t.sec}-${String(t.n).padStart(2,'0')}</td><td class="mono"><a href="${t.url}" target="_blank" rel="noopener">#${t.id}</a>${stCode!=='ex'?` <button class="lnk" data-go="${t.id}" title="Показать на карте">на карте</button>`:''}</td><td>${esc(t.src || '')}${t.found ? `${t.src ? '<br>' : ''}<span class="muted">найдено:</span> ${t.found.map(f => esc(f.text)).join('; ')}` : (t.src ? '' : '<span class="muted">не найден</span>')}</td><td>${status}</td><td>${model}</td><td>${esc(reason)}</td></tr>`, hay: norm([t.id, t.src, (t.found||[]).map(f => f.text).join(' '), status, model.replace(/<[^>]+>/g,''), reason].join(' '))};
+    return {t, stCode, html:`<tr class="${stCode==='ex'?'ex':''}"><td class="mono">${t.sec}-${String(t.n).padStart(2,'0')}</td><td class="mono"><a href="${t.url}" target="_blank" rel="noopener">#${t.id}</a>${stCode!=='ex'?` <button class="lnk" data-go="${t.id}" title="Показать на карте">на карте</button>`:''}</td><td>${esc(t.src || '')}${t.found ? `${t.src ? '<br>' : ''}<span class="muted">найдено:</span> ${t.found.map(f => esc(f.text)).join('; ')}` : (t.src ? '' : '<span class="muted">в банке не указан</span>')}</td><td>${status}</td><td>${model}</td><td>${esc(reason)}</td></tr>`, hay: norm([t.id, t.src, (t.found||[]).map(f => f.text).join(' '), status, model.replace(/<[^>]+>/g,''), reason].join(' '))};
   });
   return rows;
 }
@@ -9578,7 +9577,7 @@ function howtoHTML(){
     <p>Для новой задачи нужны условие, рисунок и источник. Проверьте ID в реестре. Для новой модели добавьте узел и поясните его связи. Вариант уже известной модели добавьте в практику существующего узла.</p>
     <p>Следующий раздел — статика. Для него преподаватель передаст отдельный PDF банка задач.</p>
     <h3>Как устроены данные</h3>
-    <p class="small">Все задачи, ветки и связи хранятся внутри этого HTML в <span class="mono">window.MAP_DATA</span>. ID узла совпадает с ID задачи в банке. У каждой связи есть тип (<span class="mono">req</span>: обязательная предпосылка, <span class="mono">use</span>: полезная связь) и объяснение. При сборке проверяется, что все ссылки между узлами разрешаются, а обязательные предпосылки не образуют циклов; основной маршрут идёт только через задачи основного маршрута и в порядке предпосылок.</p>`;
+    <p class="small">Все задачи, ветки и связи хранятся внутри этого HTML в <span class="mono">window.MAP_DATA</span>. ID узла совпадает с ID задачи в банке. У каждой связи есть тип (<span class="mono">req</span>: обязательная предпосылка, <span class="mono">use</span>: полезная связь) и объяснение. После изменения карты проверьте, что обе задачи каждой связи есть среди узлов и что обязательные связи не образуют циклов. У каждого шага основного маршрута обязательные предпосылки должны входить в тот же маршрут и стоять раньше.</p>`;
 }
 $('#btn-reg').onclick = () => openModal('Реестр и охват', [
   {name:'Охват и ограничения', html:coverageHTML},
