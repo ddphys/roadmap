@@ -1,7 +1,7 @@
-# Статика №22
+# Statics 22
 
-[Рабочая карта](../maps/22/statics.html) содержит 30 задач в 13 узлах. Ещё три задачи сохранены в реестре исключённых. Данные карты лежат в `maps/22/data.js`.
+The [live map](../maps/22/statics.html) contains 30 problems in 13 nodes. The exclusion register retains three more. Map data lives in `maps/22/data.js`.
 
-## Что дальше
+## Next steps
 
-Сверить предварительные категории источников по исходным материалам. При проверке рисунков различать 11 исходных и 19 схем, построенных по условиям.
+Check provisional source categories against the originals. When reviewing figures, distinguish the 11 originals from the 19 diagrams drawn from problem statements.

@@ -1,2094 +1,2094 @@
-# Сверка 119 задач по динамике
+# Audit of 119 dynamics problems
 
-[Итоги и таблица изменений](README.md) · [Методика и корпус](method.md) · [JSON](audit.json)
+[Results and proposed changes](README.md) · [Method and corpus](method.md) · [JSON](audit.json)
 
-Переходы по текущей категории · [первая](#категория-1) · [вторая](#категория-2) · [исключены](#категория-3)
+Current category · [1](#category-1) · [2](#category-2) · [3 (excluded)](#category-3)
 
-В заголовке карточки указан ID банка. У каждой публикации своя оценка сходства. Итоговый статус относится ко всей проверке карточки. «Совпадение» означает одинаковые физические данные, связи и вопрос с учётом оговорённых различий в редакции. Факт проведения экзамена оценивается отдельно. Для ZIP дана страница PDF внутри архива. Годы и номера из перепечаток приведены по их авторам.
+Headings use bank IDs. Map labels below quote the original records. Each publication has its own similarity rating. The overall finding covers the entire card. A match requires the same physical data, relationships and question, allowing the stated editorial differences. Exam use is assessed separately. ZIP page numbers refer to the enclosed PDF. Reprint years and numbers follow their authors.
 
-## Категория 1
+## Category 1
 
 [47412](#id-47412), [166019](#id-166019), [186552](#id-186552), [158831](#id-158831), [158974](#id-158974), [177351](#id-177351), [159048](#id-159048), [18315](#id-18315), [78750](#id-78750), [136822](#id-136822), [125661](#id-125661), [113723](#id-113723), [199834](#id-199834), [18311](#id-18311), [30738](#id-30738), [98138](#id-98138), [34611](#id-34611), [38781](#id-38781), [177763](#id-177763), [179615](#id-179615), [183342](#id-183342), [125663](#id-125663), [160060](#id-160060), [198826](#id-198826), [18307](#id-18307), [160101](#id-160101), [25394](#id-25394), [166516](#id-166516), [185872](#id-185872), [112655](#id-112655), [47411](#id-47411), [27107](#id-27107)
 
 ### ID 47412
 
-**Тяга под углом, ускорение при 30°** · 07-01 · основная · №47412 «Сила под углом: равномерно → ускорение»
+**Angled pull, acceleration at 30°** · 07-01 · main · #47412 “Angled force, uniform motion → acceleration”
 
-**В карте · 1.** Основная волна 2012 · ЕГЭ 2011, вариант 01-2, C2
+**Map · 1.** Основная волна 2012 · ЕГЭ 2011, вариант 01-2, C2
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Шабалин и др. · архив задач · 2011 · вариант / группа 01-2 · № С2](https://sverh-zadacha.ucoz.ru/ege/shabalin/mehanika/mehanika.html) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 7984](https://phys-ege.sdamgia.ru/problem?id=7984) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25727](https://phys-ege.sdamgia.ru/problem?id=25727) — совпадение (вторичный ресурс).
-- [Механика С · архив · № 29](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — совпадение (вторичный ресурс).
+- [Shabalin et al. · problem archive · 2011 · paper / group 01-2 · № С2](https://sverh-zadacha.ucoz.ru/ege/shabalin/mehanika/mehanika.html) — match (secondary source).
+- [Reshu EGE · Type D29 C2 · № 7984](https://phys-ege.sdamgia.ru/problem?id=7984) — match (secondary source).
+- [Reshu EGE · Type 26 · № 25727](https://phys-ege.sdamgia.ru/problem?id=25727) — match (secondary source).
+- [Mechanics C · archive · № 29](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — match (secondary source).
 
-μ=0,1 и переход 45→30° совпадают. В С2 нет требования обоснования. Архив даёт 2011, 01-2, а Д29 №7984 — резерв 24.06.2016, вариант 2. Это не подтверждает и не исключает 2012.
+μ=0.1 and 45→30° match. C2 omits justification. The archive gives 2011 paper 01-2 and D29 #7984 reserve day 24.06.2016 paper 2. Neither settles 2012.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Найти сканы 2012 и 01-2, установить повторяемость.
+**Still to check.** Find scans for 2012 and 01-2 to check reuse.
 
 ### ID 166019
 
-**Тяга под углом, ускорение при 45°** · 07-02 · практика · №47412 «Сила под углом: равномерно → ускорение»
+**Angled pull, acceleration at 45°** · 07-02 · practice · #47412 “Angled force, uniform motion → acceleration”
 
-**В карте · 1.** Основная волна 2012
+**Map · 1.** Основная волна 2012
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Шабалин и др. · архив задач · 2011 · вариант / группа 01-2 · № С2](https://sverh-zadacha.ucoz.ru/ege/shabalin/mehanika/mehanika.html) — числа (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 7984](https://phys-ege.sdamgia.ru/problem?id=7984) — числа (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25727](https://phys-ege.sdamgia.ru/problem?id=25727) — числа (вторичный ресурс).
-- [Механика С · архив · № 29](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — числа (вторичный ресурс).
+- [Shabalin et al. · problem archive · 2011 · paper / group 01-2 · № С2](https://sverh-zadacha.ucoz.ru/ege/shabalin/mehanika/mehanika.html) — numbers (secondary source).
+- [Reshu EGE · Type D29 C2 · № 7984](https://phys-ege.sdamgia.ru/problem?id=7984) — numbers (secondary source).
+- [Reshu EGE · Type 26 · № 25727](https://phys-ege.sdamgia.ru/problem?id=25727) — numbers (secondary source).
+- [Mechanics C · archive · № 29](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — numbers (secondary source).
 
-У найденного прототипа μ=0,1 и 45→30°, здесь 0,2 и 60→45°. Тот же вопрос и переход от равномерного движения. Дата соседней карточки непереносима.
+Prototype μ=0.1 and 45→30° versus 0.2 and 60→45° here. Same question and transition from uniform motion. The adjacent card’s date cannot transfer.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Проверить варианты основной волны 2012 с μ=0,2.
+**Still to check.** Check 2012 main papers for μ=0.2.
 
 ### ID 186552
 
-**Соскальзывание с доски, найти трение** · 07-05 · основная · №186552 «Брусок соскальзывает с доски»
+**Sliding off a board, find friction** · 07-05 · main · #186552 “Block sliding off board”
 
-**В карте · 1.** ЕГЭ 2026 резервная волна, Центр
+**Map · 1.** ЕГЭ 2026 резервная волна, Центр
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 51053](https://phys-ege.sdamgia.ru/problem?id=51053) — прототип (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 51053](https://phys-ege.sdamgia.ru/problem?id=51053) — prototype (secondary source).
 
-Есть резерв 22.06.2026 со ссылкой на подборку Школково. При тех же 2 кг и 8 Н там m=1 кг, t=1 с, дано μ=0,2, ищут L. Здесь 0,6 кг, 2 с, 60 см, ищут μ. Рисунок сходен.
+The 22.06.2026 reserve entry cites Shkolkovo. Both use 2 kg and 8 N with similar figures. There m=1 kg, t=1 s, μ=0.2 and L is unknown. Here 0.6 kg, 2 s and 60 cm are given to find μ.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Получить вариант Центра с обратным вопросом, исключить круговую ссылку.
+**Still to check.** Get the Central region paper with the inverse question. Rule out circular citation.
 
 ### ID 158831
 
-**Доска 4 кг, минимальное трение** · 07-08 · практика · №158974 «Доска на шероховатом столе»
+**4 kg board, minimum friction** · 07-08 · practice · #158974 “Board on rough table”
 
-**В карте · 1.** ЕГКР 18.12.25
+**Map · 1.** ЕГКР 18.12.25
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [ЕГКР 18.12 · копия с грифом ФИПИ у OnlyEGE · 2025 · вариант / группа 952 · № 26 · PDF с. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var952.pdf#page=7) — совпадение (вторичный ресурс).
-- [OnlyEGE · датировка ЕГКР 18.12 · 2025](https://onlyege.ru/egkr-po-fizike-18-dekabrya-2025-goda-11-klass-moskva-varianty-i-razbor/) — контроль (вторичный ресурс).
-- [ЕГКР 18.12 · копия с грифом ФИПИ у OnlyEGE · 2025 · вариант / группа 951 · № 26 · PDF с. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var951.pdf#page=7) — прототип (вторичный ресурс).
+- [EGKR 18.12 · OnlyEGE copy bearing FIPI mark · 2025 · paper / group 952 · № 26 · PDF p. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var952.pdf#page=7) — match (secondary source).
+- [OnlyEGE · dating EGKR 18.12 · 2025](https://onlyege.ru/egkr-po-fizike-18-dekabrya-2025-goda-11-klass-moskva-varianty-i-razbor/) — control (secondary source).
+- [EGKR 18.12 · OnlyEGE copy bearing FIPI mark · 2025 · paper / group 951 · № 26 · PDF p. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var951.pdf#page=7) — prototype (secondary source).
 
-В копии 952 совпали 4 и 1 кг, тяга доски вправо 25 Н, μ₂=0,15 и минимум μ₁. В 951 ищут силу. Дата на странице публикации.
+Copy 952 matches 4 and 1 kg, a 25 N rightward pull on the board, μ₂=0.15 and minimum μ₁. Paper 951 asks for force. Date from publication page.
 
-**Предлагается категория 1.** Условно оставить по полной нумерованной копии ЕГКР. При требовании официального адреса перенести в 2.
+**Proposed category 1.** Retain provisionally based on a complete numbered EGKR copy. Move to 2 if an official host is required.
 
-**Осталось проверить.** Запросить экземпляр организатора ЕГКР с датой 18.12.
+**Still to check.** Request the organizer’s EGKR copy dated 18.12.
 
 ### ID 158974
 
-**Доска 6 кг, предельная тяга за доску** · 07-09 · основная · №158974 «Доска на шероховатом столе»
+**6 kg board, limiting pull on board** · 07-09 · main · #158974 “Board on rough table”
 
-**В карте · 1.** ЕГКР 18.12.25
+**Map · 1.** ЕГКР 18.12.25
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [ЕГКР 18.12 · копия с грифом ФИПИ у OnlyEGE · 2025 · вариант / группа 951 · № 26 · PDF с. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var951.pdf#page=7) — совпадение (вторичный ресурс).
-- [OnlyEGE · датировка ЕГКР 18.12 · 2025](https://onlyege.ru/egkr-po-fizike-18-dekabrya-2025-goda-11-klass-moskva-varianty-i-razbor/) — контроль (вторичный ресурс).
-- [ЕГКР 18.12 · копия с грифом ФИПИ у OnlyEGE · 2025 · вариант / группа 952 · № 26 · PDF с. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var952.pdf#page=7) — прототип (вторичный ресурс).
+- [EGKR 18.12 · OnlyEGE copy bearing FIPI mark · 2025 · paper / group 951 · № 26 · PDF p. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var951.pdf#page=7) — match (secondary source).
+- [OnlyEGE · dating EGKR 18.12 · 2025](https://onlyege.ru/egkr-po-fizike-18-dekabrya-2025-goda-11-klass-moskva-varianty-i-razbor/) — control (secondary source).
+- [EGKR 18.12 · OnlyEGE copy bearing FIPI mark · 2025 · paper / group 952 · № 26 · PDF p. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var952.pdf#page=7) — prototype (secondary source).
 
-В копии 951 совпали 6 и 1 кг, 0,35 и 0,25, вопрос о Fmax. В 952 спросили минимум трения. Номер работы читается на бланке.
+Copy 951 matches 6 and 1 kg, 0.35 and 0.25, and Fmax as unknown. Paper 952 asks for minimum friction. Paper number visible on form.
 
-**Предлагается категория 1.** Условно оставить по полной нумерованной копии ЕГКР. При требовании официального адреса перенести в 2.
+**Proposed category 1.** Retain provisionally based on a complete numbered EGKR copy. Move to 2 if an official host is required.
 
-**Осталось проверить.** Сверить дату и файл с архивом организатора ЕГКР.
+**Still to check.** Check date and file against the EGKR organizer’s archive.
 
 ### ID 177351
 
-**Тяга влево 48 Н, минимум трения** · 07-11 · практика · №158974 «Доска на шероховатом столе»
+**48 N leftward pull, minimum friction** · 07-11 · practice · #158974 “Board on rough table”
 
-**В карте · 1.** ФИПИ
+**Map · 1.** ФИПИ
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [ЕГКР 18.12 · копия с грифом ФИПИ у OnlyEGE · 2025 · вариант / группа 952 · № 26 · PDF с. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var952.pdf#page=7) — числа (вторичный ресурс).
-- [ЕГКР 18.12 · копия с грифом ФИПИ у OnlyEGE · 2025 · вариант / группа 951 · № 26 · PDF с. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var951.pdf#page=7) — прототип (вторичный ресурс).
+- [EGKR 18.12 · OnlyEGE copy bearing FIPI mark · 2025 · paper / group 952 · № 26 · PDF p. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var952.pdf#page=7) — numbers (secondary source).
+- [EGKR 18.12 · OnlyEGE copy bearing FIPI mark · 2025 · paper / group 951 · № 26 · PDF p. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var951.pdf#page=7) — prototype (secondary source).
 
-В 952 вместо 6 и 2 кг, 48 Н, 0,2 взяты 4 и 1 кг, 25 Н, 0,15. Вправо вместо влево — зеркальный выбор оси. В обоих случаях ищут μ₁. В 951 другая неизвестная.
+952 uses 4 and 1 kg, 25 N and 0.15 versus 6 and 2 kg, 48 N and 0.2. Right versus left mirrors the axis. Both ask for μ₁. Paper 951 changes the unknown.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Найти запись ФИПИ с 48 Н и её идентификатор.
+**Still to check.** Find the 48 N FIPI record and ID.
 
 ### ID 159048
 
-**Доска 6 кг, предельная тяга за груз** · 07-12 · основная · №159048 «Тянем верхний груз»
+**6 kg board, limiting pull on load** · 07-12 · main · #159048 “Pulling the upper load”
 
-**В карте · 1.** ЕГКР 18.12.25
+**Map · 1.** ЕГКР 18.12.25
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ЕГКР 18.12 · копия с грифом ФИПИ у OnlyEGE · 2025 · вариант / группа 951 · № 26 · PDF с. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var951.pdf#page=7) — прототип (вторичный ресурс).
-- [ЕГКР 18.12 · копия с грифом ФИПИ у OnlyEGE · 2025 · вариант / группа 952 · № 26 · PDF с. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var952.pdf#page=7) — прототип (вторичный ресурс).
+- [EGKR 18.12 · OnlyEGE copy bearing FIPI mark · 2025 · paper / group 951 · № 26 · PDF p. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var951.pdf#page=7) — prototype (secondary source).
+- [EGKR 18.12 · OnlyEGE copy bearing FIPI mark · 2025 · paper / group 952 · № 26 · PDF p. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var952.pdf#page=7) — prototype (secondary source).
 
-В 951 тянут доску, в карте груз. Изменены уравнение для силы трения покоя, масса груза 1→3 кг и оба коэффициента. В 952 также тянут доску.
+951 pulls the board and the map pulls the load. The static friction equation, load mass (1→3 kg) and both coefficients change. 952 also pulls the board.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Сверить остальные комплекты ЕГКР 18.12.2025.
+**Still to check.** Check other 18.12.2025 EGKR sets.
 
 ### ID 18315
 
-**Брусок на наклонной нити над подвижной доской** · 07-15 · основная · №18315 «Брусок на нити, доска под ним»
+**Block on angled string above moving board** · 07-15 · main · #18315 “Block on string above board”
 
-**В карте · 1.** Досрочная волна 2015
+**Map · 1.** Досрочная волна 2015
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Архив Сверх-задача · досрочный · 2015 · вариант / группа 010 · № 29](https://sverh-zadacha.ucoz.ru/ege/2015real/010-do/2015-010.htm) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 6910](https://phys-ege.sdamgia.ru/problem?id=6910) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25717](https://phys-ege.sdamgia.ru/problem?id=25717) — совпадение (вторичный ресурс).
-- [ВПР-ЕГЭ · «Механика» · № 130 · PDF с. 9](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=9) — совпадение (вторичный ресурс).
+- [Sverh-Zadacha archive · early session · 2015 · paper / group 010 · № 29](https://sverh-zadacha.ucoz.ru/ege/2015real/010-do/2015-010.htm) — match (secondary source).
+- [Reshu EGE · Type D29 C2 · № 6910](https://phys-ege.sdamgia.ru/problem?id=6910) — match (secondary source).
+- [Reshu EGE · Type 26 · № 25717](https://phys-ege.sdamgia.ru/problem?id=25717) — match (secondary source).
+- [VPR-EGE · Mechanics · № 130 · PDF p. 9](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=9) — match (secondary source).
 
-У 010 и Д29 совпали 1 кг, 30°, 0,2, равномерность и вопрос о F. №6910 даёт 21.03.2015. №25717 добавляет обоснование. Номер 010 известен из перепечатки.
+010 and D29 match 1 kg, 30°, 0.2, uniform motion and unknown F. #6910 gives 21.03.2015. #25717 adds justification. Number 010 comes from a reprint.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Получить подлинник досрочного 010.
+**Still to check.** Get original early paper 010.
 
 ### ID 78750
 
-**Доска с блоком, найти массу бруска** · 07-17 · практика · №136822 «Доска и брусок через блок на стене»
+**Board with pulley, block mass** · 07-17 · practice · #136822 “Board and block connected over wall pulley”
 
-**В карте · 1.** ЕГЭ 2026 основная волна, Сибирь · ЕГЭ 31.03.2022, досрочная волна; ЕГЭ 04.06.2024, основная волна
+**Map · 1.** ЕГЭ 2026 основная волна, Сибирь · ЕГЭ 31.03.2022, досрочная волна; ЕГЭ 04.06.2024, основная волна
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 29066](https://phys-ege.sdamgia.ru/problem?id=29066) — совпадение (вторичный ресурс).
-- [ФИПИ · демоверсия · 2026 · № 26 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — прототип (официальная публикация).
-- [ФИПИ · рекомендации учителям · 2024 · № пр.14 · PDF с. 18](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2024/fi_mr_2024.pdf#page=18) — прототип (официальная публикация).
+- [Reshu EGE · Type 26 · № 29066](https://phys-ege.sdamgia.ru/problem?id=29066) — match (secondary source).
+- [FIPI · sample paper · 2026 · № 26 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — prototype (official publication).
+- [FIPI · teacher recommendations · 2024 · № пр.14 · PDF p. 18](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2024/fi_mr_2024.pdf#page=18) — prototype (official publication).
 
-Совпали именно 6 Н, 0,8 кг, 1 м/с² и вопрос о m. №29066 перечисляет 31.03.2022 (вариант 1), 04.06.2024 (ДВ), 11.06.2026 (Сибирь, Школково). В демо и примере 14 задано m, ищут F.
+6 N, 0.8 kg, 1 m/s² and unknown m match. #29066 lists 31.03.2022 (paper 1), 04.06.2024 (Far East) and 11.06.2026 (Siberia, Shkolkovo). The sample and example 14 give m and ask for F.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Сверить каждый из трёх КИМ, особенно сибирский, вне цепочки Школково.
+**Still to check.** Check all three papers independently of Shkolkovo, especially Siberia.
 
 ### ID 136822
 
-**Доска с блоком, сила при заданном ускорении** · 07-19 · основная · №136822 «Доска и брусок через блок на стене»
+**Board with pulley, force for given acceleration** · 07-19 · main · #136822 “Board and block connected over wall pulley”
 
-**В карте · 1.** Демоверсия 2026
+**Map · 1.** Демоверсия 2026
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ФИПИ · демоверсия · 2026 · № 26 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — совпадение (официальная публикация).
-- [ФИПИ · рекомендации учителям · 2024 · № пр.14 · PDF с. 18](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2024/fi_mr_2024.pdf#page=18) — совпадение (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 43833](https://phys-ege.sdamgia.ru/problem?id=43833) — совпадение (вторичный ресурс).
+- [FIPI · sample paper · 2026 · № 26 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — match (official publication).
+- [FIPI · teacher recommendations · 2024 · № пр.14 · PDF p. 18](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2024/fi_mr_2024.pdf#page=18) — match (official publication).
+- [Reshu EGE · Type 26 · № 43833](https://phys-ege.sdamgia.ru/problem?id=43833) — match (secondary source).
 
-0,8 кг, 200 г, μ₁=0,5, μ₂=0,3, a=1 м/с², сила приложена к доске. В обоих PDF ищут F. В рекомендациях короче оборот о креплении блока.
+0.8 kg, 200 g, μ₁=0.5, μ₂=0.3, a=1 m/s², force on board. Both PDFs ask for F. The recommendations shorten the pulley attachment description.
 
-**Предлагается категория 1.** Само условие опубликовано ФИПИ. Метки конкретных дней требуют отдельной проверки.
+**Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Осталось проверить.** Для метки демо достаточно. Для реального дня нужен номер КИМ.
+**Still to check.** Sample label supported. Get a paper number for an actual exam day.
 
 ### ID 125661
 
-**Соскальзывание за 1 с, длина доски** · 07-20 · основная · №125661 «Через блок на стене + время»
+**Slides off in 1 s, board length** · 07-20 · main · #125661 “Wall pulley with time”
 
-**В карте · 1.** основная волна 2024
+**Map · 1.** основная волна 2024
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 38485](https://phys-ege.sdamgia.ru/problem?id=38485) — совпадение (вторичный ресурс).
-- [ФИПИ · предметные комиссии · 2025 · № 26 · PDF с. 171](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2025/fizika_mr_ege_2025.pdf#page=171) — прототип (официальная публикация).
+- [Reshu EGE · Type 26 · № 38485](https://phys-ege.sdamgia.ru/problem?id=38485) — match (secondary source).
+- [FIPI · subject commissions · 2025 · № 26 · PDF p. 171](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2025/fizika_mr_ege_2025.pdf#page=171) — prototype (official publication).
 
-В №38485 совпали 800 и 200 г, 1,2 Н, 0,2 и 1 с, в карте явно задан старт с края. Дата 04.06.2024 вторична. У ФИПИ доска 1 кг и 50 см, вопрос о времени.
+#38485 matches 800 and 200 g, 1.2 N, 0.2 and 1 s. The map specifies starting at the edge. Date 04.06.2024 is secondary. FIPI uses a 1 kg, 50 cm board and asks for time.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Найти основной КИМ с вопросом о длине.
+**Still to check.** Find the main paper asking for length.
 
 ### ID 113723
 
-**Соскальзывание за 1 с, найти силу** · 07-21 · практика · №125661 «Через блок на стене + время»
+**Slides off in 1 s, find force** · 07-21 · practice · #125661 “Wall pulley with time”
 
-**В карте · 1.** основная волна 2024
+**Map · 1.** основная волна 2024
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · предметные комиссии · 2025 · № 26 · PDF с. 171](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2025/fizika_mr_ege_2025.pdf#page=171) — прототип (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 38485](https://phys-ege.sdamgia.ru/problem?id=38485) — прототип (вторичный ресурс).
+- [FIPI · subject commissions · 2025 · № 26 · PDF p. 171](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2025/fizika_mr_ege_2025.pdf#page=171) — prototype (official publication).
+- [Reshu EGE · Type 26 · № 38485](https://phys-ege.sdamgia.ru/problem?id=38485) — prototype (secondary source).
 
-В материале комиссии 1 кг и 200 г вместо 10 и 2 кг, L=50 см и μ=0,2 совпали. Ищут t при 1,2 Н. №38485 ищет L. Нужна F при t=1 с.
+The commission uses 1 kg and 200 g versus 10 and 2 kg. L=50 cm and μ=0.2 match. It asks for t at 1.2 N. #38485 asks for L. Here find F at t=1 s.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Искать по сочетанию 10 кг, 0,5 м и 1 с в вариантах июня 2024.
+**Still to check.** Search June 2024 papers for 10 kg, 0.5 m and 1 s together.
 
 ### ID 199834
 
-**Доска с блоком, масса доски** · 07-26 · практика · №136822 «Доска и брусок через блок на стене»
+**Board with pulley, board mass** · 07-26 · practice · #136822 “Board and block connected over wall pulley”
 
-**В карте · 1.** ФИПИ
+**Map · 1.** ФИПИ
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · демоверсия · 2026 · № 26 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — прототип (официальная публикация).
-- [ФИПИ · рекомендации учителям · 2024 · № пр.14 · PDF с. 18](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2024/fi_mr_2024.pdf#page=18) — прототип (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 29066](https://phys-ege.sdamgia.ru/problem?id=29066) — прототип (вторичный ресурс).
+- [FIPI · sample paper · 2026 · № 26 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — prototype (official publication).
+- [FIPI · teacher recommendations · 2024 · № пр.14 · PDF p. 18](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2024/fi_mr_2024.pdf#page=18) — prototype (official publication).
+- [Reshu EGE · Type 26 · № 29066](https://phys-ege.sdamgia.ru/problem?id=29066) — prototype (secondary source).
 
-При 200 г, 0,5 и 0,3, a=1 дано F=6 Н и требуется M. У ФИПИ M=0,8 кг дано, ищут F. №29066 ищет m. Обратимость решения не подтверждает редакцию.
+Given 200 g, 0.5, 0.3, a=1 and F=6 N, find M. FIPI gives M=0.8 kg and asks for F. #29066 asks for m. Reversibility cannot establish this version.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Получить карточку банка с неизвестной M.
+**Still to check.** Get the bank card with unknown M.
 
 ### ID 18311
 
-**Тележка 1800 г, масса подвеса** · 07-27 · основная · №18311 «Тележка с грузиком: два режима»
+**1800 g cart, hanging mass** · 07-27 · main · #18311 “Cart and weight in two regimes”
 
-**В карте · 1.** Демидова 2019
+**Map · 1.** Демидова 2019
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип Д29 C2 · № 7988](https://phys-ege.sdamgia.ru/problem?id=7988) — числа (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25726](https://phys-ege.sdamgia.ru/problem?id=25726) — числа (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 38623](https://phys-ege.sdamgia.ru/problem?id=38623) — прототип (вторичный ресурс).
+- [Reshu EGE · Type D29 C2 · № 7988](https://phys-ege.sdamgia.ru/problem?id=7988) — numbers (secondary source).
+- [Reshu EGE · Type 26 · № 25726](https://phys-ege.sdamgia.ru/problem?id=25726) — numbers (secondary source).
+- [Reshu EGE · Type 26 · № 38623](https://phys-ege.sdamgia.ru/problem?id=38623) — prototype (secondary source).
 
-Те же 2 м/с² влево и равномерно вправо, но 450 вместо 1800 г. №7988 ссылается на 20.06.2016, вариант 1. В №38623 задано отношение 9 и ищут ускорение.
+Same 2 m/s² leftward and uniform motion rightward, but 450 versus 1800 g. #7988 cites 20.06.2016 paper 1. #38623 gives ratio 9 and asks for acceleration.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Издание Демидовой 2019, выходные данные и номер варианта с 1800 г.
+**Still to check.** Check Demidova 2019 publication details and paper number for 1800 g.
 
 ### ID 30738
 
-**Подъём на 32 см, скорость груза** · 07-31 · основная · №30738 «Брусок + груз + сила под углом»
+**32 cm rise, load speed** · 07-31 · main · #30738 “Block, load and angled force”
 
-**В карте · 1.** Демоверсия 2024 · ЕГЭ 06.06.2022, основная волна; ЕГЭ 2020
+**Map · 1.** Демоверсия 2024 · ЕГЭ 06.06.2022, основная волна; ЕГЭ 2020
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ФИПИ · демоверсия · 2024 · № 26 · PDF с. 8](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2024/fi_11_2024.zip) — совпадение (официальная публикация).
-- [ФИПИ · демоверсия · 2025 · № 26 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip) — совпадение (официальная публикация).
-- [Сверх-задача · помета «Реальный (?)» · 2022 · № 30](https://sverh-zadacha.ucoz.ru/ege/2022real/2022_11_II.htm) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 35348](https://phys-ege.sdamgia.ru/problem?id=35348) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 29763](https://phys-ege.sdamgia.ru/problem?id=29763) — прототип (вторичный ресурс).
-- [Школково · подборка · 2022 · № 30.3 · PDF с. 34](https://onlyege.ru/wp-content/uploads/2022/06/egefiz-real2022-shkolkova.pdf#page=34) — прототип (вторичный ресурс).
-- [Сверх-задача · год из заголовка подборки · 2020 · № 30.3](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/c1-c6/11_III.htm) — прототип (вторичный ресурс).
+- [FIPI · sample paper · 2024 · № 26 · PDF p. 8](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2024/fi_11_2024.zip) — match (official publication).
+- [FIPI · sample paper · 2025 · № 26 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip) — match (official publication).
+- [Sverh-Zadacha · marked “Real (?)” · 2022 · № 30](https://sverh-zadacha.ucoz.ru/ege/2022real/2022_11_II.htm) — match (secondary source).
+- [Reshu EGE · Type 26 · № 35348](https://phys-ege.sdamgia.ru/problem?id=35348) — match (secondary source).
+- [Reshu EGE · Type 26 · № 29763](https://phys-ege.sdamgia.ru/problem?id=29763) — prototype (secondary source).
+- [Shkolkovo · collection · 2022 · № 30.3 · PDF p. 34](https://onlyege.ru/wp-content/uploads/2022/06/egefiz-real2022-shkolkova.pdf#page=34) — prototype (secondary source).
+- [Sverh-Zadacha · year from collection heading · 2020 · № 30.3](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/c1-c6/11_III.htm) — prototype (secondary source).
 
-1 кг, 500 г, 9 Н под 30°, 32 см, μ=0,3. В демо «находится» вместо «находился». №35348 даёт также 04.06.2024. В пересказе 06.06.2022 тянут «груз», в подборках 30.3 пропущено μ. Отдельного КИМ 2020 нет.
+1 kg, 500 g, 9 N at 30°, 32 cm, μ=0.3. The sample uses present instead of past tense. #35348 also gives 04.06.2024. The 06.06.2022 account pulls the “load”. Collections 30.3 omit μ. No separate 2020 paper.
 
-**Предлагается категория 1.** Само условие опубликовано ФИПИ. Метки конкретных дней требуют отдельной проверки.
+**Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Осталось проверить.** Проверить даты 2020, 2022 и 2024 по полным вариантам, различать текст и стрелку F.
+**Still to check.** Check 2020, 2022 and 2024 dates against full papers. Distinguish wording from the F arrow.
 
 ### ID 98138
 
-**Три груза без скольжения, найти границу M** · 07-33 · основная · №98138 «Как одно целое с висящим грузом»
+**Three loads without slip, limit on M** · 07-33 · main · #98138 “Moving as one with a hanging load”
 
-**В карте · 1.** Демидова 2019
+**Map · 1.** Демидова 2019
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · демоверсия · 2022 · № 30 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2022/fi_11_2022.zip) — прототип (официальная публикация).
-- [Шабалин и др. · архив задач · 2011 · вариант / группа 201 · № С2](https://sverh-zadacha.ucoz.ru/ege/shabalin/mehanika/mehanika.html) — прототип (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25721](https://phys-ege.sdamgia.ru/problem?id=25721) — прототип (вторичный ресурс).
-- [ВПР-ЕГЭ · «Механика» · № 73 · PDF с. 5](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=5) — прототип (вторичный ресурс).
+- [FIPI · sample paper · 2022 · № 30 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2022/fi_11_2022.zip) — prototype (official publication).
+- [Shabalin et al. · problem archive · 2011 · paper / group 201 · № С2](https://sverh-zadacha.ucoz.ru/ege/shabalin/mehanika/mehanika.html) — prototype (secondary source).
+- [Reshu EGE · Type 26 · № 25721](https://phys-ege.sdamgia.ru/problem?id=25721) — prototype (secondary source).
+- [VPR-EGE · Mechanics · № 73 · PDF p. 5](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=5) — prototype (secondary source).
 
-Здесь m₁=m₂=0,4 кг, ищут M. В демо и варианте 201 задано M=1,2 кг и ищут m. №25721 даёт 2,4 кг и 0,3, в №73 ищут μ.
+Here m₁=m₂=0.4 kg, find M. The sample and paper 201 give M=1.2 kg and ask for m. #25721 gives 2.4 kg and 0.3. #73 asks for μ.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Проверить сборник Демидовой 2019 по вопросу именно о M.
+**Still to check.** Check Demidova 2019 specifically for unknown M.
 
 ### ID 34611
 
-**Три груза без скольжения, граница m** · 07-34 · практика · №98138 «Как одно целое с висящим грузом»
+**Three loads without slip, limit on m** · 07-34 · practice · #98138 “Moving as one with a hanging load”
 
-**В карте · 1.** Демидова 2019 · ЕГЭ 2011, вариант 201, C2 · Демоверсия ЕГЭ 2022; ЕГЭ 04.06.2024, основная волна
+**Map · 1.** Демидова 2019 · ЕГЭ 2011, вариант 201, C2 · Демоверсия ЕГЭ 2022; ЕГЭ 04.06.2024, основная волна
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ФИПИ · демоверсия · 2022 · № 30 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2022/fi_11_2022.zip) — совпадение (официальная публикация).
-- [Шабалин и др. · архив задач · 2011 · вариант / группа 201 · № С2](https://sverh-zadacha.ucoz.ru/ege/shabalin/mehanika/mehanika.html) — совпадение (вторичный ресурс).
-- [Архив Сверх-задача · 2016 · вариант / группа 063 · № 29](https://sverh-zadacha.ucoz.ru/ege/2016real/063/2016_063_II.htm) — совпадение (вторичный ресурс).
-- [Архивная копия КИМ · печатная с. 15 · 2024 · вариант / группа ФИ24105 · № 26 · PDF с. 8](https://sverh-zadacha.ucoz.ru/ege/2024real/egeh2024-1.pdf#page=8) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 26772](https://phys-ege.sdamgia.ru/problem?id=26772) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 38482](https://phys-ege.sdamgia.ru/problem?id=38482) — совпадение (вторичный ресурс).
-- [Механика С · архив · № 35](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — совпадение (вторичный ресурс).
+- [FIPI · sample paper · 2022 · № 30 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2022/fi_11_2022.zip) — match (official publication).
+- [Shabalin et al. · problem archive · 2011 · paper / group 201 · № С2](https://sverh-zadacha.ucoz.ru/ege/shabalin/mehanika/mehanika.html) — match (secondary source).
+- [Sverh-Zadacha archive · 2016 · paper / group 063 · № 29](https://sverh-zadacha.ucoz.ru/ege/2016real/063/2016_063_II.htm) — match (secondary source).
+- [Archived exam copy · printed p. 15 · 2024 · paper / group ФИ24105 · № 26 · PDF p. 8](https://sverh-zadacha.ucoz.ru/ege/2024real/egeh2024-1.pdf#page=8) — match (secondary source).
+- [Reshu EGE · Type 26 · № 26772](https://phys-ege.sdamgia.ru/problem?id=26772) — match (secondary source).
+- [Reshu EGE · Type 26 · № 38482](https://phys-ege.sdamgia.ru/problem?id=38482) — match (secondary source).
+- [Mechanics C · archive · № 35](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — match (secondary source).
 
-M=1,2 кг, μ=0,2, m₁=m₂=m, диапазон m. В демо второй сюжет №30. Архивы 2011 и 2016 без современного обоснования. Копия ФИ24105 совпадает, №26772 указывает 04.06.2024. Гриф копии не удостоверяет день.
+M=1.2 kg, μ=0.2, m₁=m₂=m, find the range of m. Second scenario in sample #30. Archives for 2011 and 2016 omit modern justification. Copy FI24105 matches. #26772 gives 04.06.2024. The approval mark cannot establish the day.
 
-**Предлагается категория 1.** Само условие опубликовано ФИПИ. Метки конкретных дней требуют отдельной проверки.
+**Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Осталось проверить.** Сверить Демидову 2019 отдельно и привязку ФИ24105 к дню.
+**Still to check.** Check Demidova 2019 separately and verify the day for FI24105.
 
 ### ID 38781
 
-**Подвес с пружиной, рабочая длина** · 07-39 · основная · №38781 «Пружина между висящими брусками»
+**Spring suspension, loaded length** · 07-39 · main · #38781 “Spring between hanging blocks”
 
-**В карте · 1.** ФИПИ | Досрочный вариант 2026 · ЕГЭ 2020 (подборка «Задачи разных лет»)
+**Map · 1.** ФИПИ | Досрочный вариант 2026 · ЕГЭ 2020 (подборка «Задачи разных лет»)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ФИПИ · рекомендации учителям · 2022 · № пр.28 · PDF с. 32](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=32) — совпадение (официальная публикация).
-- [ФИПИ · предметные комиссии · 2023 · № 2 · PDF с. 87](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2023/fizika_mr_ege_2023.pdf#page=87) — совпадение (официальная публикация).
-- [ФИПИ · предметные комиссии · 2024 · № 2 · PDF с. 108](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2024/fizika_mr_ege_2024.pdf#page=108) — совпадение (официальная публикация).
-- [ФИПИ · предметные комиссии · 2025 · № 2 · PDF с. 132](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2025/fizika_mr_ege_2025.pdf#page=132) — совпадение (официальная публикация).
-- [ФИПИ · предметные комиссии · 2026 · № 2 · PDF с. 143](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2026/fizika_mr_ege_2026.pdf#page=143) — совпадение (официальная публикация).
-- [Архивная копия КИМ · печатная с. 15 · 2024 · вариант / группа ФИ24109 · № 26 · PDF с. 8](https://sverh-zadacha.ucoz.ru/ege/2024real/egeh2024-3.pdf#page=8) — совпадение (вторичный ресурс).
-- [ВПР-ЕГЭ · досрочная подборка 1 · 2026 · № 26 · PDF с. 2](https://vpr-ege.ru/z6/e6-dvf-1.pdf#page=2) — совпадение (вторичный ресурс).
-- [Школково · разбор досрочного, ID 38781 · 2026 · № 26 · PDF с. 30](https://vpr-ege.ru/z6/e6-dvf-3.pdf#page=30) — совпадение (вторичный ресурс).
-- [Школково · повтор ID 38781 · 2026 · № 26 · PDF с. 8](https://vpr-ege.ru/z6/variant_2_dosrok_fizika_ege_26.pdf#page=8) — совпадение (вторичный ресурс).
-- [Сверх-задача · год из заголовка подборки · 2020 · № 30.6](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/c1-c6/11_III.htm) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 29780](https://phys-ege.sdamgia.ru/problem?id=29780) — совпадение (вторичный ресурс).
-- [ФИПИ · открытый вариант · 2026 · № 26 · PDF с. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Fiz_1_ege2026.zip) — прототип (официальная публикация).
+- [FIPI · teacher recommendations · 2022 · № пр.28 · PDF p. 32](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=32) — match (official publication).
+- [FIPI · subject commissions · 2023 · № 2 · PDF p. 87](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2023/fizika_mr_ege_2023.pdf#page=87) — match (official publication).
+- [FIPI · subject commissions · 2024 · № 2 · PDF p. 108](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2024/fizika_mr_ege_2024.pdf#page=108) — match (official publication).
+- [FIPI · subject commissions · 2025 · № 2 · PDF p. 132](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2025/fizika_mr_ege_2025.pdf#page=132) — match (official publication).
+- [FIPI · subject commissions · 2026 · № 2 · PDF p. 143](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2026/fizika_mr_ege_2026.pdf#page=143) — match (official publication).
+- [Archived exam copy · printed p. 15 · 2024 · paper / group ФИ24109 · № 26 · PDF p. 8](https://sverh-zadacha.ucoz.ru/ege/2024real/egeh2024-3.pdf#page=8) — match (secondary source).
+- [VPR-EGE · early collection 1 · 2026 · № 26 · PDF p. 2](https://vpr-ege.ru/z6/e6-dvf-1.pdf#page=2) — match (secondary source).
+- [Shkolkovo · early session review, ID 38781 · 2026 · № 26 · PDF p. 30](https://vpr-ege.ru/z6/e6-dvf-3.pdf#page=30) — match (secondary source).
+- [Shkolkovo · repeated ID 38781 · 2026 · № 26 · PDF p. 8](https://vpr-ege.ru/z6/variant_2_dosrok_fizika_ege_26.pdf#page=8) — match (secondary source).
+- [Sverh-Zadacha · year from collection heading · 2020 · № 30.6](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/c1-c6/11_III.htm) — match (secondary source).
+- [Reshu EGE · Type 26 · № 29780](https://phys-ege.sdamgia.ru/problem?id=29780) — match (secondary source).
+- [FIPI · open paper · 2026 · № 26 · PDF p. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Fiz_1_ege2026.zip) — prototype (official publication).
 
-800 и 400 г, k=80 Н/м, 10 см, μ=0,2, ищут L. В ФИ24109 и рекомендациях тот же вопрос. Публикации 2026 повторяют ID. №29780 указывает 06.06.2022, подборка 30.6 — 2020. В открытом 2026 другие массы и ищут k.
+800 and 400 g, k=80 N/m, 10 cm, μ=0.2, find L. Same question in FI24109 and the recommendations. The 2026 publications repeat the ID. #29780 gives 06.06.2022 and collection 30.6 gives 2020. Open 2026 changes masses and asks for k.
 
-**Предлагается категория 1.** Само условие опубликовано ФИПИ. Метки конкретных дней требуют отдельной проверки.
+**Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Осталось проверить.** Проверить оригиналы дней 2020, 2022, ФИ24109 и досрочного 2026.
+**Still to check.** Check original 2020 and 2022 papers, FI24109 and early 2026.
 
 ### ID 177763
 
-**Растяжение 2 см, масса каждого бруска** · 07-40 · практика · №38781 «Пружина между висящими брусками»
+**2 cm extension, mass of each block** · 07-40 · practice · #38781 “Spring between hanging blocks”
 
-**В карте · 1.** ФИПИ | Досрочный вариант 2026
+**Map · 1.** ФИПИ | Досрочный вариант 2026
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [ВПР-ЕГЭ · досрочная подборка 2 · 2026 · № 26 · PDF с. 14](https://vpr-ege.ru/z6/e6-dvf-2.pdf#page=14) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 48537](https://phys-ege.sdamgia.ru/problem?id=48537) — совпадение (вторичный ресурс).
-- [ФИПИ · рекомендации учителям · 2022 · № пр.28 · PDF с. 32](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=32) — прототип (официальная публикация).
-- [ФИПИ · открытый вариант · 2026 · № 26 · PDF с. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Fiz_1_ege2026.zip) — прототип (официальная публикация).
+- [VPR-EGE · early collection 2 · 2026 · № 26 · PDF p. 14](https://vpr-ege.ru/z6/e6-dvf-2.pdf#page=14) — match (secondary source).
+- [Reshu EGE · Type 26 · № 48537](https://phys-ege.sdamgia.ru/problem?id=48537) — match (secondary source).
+- [FIPI · teacher recommendations · 2022 · № пр.28 · PDF p. 32](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=32) — prototype (official publication).
+- [FIPI · open paper · 2026 · № 26 · PDF p. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Fiz_1_ege2026.zip) — prototype (official publication).
 
-800 г = 0,8 кг. Совпали 80 Н/м, 0,2 и вопрос о m. №48537 даёт 31.03.2026 без номера. В примере 28 ищут L, в открытом 2026 — k. №179615 повторяет физическое условие.
+800 g = 0.8 kg. 80 N/m, 0.2 and unknown m match. #48537 gives 31.03.2026 without a number. Example 28 asks for L and open 2026 for k. #179615 repeats the physics.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Запросить ID ФИПИ и досрочный КИМ с Δl=2 см.
+**Still to check.** Request the FIPI ID and early paper with Δl=2 cm.
 
 ### ID 179615
 
-**Подвес, найти m в килограммах** · 07-41 · практика · №38781 «Пружина между висящими брусками»
+**Suspension, find m in kilograms** · 07-41 · practice · #38781 “Spring between hanging blocks”
 
-**В карте · 1.** Досрочный вариант 2026
+**Map · 1.** Досрочный вариант 2026
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [ВПР-ЕГЭ · досрочная подборка 2 · 2026 · № 26 · PDF с. 14](https://vpr-ege.ru/z6/e6-dvf-2.pdf#page=14) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 48537](https://phys-ege.sdamgia.ru/problem?id=48537) — совпадение (вторичный ресурс).
-- [ФИПИ · открытый вариант · 2026 · № 26 · PDF с. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Fiz_1_ege2026.zip) — прототип (официальная публикация).
+- [VPR-EGE · early collection 2 · 2026 · № 26 · PDF p. 14](https://vpr-ege.ru/z6/e6-dvf-2.pdf#page=14) — match (secondary source).
+- [Reshu EGE · Type 26 · № 48537](https://phys-ege.sdamgia.ru/problem?id=48537) — match (secondary source).
+- [FIPI · open paper · 2026 · № 26 · PDF p. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Fiz_1_ege2026.zip) — prototype (official publication).
 
-У досрочной подборки и №48537 те же 0,8 кг, 2 см, 80 Н/м, 0,2. В карте добавлена единица ответа, в №177763 масса дана в граммах. В открытом варианте задана масса.
+The early collection and #48537 match 0.8 kg, 2 cm, 80 N/m and 0.2. The map adds the answer unit. #177763 gives mass in grams. The open paper gives the mass.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Установить официальный номер варианта 31.03.2026, проверить происхождение дубля.
+**Still to check.** Identify the official 31.03.2026 paper number and trace the duplicate.
 
 ### ID 183342
 
-**Подвес, жёсткость по длинам 12 и 14 см** · 07-44 · практика · №38781 «Пружина между висящими брусками»
+**Suspension, stiffness from 12 and 14 cm** · 07-44 · practice · #38781 “Spring between hanging blocks”
 
-**В карте · 1.** Досрочный вариант 2026
+**Map · 1.** Досрочный вариант 2026
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ФИПИ · открытый вариант · 2026 · № 26 · PDF с. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Fiz_1_ege2026.zip) — совпадение (официальная публикация).
-- [ФИПИ · демоверсия · 2027 · № 26 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip) — совпадение (официальная публикация).
-- [ФИПИ · рекомендации учителям · 2022 · № пр.28 · PDF с. 32](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=32) — прототип (официальная публикация).
+- [FIPI · open paper · 2026 · № 26 · PDF p. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Fiz_1_ege2026.zip) — match (official publication).
+- [FIPI · sample paper · 2027 · № 26 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip) — match (official publication).
+- [FIPI · teacher recommendations · 2022 · № пр.28 · PDF p. 32](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=32) — prototype (official publication).
 
-600 и 200 г, μ=0,2, 12→14 см, ищут k. В карте трение «груза» о стол, в ФИПИ «бруска», рисунок однозначен. У примера 28 иной вопрос. Демо 2027 — повтор.
+600 and 200 g, μ=0.2, 12→14 cm, find k. Table friction acts on the “load” in the map and “block” in FIPI. Figure unambiguous. Example 28 changes the question. Sample 2027 repeats it.
 
-**Предлагается категория 1.** Само условие опубликовано ФИПИ. Метки конкретных дней требуют отдельной проверки.
+**Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Осталось проверить.** Проверить, был ли именно этот текст в досрочном КИМ, независимо от открытого.
+**Still to check.** Check this exact wording in the early paper independently of the open one.
 
 ### ID 125663
 
-**Гири 7 и 11 кг, время прохождения 10 см** · 07-45 · основная · №125663 «Машина Атвуда»
+**7 and 11 kg weights, time to travel 10 cm** · 07-45 · main · #125663 “Atwood machine”
 
-**В карте · 1.** основная волна 2024
+**Map · 1.** основная волна 2024
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 38595](https://phys-ege.sdamgia.ru/problem?id=38595) — совпадение (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 38595](https://phys-ege.sdamgia.ru/problem?id=38595) — match (secondary source).
 
-Даже просьба нарисовать силы на «брусок и груз» при двух гирях совпала. Дата 04.06.2024 сопровождается несколькими регионами без номера.
+Even the request to draw forces on a “block and load” despite two weights matches. Date 04.06.2024 lists several regions without a paper number.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Получить конкретный вариант и проверить редакцию требования о рисунке.
+**Still to check.** Obtain the specific paper and check the drawing instruction.
 
 ### ID 160060
 
-**Два бруска по 500 г, давление перегрузка** · 07-49 · основная · №160060 «Давление груза на брусок»
+**Two 500 g blocks, contact force of added mass** · 07-49 · main · #160060 “Contact force of load on block”
 
-**В карте · 1.** Банк ФИПИ | ЕГЭ 2026 основная волна, Юг · ЕГЭ 2020 (подборка «Задачи разных лет»)
+**Map · 1.** Банк ФИПИ | ЕГЭ 2026 основная волна, Юг · ЕГЭ 2020 (подборка «Задачи разных лет»)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ФИПИ · рекомендации учителям · 2022 · № пр.23 · PDF с. 25](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=25) — совпадение (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 50800](https://phys-ege.sdamgia.ru/problem?id=50800) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 29766](https://phys-ege.sdamgia.ru/problem?id=29766) — совпадение (вторичный ресурс).
-- [Школково · подборка · 2022 · № 30.6 · PDF с. 37](https://onlyege.ru/wp-content/uploads/2022/06/egefiz-real2022-shkolkova.pdf#page=37) — совпадение (вторичный ресурс).
-- [Сверх-задача · год из заголовка подборки · 2020 · № 30.5](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/c1-c6/11_III.htm) — совпадение (вторичный ресурс).
-- [ФИПИ · рекомендации учителям · 2026 · № пр.22 · PDF с. 23](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=23) — прототип (официальная публикация).
+- [FIPI · teacher recommendations · 2022 · № пр.23 · PDF p. 25](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=25) — match (official publication).
+- [Reshu EGE · Type 26 · № 50800](https://phys-ege.sdamgia.ru/problem?id=50800) — match (secondary source).
+- [Reshu EGE · Type 26 · № 29766](https://phys-ege.sdamgia.ru/problem?id=29766) — match (secondary source).
+- [Shkolkovo · collection · 2022 · № 30.6 · PDF p. 37](https://onlyege.ru/wp-content/uploads/2022/06/egefiz-real2022-shkolkova.pdf#page=37) — match (secondary source).
+- [Sverh-Zadacha · year from collection heading · 2020 · № 30.5](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/c1-c6/11_III.htm) — match (secondary source).
+- [FIPI · teacher recommendations · 2026 · № пр.22 · PDF p. 23](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=23) — prototype (official publication).
 
-В примере 23 кладут 100 г на брусок. В карте и №50800 опечатка «на один из блоков», схема верна. Последний ссылается на Школково (Центр и Юг). №29766 даёт 06.06.2022, подборка 30.5 — 2020. В примере 22 ищут M.
+Example 23 puts 100 g on a block. The map and #50800 mistakenly say “on one of the pulleys”. Diagram correct. #50800 cites Shkolkovo (Center and South). #29766 gives 06.06.2022 and collection 30.5 gives 2020. Example 22 asks for M.
 
-**Предлагается категория 1.** Само условие опубликовано ФИПИ. Метки конкретных дней требуют отдельной проверки.
+**Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Осталось проверить.** Сверить варианты Юга 2026, 2022 и 2020, найти ID банка.
+**Still to check.** Check South 2026, 2022 and 2020 papers and find the bank ID.
 
 ### ID 198826
 
-**Давление 0,8 Н, масса каждого бруска** · 07-50 · практика · №160060 «Давление груза на брусок»
+**Contact force 0.8 N, mass of each block** · 07-50 · practice · #160060 “Contact force of load on block”
 
-**В карте · 1.** Банк ФИПИ
+**Map · 1.** Банк ФИПИ
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ФИПИ · рекомендации учителям · 2026 · № пр.22 · PDF с. 23](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=23) — совпадение (официальная публикация).
-- [ФИПИ · рекомендации учителям · 2022 · № пр.23 · PDF с. 25](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=25) — прототип (официальная публикация).
+- [FIPI · teacher recommendations · 2026 · № пр.22 · PDF p. 23](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=23) — match (official publication).
+- [FIPI · teacher recommendations · 2022 · № пр.23 · PDF p. 25](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=25) — prototype (official publication).
 
-У примера 22 есть M в вопросе и требование обоснования, опущенное в карте. Совпадают 100 г, 0,8 Н и схема. Пример 23 — прямая задача.
+Example 22 asks for M and requires justification, omitted on the map. 100 g, 0.8 N and diagram match. Example 23 is the forward problem.
 
-**Предлагается категория 1.** Само условие опубликовано ФИПИ. Метки конкретных дней требуют отдельной проверки.
+**Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Осталось проверить.** Получить ID банка. Статистика примера не определяет вариант.
+**Still to check.** Get the bank ID. Example statistics cannot identify the paper.
 
 ### ID 18307
 
-**Условие покоя, минимум массы на склоне** · 08-15 · основная · №18307 «Покой системы: границы массы»
+**Equilibrium, minimum mass on slope** · 08-15 · main · #18307 “Equilibrium mass limits”
 
-**В карте · 1.** Основная волна 2020 | ЕГЭ 2026 пересдача, Дальний Восток
+**Map · 1.** Основная волна 2020 | ЕГЭ 2026 пересдача, Дальний Восток
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 25751](https://phys-ege.sdamgia.ru/problem?id=25751) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 19927](https://phys-ege.sdamgia.ru/problem?id=19927) — совпадение (вторичный ресурс).
-- [ЕГЭ 100 баллов · подборка · 2020 · № 29(3) · PDF с. 13](https://onlyege.ru/wp-content/uploads/2020/09/fizika2020real-ege100ballov.pdf#page=13) — прототип (вторичный ресурс).
-- [ФИПИ · демоверсия · 2012 · № С2 · PDF с. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — прототип (официальная публикация).
+- [Reshu EGE · Type 26 · № 25751](https://phys-ege.sdamgia.ru/problem?id=25751) — match (secondary source).
+- [Reshu EGE · Type D29 C2 · № 19927](https://phys-ege.sdamgia.ru/problem?id=19927) — match (secondary source).
+- [EGE 100 Points · collection · 2020 · № 29(3) · PDF p. 13](https://onlyege.ru/wp-content/uploads/2020/09/fizika2020real-ege100ballov.pdf#page=13) — prototype (secondary source).
+- [FIPI · sample paper · 2012 · № С2 · PDF p. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — prototype (official publication).
 
-В №25751 совпали m=1 кг, 30°, μ=0,2, минимум M. Метка 08.07.2026, ДВ ссылается на Школково. У Д29 те же данные. В подборке 2020 ищут минимум m при μ=0,3, в демо 2012 максимум m.
+#25751 matches m=1 kg, 30°, μ=0.2 and minimum M. The 08.07.2026 Far East label cites Shkolkovo. D29 has the same data. The 2020 collection asks for minimum m at μ=0.3 and sample 2012 for maximum m.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Проверить 2020 и пересдачу по КИМ с неизвестной M.
+**Still to check.** Check 2020 and resit papers with unknown M.
 
 ### ID 160101
 
-**Условие покоя, минимум подвешенной массы** · 08-16 · практика · №18307 «Покой системы: границы массы»
+**Equilibrium, minimum hanging mass** · 08-16 · practice · #18307 “Equilibrium mass limits”
 
-**В карте · 1.** Банк ФИПИ ЕГЭ
+**Map · 1.** Банк ФИПИ ЕГЭ
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Архив Сверх-задача · 2017 · вариант / группа 114 · № 28](https://sverh-zadacha.ucoz.ru/ege/2017real/114/2017-114.htm) — совпадение (вторичный ресурс).
-- [ЕГЭ 100 баллов · подборка · 2020 · № 29(3) · PDF с. 13](https://onlyege.ru/wp-content/uploads/2020/09/fizika2020real-ege100ballov.pdf#page=13) — совпадение (вторичный ресурс).
-- [ФИПИ · демоверсия · 2012 · № С2 · PDF с. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — прототип (официальная публикация).
+- [Sverh-Zadacha archive · 2017 · paper / group 114 · № 28](https://sverh-zadacha.ucoz.ru/ege/2017real/114/2017-114.htm) — match (secondary source).
+- [EGE 100 Points · collection · 2020 · № 29(3) · PDF p. 13](https://onlyege.ru/wp-content/uploads/2020/09/fizika2020real-ege100ballov.pdf#page=13) — match (secondary source).
+- [FIPI · sample paper · 2012 · № С2 · PDF p. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — prototype (official publication).
 
-M=1 кг, 30°, μ=0,3 и минимум m совпали в №28 варианта 114 и подборке 2020. В архиве 2017 нет требования показать силы. В демо 2012 требуется противоположная граница.
+M=1 kg, 30°, μ=0.3 and minimum m match paper 114 #28 and the 2020 collection. The 2017 archive omits the force drawing. Sample 2012 asks for the opposite bound.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Найти оригинал банка и КИМ 114, проверить год подборки.
+**Still to check.** Find the original bank entry and paper 114. Check collection year.
 
 ### ID 25394
 
-**Два бруска на склоне, длина при k=20** · 08-20 · практика · №185872 «Пружина на наклонной»
+**Two blocks on slope, length at k=20** · 08-20 · practice · #185872 “Spring on slope”
 
-**В карте · 1.** Досрочная волна 2022 · ЕГЭ 31.03.2022 и 02.04.2024, досрочные волны
+**Map · 1.** Досрочная волна 2022 · ЕГЭ 31.03.2022 и 02.04.2024, досрочные волны
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [ФИПИ · рекомендации учителям · 2026 · № пр.26 · PDF с. 28](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=28) — числа (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 29158](https://phys-ege.sdamgia.ru/problem?id=29158) — совпадение (вторичный ресурс).
-- [ВПР-ЕГЭ · досрочная подборка 1 · 2024 · № 26 · PDF с. 16](https://vpr-ege.ru/images/vpr/Dosrok_Fizika_2024-1.pdf#page=16) — совпадение (вторичный ресурс).
-- [ВПР-ЕГЭ · досрочная подборка 3 · 2024 · № 26 · PDF с. 11](https://vpr-ege.ru/images/vpr/Dosrok_Fizika_2024-3.pdf#page=11) — совпадение (вторичный ресурс).
-- [ФИПИ · открытый вариант · 2022 · № 30 · PDF с. 8](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2022/Fiz_1_ege2022.zip) — прототип (официальная публикация).
+- [FIPI · teacher recommendations · 2026 · № пр.26 · PDF p. 28](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=28) — numbers (official publication).
+- [Reshu EGE · Type 26 · № 29158](https://phys-ege.sdamgia.ru/problem?id=29158) — match (secondary source).
+- [VPR-EGE · early collection 1 · 2024 · № 26 · PDF p. 16](https://vpr-ege.ru/images/vpr/Dosrok_Fizika_2024-1.pdf#page=16) — match (secondary source).
+- [VPR-EGE · early collection 3 · 2024 · № 26 · PDF p. 11](https://vpr-ege.ru/images/vpr/Dosrok_Fizika_2024-3.pdf#page=11) — match (secondary source).
+- [FIPI · open paper · 2022 · № 30 · PDF p. 8](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2022/Fiz_1_ege2022.zip) — prototype (official publication).
 
-От примера 26 отличается k=20 вместо 100 Н/м при тех же 2 кг, 0,25 кг, 30°, l=15 см и вопросе о L. В №29158 указаны 31.03.2022 (вариант 2) и Москва 02.04.2024. В открытом 2022 ищут l.
+Compared with example 26, k=20 versus 100 N/m. Same 2 kg, 0.25 kg, 30°, l=15 cm and unknown L. #29158 cites 31.03.2022 (paper 2) and Moscow 02.04.2024. Open 2022 asks for l.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Сверить вариант 2 и московский КИМ, в том числе жёсткость.
+**Still to check.** Check paper 2 and the Moscow paper, including stiffness.
 
 ### ID 166516
 
-**Склон, свободная длина пружины** · 08-21 · практика · №185872 «Пружина на наклонной»
+**Slope, natural spring length** · 08-21 · practice · #185872 “Spring on slope”
 
-**В карте · 1.** Банк ФИПИ ЕГЭ
+**Map · 1.** Банк ФИПИ ЕГЭ
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ФИПИ · открытый вариант · 2022 · № 30 · PDF с. 8](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2022/Fiz_1_ege2022.zip) — совпадение (официальная публикация).
-- [ФИПИ · рекомендации учителям · 2026 · № пр.26 · PDF с. 28](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=28) — прототип (официальная публикация).
+- [FIPI · open paper · 2022 · № 30 · PDF p. 8](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2022/Fiz_1_ege2022.zip) — match (official publication).
+- [FIPI · teacher recommendations · 2026 · № пр.26 · PDF p. 28](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=28) — prototype (official publication).
 
-Совпали 30°, 0,25 кг, 2 кг, 100 Н/м, задано L=15 см. В примере 26 число 15 см относится к l и вопрос обратный.
+30°, 0.25 kg, 2 kg, 100 N/m and given L=15 cm match. Example 26 gives l=15 cm and reverses the question.
 
-**Предлагается категория 1.** Само условие опубликовано ФИПИ. Метки конкретных дней требуют отдельной проверки.
+**Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Осталось проверить.** Для банковской метки установить идентификатор. Открытый №30 подтверждён.
+**Still to check.** Find the bank ID for that label. Open #30 confirmed.
 
 ### ID 185872
 
-**Склон, рабочая длина при k=100** · 08-23 · основная · №185872 «Пружина на наклонной»
+**Slope, loaded length at k=100** · 08-23 · main · #185872 “Spring on slope”
 
-**В карте · 1.** Банк ФИПИ | ЕГЭ 2026 основная волна, Центр
+**Map · 1.** Банк ФИПИ | ЕГЭ 2026 основная волна, Центр
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ФИПИ · рекомендации учителям · 2026 · № пр.26 · PDF с. 28](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=28) — совпадение (официальная публикация).
-- [ФИПИ · открытый вариант · 2022 · № 30 · PDF с. 8](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2022/Fiz_1_ege2022.zip) — прототип (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 29158](https://phys-ege.sdamgia.ru/problem?id=29158) — числа (вторичный ресурс).
+- [FIPI · teacher recommendations · 2026 · № пр.26 · PDF p. 28](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=28) — match (official publication).
+- [FIPI · open paper · 2022 · № 30 · PDF p. 8](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2022/Fiz_1_ege2022.zip) — prototype (official publication).
+- [Reshu EGE · Type 26 · № 29158](https://phys-ege.sdamgia.ru/problem?id=29158) — numbers (secondary source).
 
-При движении вверх заданы l=15 см, 0,25 и 2 кг, 100 Н/м. В карте иначе сформулировано обоснование. Открытый 2022 спрашивает l, в №29158 k=20.
+Upward motion with l=15 cm, 0.25 and 2 kg, 100 N/m. The map rewords the justification. Open 2022 asks for l. #29158 uses k=20.
 
-**Предлагается категория 1.** Само условие опубликовано ФИПИ. Метки конкретных дней требуют отдельной проверки.
+**Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Осталось проверить.** Получить вариант Центра 11.06.2026 и карточку банка.
+**Still to check.** Obtain the Central region paper for 11.06.2026 and the bank card.
 
 ### ID 112655
 
-**Равномерное скольжение относительно клина, найти a** · 08-26 · основная · №112655 «Брусок равномерно по ускоряющемуся клину»
+**Uniform sliding relative to wedge, find a** · 08-26 · main · #112655 “Uniform block motion on accelerating wedge”
 
-**В карте · 1.** Досрочная волна 2024, Открытый вариант
+**Map · 1.** Досрочная волна 2024, Открытый вариант
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ФИПИ · открытый вариант · 2024 · № 26 · PDF с. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2024/Fiz_1_ege2024.zip) — совпадение (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 37882](https://phys-ege.sdamgia.ru/problem?id=37882) — прототип (вторичный ресурс).
-- [ВПР-ЕГЭ · досрочная подборка 2 · 2024 · № 26 · PDF с. 6](https://vpr-ege.ru/images/vpr/Dosrok_Fizika_2024-2.pdf#page=6) — прототип (вторичный ресурс).
+- [FIPI · open paper · 2024 · № 26 · PDF p. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2024/Fiz_1_ege2024.zip) — match (official publication).
+- [Reshu EGE · Type 26 · № 37882](https://phys-ege.sdamgia.ru/problem?id=37882) — prototype (secondary source).
+- [VPR-EGE · early collection 2 · 2024 · № 26 · PDF p. 6](https://vpr-ege.ru/images/vpr/Dosrok_Fizika_2024-2.pdf#page=6) — prototype (secondary source).
 
-M=1 кг, m=0,2 кг, 30°, 0,6. Открытый вариант требует силы на бруске, карта — на телах. В пересказах досрочного просят F в буквах.
+M=1 kg, m=0.2 kg, 30°, 0.6. The open paper asks for forces on the block and the map on the bodies. Early accounts ask for symbolic F.
 
-**Предлагается категория 1.** Само условие опубликовано ФИПИ. Метки конкретных дней требуют отдельной проверки.
+**Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Осталось проверить.** Разделить метки открытого и досрочного, проверить комплект 02.04.
+**Still to check.** Separate open and early labels. Check the 02.04 set.
 
 ### ID 47411
 
-**Покой на клине, максимальное ускорение** · 08-27 · основная · №47411 «Тело на ускоряющемся клине»
+**At rest on wedge, maximum acceleration** · 08-27 · main · #47411 “Body on accelerating wedge”
 
-**В карте · 1.** Основная волна 2018
+**Map · 1.** Основная волна 2018
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Архив Сверх-задача · 2018 · вариант / группа 805 · № 29](https://sverh-zadacha.ucoz.ru/ege/2018-real/805/2018-805.htm) — совпадение (вторичный ресурс).
-- [ФИПИ · открытый вариант · 2024 · № 26 · PDF с. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2024/Fiz_1_ege2024.zip) — прототип (официальная публикация).
+- [Sverh-Zadacha archive · 2018 · paper / group 805 · № 29](https://sverh-zadacha.ucoz.ru/ege/2018-real/805/2018-805.htm) — match (secondary source).
+- [FIPI · open paper · 2024 · № 26 · PDF p. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2024/Fiz_1_ege2024.zip) — prototype (official publication).
 
-В 805 совпали движение вправо, покой относительно клина, 30°, 0,6 и максимум a. В архиве нет современного обоснования. В открытом 2024 есть скольжение, иной режим трения.
+805 matches rightward motion, rest relative to wedge, 30°, 0.6 and maximum a. Archive omits modern justification. Open 2024 involves sliding and a different friction regime.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Найти подлинник 805 и подтверждение волны.
+**Still to check.** Find original 805 and verify session.
 
 ### ID 27107
 
-**Подвижный блок на M, сила приложена к M** · 09-02 · основная · №27107 «Блок на бруске: a = 2a»
+**Movable pulley on M, force on M** · 09-02 · main · #27107 “Pulley on block, a = 2a”
 
-**В карте · 1.** ФИПИ
+**Map · 1.** ФИПИ
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ФИПИ · предметные комиссии · 2022 · № 30 · PDF с. 93](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2022/fizika_mr_ege_2022.pdf#page=93) — совпадение (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 41585](https://phys-ege.sdamgia.ru/problem?id=41585) — совпадение (вторичный ресурс).
-- [ФИПИ · рекомендации учителям · 2021 · № пр.35 · PDF с. 29](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2021/fiz_mr_2021.pdf#page=29) — прототип (официальная публикация).
+- [FIPI · subject commissions · 2022 · № 30 · PDF p. 93](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2022/fizika_mr_ege_2022.pdf#page=93) — match (official publication).
+- [Reshu EGE · Type 26 · № 41585](https://phys-ege.sdamgia.ru/problem?id=41585) — match (secondary source).
+- [FIPI · teacher recommendations · 2021 · № пр.35 · PDF p. 29](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2021/fiz_mr_2021.pdf#page=29) — prototype (official publication).
 
-2 кг, 0,75 кг, 10 Н влево, ищут ускорение M. ФИПИ требует также рисунок сил. В примере 35 сила направлена вправо и приложена к m.
+2 kg, 0.75 kg, 10 N leftward, find acceleration of M. FIPI also requires a force diagram. Example 35 applies force rightward to m.
 
-**Предлагается категория 1.** Само условие опубликовано ФИПИ. Метки конкретных дней требуют отдельной проверки.
+**Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Осталось проверить.** Если нужно утверждение об экзамене, установить год и вариант.
+**Still to check.** For an exam claim, identify year and paper.
 
-## Категория 2
+## Category 2
 
 [190829](#id-190829), [190852](#id-190852), [18309](#id-18309), [78749](#id-78749), [168102](#id-168102), [168013](#id-168013), [167741](#id-167741), [166023](#id-166023), [71449](#id-71449), [17863](#id-17863), [166020](#id-166020), [18310](#id-18310), [166021](#id-166021), [178307](#id-178307), [25392](#id-25392), [178370](#id-178370), [166022](#id-166022), [18308](#id-18308), [168103](#id-168103), [65206](#id-65206), [190855](#id-190855), [190856](#id-190856), [78747](#id-78747), [78748](#id-78748), [37589](#id-37589), [52215](#id-52215), [168120](#id-168120), [190820](#id-190820), [190826](#id-190826), [136136](#id-136136), [168448](#id-168448), [130349](#id-130349), [18313](#id-18313), [168122](#id-168122), [32160](#id-32160), [18317](#id-18317), [87048](#id-87048), [168121](#id-168121), [85262](#id-85262), [168124](#id-168124), [168123](#id-168123), [143407](#id-143407), [168126](#id-168126), [19940](#id-19940), [47218](#id-47218), [19941](#id-19941), [19942](#id-19942), [19909](#id-19909), [60888](#id-60888), [19908](#id-19908), [19907](#id-19907), [53846](#id-53846), [19906](#id-19906)
 
 ### ID 190829
 
-**Два бруска 2m и m, натяжение** · 07-03 · основная · №190829 «Два бруска, сила под углом»
+**Blocks 2m and m, tension** · 07-03 · main · #190829 “Two blocks and angled force”
 
-**В карте · 2.** Стрыгин, 2026
+**Map · 2.** Стрыгин, 2026
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 46135](https://phys-ege.sdamgia.ru/problem?id=46135) — числа (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 46135](https://phys-ege.sdamgia.ru/problem?id=46135) — numbers (secondary source).
 
-В СтатГраде 02.12.2025 ФИ2510201 даны 500 и 800 г, 6 Н. Здесь 2:1 и 5 Н. Угол 30°, μ=0,2 и вопрос о T совпали.
+StatGrad FI2510201 dated 02.12.2025 gives 500 and 800 g, 6 N versus 2:1 and 5 N here. Angle 30°, μ=0.2 and unknown T match.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Установить издание Стрыгина 2026 и страницу с 5 Н.
+**Still to check.** Identify Strygin 2026 edition and page with 5 N.
 
 ### ID 190852
 
-**Два бруска m и 3m, натяжение** · 07-04 · практика · №190829 «Два бруска, сила под углом»
+**Blocks m and 3m, tension** · 07-04 · practice · #190829 “Two blocks and angled force”
 
-**В карте · 2.** Стрыгин, 2026
+**Map · 2.** Стрыгин, 2026
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 46135](https://phys-ege.sdamgia.ru/problem?id=46135) — числа (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 46135](https://phys-ege.sdamgia.ru/problem?id=46135) — numbers (secondary source).
 
-Вместо 500 и 800 г и 6 Н — отношение 1:3 и 2 Н. Тот же угол, трение и искомая T. Другая пара чисел у №190829.
+Ratio 1:3 and 2 N replace 500 and 800 g and 6 N. Same angle, friction and unknown T. #190829 uses different numbers.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Сверить у Стрыгина данные и стрелку силы для 2 Н.
+**Still to check.** Check Strygin’s data and 2 N force arrow.
 
 ### ID 18309
 
-**Автомобиль до 100 км/ч, угол реакции** · 07-07 · основная · №18309 «Сила со стороны сиденья»
+**Car reaching 100 km/h, reaction angle** · 07-07 · main · #18309 “Force from seat”
 
-**В карте · 2.** Вариант задачи из подборки «Реальные задачи ЕГЭ. Часть С» (разгон за 4,8 с)
+**Map · 2.** Вариант задачи из подборки «Реальные задачи ЕГЭ. Часть С» (разгон за 4,8 с)
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Сверх-задача · законы Ньютона · № 30](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — числа (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25701](https://phys-ege.sdamgia.ru/problem?id=25701) — числа (вторичный ресурс).
-- [ВПР-ЕГЭ · «Механика» · № 83 · PDF с. 6](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=6) — числа (вторичный ресурс).
+- [Sverh-Zadacha · Newton’s laws · № 30](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — numbers (secondary source).
+- [Reshu EGE · Type 26 · № 25701](https://phys-ege.sdamgia.ru/problem?id=25701) — numbers (secondary source).
+- [VPR-EGE · Mechanics · № 83 · PDF p. 6](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=6) — numbers (secondary source).
 
-В трёх публикациях родстер разгоняется за 4,8 с, здесь за 2,7 с. Угол реакции ищется в обоих случаях. Марка автомобиля убрана.
+Three publications give the roadster 4.8 s versus 2.7 s here. Both ask for reaction angle. Car make omitted.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Найти редакцию с 2,7 с и выходные данные.
+**Still to check.** Find the 2.7 s version and publication details.
 
 ### ID 78749
 
-**Предел тяги нижнего бруска** · 07-10 · практика · №158974 «Доска на шероховатом столе»
+**Limiting pull on lower block** · 07-10 · practice · #158974 “Board on rough table”
 
-**В карте · 2.** ЕГЭ 2018, реальный вариант 527, задача 29
+**Map · 2.** ЕГЭ 2018, реальный вариант 527, задача 29
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Архив Сверх-задача · 2018 · вариант / группа 527 · № 29](https://sverh-zadacha.ucoz.ru/ege/2018-real/527/2018-527.htm) — совпадение (вторичный ресурс).
-- [ЕГКР 18.12 · копия с грифом ФИПИ у OnlyEGE · 2025 · вариант / группа 951 · № 26 · PDF с. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var951.pdf#page=7) — числа (вторичный ресурс).
+- [Sverh-Zadacha archive · 2018 · paper / group 527 · № 29](https://sverh-zadacha.ucoz.ru/ege/2018-real/527/2018-527.htm) — match (secondary source).
+- [EGKR 18.12 · OnlyEGE copy bearing FIPI mark · 2025 · paper / group 951 · № 26 · PDF p. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var951.pdf#page=7) — numbers (secondary source).
 
-В №29 варианта 527 совпадают 0,5 и 1 кг, 0,35 и 0,2, вопрос о максимуме. В ЕГКР 951 другие массы и трение о стол. Архив не заверяет экзамен.
+Paper 527 #29 matches 0.5 and 1 kg, 0.35 and 0.2 and the maximum sought. EGKR 951 changes masses and table friction. Archive cannot certify exam use.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Искать скан 527 с реквизитами 2018, затем рассмотреть повышение.
+**Still to check.** Seek scan 527 with 2018 details, then consider promotion.
 
 ### ID 168102
 
-**Нить под 30°, коэффициент трения** · 07-14 · практика · №18315 «Брусок на нити, доска под ним»
+**String at 30°, friction coefficient** · 07-14 · practice · #18315 “Block on string above board”
 
-**В карте · 2.** Вариант задачи ЕГЭ 21.03.2015, досрочная волна [Д29, старая нумерация; экзамен указан на странице]
+**Map · 2.** Вариант задачи ЕГЭ 21.03.2015, досрочная волна [Д29, старая нумерация; экзамен указан на странице]
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [Архив Сверх-задача · досрочный · 2015 · вариант / группа 010 · № 29](https://sverh-zadacha.ucoz.ru/ege/2015real/010-do/2015-010.htm) — прототип (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 6910](https://phys-ege.sdamgia.ru/problem?id=6910) — прототип (вторичный ресурс).
-- [ВПР-ЕГЭ · «Механика» · № 130 · PDF с. 9](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=9) — прототип (вторичный ресурс).
+- [Sverh-Zadacha archive · early session · 2015 · paper / group 010 · № 29](https://sverh-zadacha.ucoz.ru/ege/2015real/010-do/2015-010.htm) — prototype (secondary source).
+- [Reshu EGE · Type D29 C2 · № 6910](https://phys-ege.sdamgia.ru/problem?id=6910) — prototype (secondary source).
+- [VPR-EGE · Mechanics · № 130 · PDF p. 9](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=9) — prototype (secondary source).
 
-В архиве 010, №6910 и №130 задано μ=0,2, ищут F. Здесь при той же массе 1 кг и угле дано F=1,5 Н, требуется μ.
+Archive 010, #6910 and #130 give μ=0.2 and ask for F. Same 1 kg and angle here, given F=1.5 N, find μ.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Проверить другие досрочные КИМ с F=1,5 Н.
+**Still to check.** Check other early papers for F=1.5 N.
 
 ### ID 168013
 
-**Доска и блок, ускорение при 6 Н** · 07-16 · практика · №136822 «Доска и брусок через блок на стене»
+**Board and pulley, acceleration at 6 N** · 07-16 · practice · #136822 “Board and block connected over wall pulley”
 
-**В карте · 2.** Вариант задачи ЕГЭ (досрочная волна 2022, основные волны 2024 и 2026)
+**Map · 2.** Вариант задачи ЕГЭ (досрочная волна 2022, основные волны 2024 и 2026)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · демоверсия · 2026 · № 26 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — прототип (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 29066](https://phys-ege.sdamgia.ru/problem?id=29066) — прототип (вторичный ресурс).
+- [FIPI · sample paper · 2026 · № 26 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — prototype (official publication).
+- [Reshu EGE · Type 26 · № 29066](https://phys-ege.sdamgia.ru/problem?id=29066) — prototype (secondary source).
 
-Даны обе массы и сила, неизвестно ускорение. Демо спрашивает F, №29066 — m. Совпадение 0,8 кг и двух коэффициентов недостаточно.
+Both masses and force given, find acceleration. Sample asks for F and #29066 for m. Matching 0.8 kg and two coefficients is insufficient.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Найти текст с неизвестным a и 200 г.
+**Still to check.** Find wording with unknown a and 200 g.
 
 ### ID 167741
 
-**Масса доски при 1,5 м/с²** · 07-18 · практика · №136822 «Доска и брусок через блок на стене»
+**Board mass at 1.5 m/s²** · 07-18 · practice · #136822 “Board and block connected over wall pulley”
 
-**В карте · 2.** Тренировочные задания
+**Map · 2.** Тренировочные задания
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · демоверсия · 2026 · № 26 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — прототип (официальная публикация).
-- [ФИПИ · рекомендации учителям · 2024 · № пр.14 · PDF с. 18](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2024/fi_mr_2024.pdf#page=18) — прототип (официальная публикация).
+- [FIPI · sample paper · 2026 · № 26 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — prototype (official publication).
+- [FIPI · teacher recommendations · 2024 · № пр.14 · PDF p. 18](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2024/fi_mr_2024.pdf#page=18) — prototype (official publication).
 
-У ФИПИ ищут F при a=1, m=200 г. Здесь ищут M, заданы 6 Н, 300 г, a=1,5, коэффициенты 0,3 и 0,2. В №199834 тоже ищут M, но происхождение не установлено.
+FIPI asks for F at a=1, m=200 g. Here find M given 6 N, 300 g, a=1.5 and coefficients 0.3 and 0.2. #199834 also asks for M but lacks confirmed provenance.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Найти выпуск тренировочного комплекта с m=300 г.
+**Still to check.** Find practice set edition with m=300 g.
 
 ### ID 166023
 
-**На гладком столе, найти массу доски** · 07-22 · практика · №136822 «Доска и брусок через блок на стене»
+**Smooth table, board mass** · 07-22 · practice · #136822 “Board and block connected over wall pulley”
 
-**В карте · 2.** Вариант задачи группы (источник не подтверждён)
+**Map · 2.** Вариант задачи группы (источник не подтверждён)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · предметные комиссии · 2025 · № 26 · PDF с. 171](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2025/fizika_mr_ege_2025.pdf#page=171) — прототип (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 38485](https://phys-ege.sdamgia.ru/problem?id=38485) — прототип (вторичный ресурс).
+- [FIPI · subject commissions · 2025 · № 26 · PDF p. 171](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2025/fizika_mr_ege_2025.pdf#page=171) — prototype (official publication).
+- [Reshu EGE · Type 26 · № 38485](https://phys-ege.sdamgia.ru/problem?id=38485) — prototype (secondary source).
 
-За верхний брусок тянут 60 Н, даны 2 кг, 0,25 и a=4,2. У комиссии ищут время схода при 1,2 Н. В №38485 требуется длина.
+Upper block pulled at 60 N, given 2 kg, 0.25 and a=4.2. Commission asks for time to slide off at 1.2 N. #38485 asks for length.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Проверить источник пары с №71449 и значение 4,2.
+**Still to check.** Check source shared with #71449 and value 4.2.
 
 ### ID 71449
 
-**Тяга за брусок, ускорение доски** · 07-23 · практика · №136822 «Доска и брусок через блок на стене»
+**Pull on block, board acceleration** · 07-23 · practice · #136822 “Board and block connected over wall pulley”
 
-**В карте · 2.** Вариант задачи группы (источник не подтверждён)
+**Map · 2.** Вариант задачи группы (источник не подтверждён)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · предметные комиссии · 2025 · № 26 · PDF с. 171](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2025/fizika_mr_ege_2025.pdf#page=171) — прототип (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 38485](https://phys-ege.sdamgia.ru/problem?id=38485) — прототип (вторичный ресурс).
+- [FIPI · subject commissions · 2025 · № 26 · PDF p. 171](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2025/fizika_mr_ege_2025.pdf#page=171) — prototype (official publication).
+- [Reshu EGE · Type 26 · № 38485](https://phys-ege.sdamgia.ru/problem?id=38485) — prototype (secondary source).
 
-10 и 2 кг, 60 Н, μ=0,25, ищут a. Совпадают гладкий стол и тяга за верхнее тело, у комиссии конечное событие — сход с доски.
+10 and 2 kg, 60 N, μ=0.25, find a. Smooth table and pull on upper body match. Commission ends with the block sliding off.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Искать именно ускорение при 60 Н без условия о сходе.
+**Still to check.** Seek acceleration at 60 N without a slide-off condition.
 
 ### ID 17863
 
-**Сила для ускорения нижнего бруска 0,5g** · 07-24 · практика · №136822 «Доска и брусок через блок на стене»
+**Force to accelerate lower block at 0.5g** · 07-24 · practice · #136822 “Board and block connected over wall pulley”
 
-**В карте · 2.** Вариант задачи группы (источник не подтверждён)
+**Map · 2.** Вариант задачи группы (источник не подтверждён)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · демоверсия · 2026 · № 26 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — прототип (официальная публикация).
-- [MathUs · Физтех, 10 класс · 2018 · вариант / группа 1 · № 1 · PDF с. 1](https://mathus.ru/olymp/fizteh2018f10v1.pdf#page=1) — прототип (вторичный ресурс).
+- [FIPI · sample paper · 2026 · № 26 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — prototype (official publication).
+- [MathUs · Phystech, grade 10 · 2018 · paper / group 1 · № 1 · PDF p. 1](https://mathus.ru/olymp/fizteh2018f10v1.pdf#page=1) — prototype (secondary source).
 
-В демо две пары трения, здесь стол гладкий и массы 2 и 1 кг. В олимпиаде ищут ускорения в двух режимах.
+Sample has two friction interfaces. Here table smooth and masses 2 and 1 kg. Olympiad asks for accelerations in two regimes.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Проверить вариант с гладким столом и μ=0,5.
+**Still to check.** Check smooth table version with μ=0.5.
 
 ### ID 166020
 
-**Ускорение тележки влево при известном подвесе** · 07-29 · практика · №18311 «Тележка с грузиком: два режима»
+**Leftward cart acceleration, known hanging mass** · 07-29 · practice · #18311 “Cart and weight in two regimes”
 
-**В карте · 2.** Тренировочные задания
+**Map · 2.** Тренировочные задания
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 38623](https://phys-ege.sdamgia.ru/problem?id=38623) — прототип (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 7988](https://phys-ege.sdamgia.ru/problem?id=7988) — прототип (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 38623](https://phys-ege.sdamgia.ru/problem?id=38623) — prototype (secondary source).
+- [Reshu EGE · Type D29 C2 · № 7988](https://phys-ege.sdamgia.ru/problem?id=7988) — prototype (secondary source).
 
-В №38623 то же отношение 9:1, но заданы только пропорция и режим, в карте 1800 и 200 г. В №7988 ищут подвес. КИМ Юга 04.06.2024 не проверен.
+#38623 has the same 9:1 ratio but gives only ratio and regime. Map specifies 1800 and 200 g. #7988 asks for hanging mass. South 04.06.2024 paper unchecked.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Уточнить редакцию с двумя абсолютными массами.
+**Still to check.** Verify version with two absolute masses.
 
 ### ID 18310
 
-**Два опыта с тележкой, масса груза** · 07-30 · практика · №18311 «Тележка с грузиком: два режима»
+**Two cart trials, load mass** · 07-30 · practice · #18311 “Cart and weight in two regimes”
 
-**В карте · 2.** Решу ЕГЭ №25724 (вариант), источник там не указан
+**Map · 2.** Решу ЕГЭ №25724 (вариант), источник там не указан
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 38597](https://phys-ege.sdamgia.ru/problem?id=38597) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25724](https://phys-ege.sdamgia.ru/problem?id=25724) — прототип (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 38597](https://phys-ege.sdamgia.ru/problem?id=38597) — match (secondary source).
+- [Reshu EGE · Type 26 · № 25724](https://phys-ege.sdamgia.ru/problem?id=25724) — prototype (secondary source).
 
-В №38597 совпали оба опыта, M=1 кг, μ=0,2 и вопрос. Там названа основная волна 04.06.2024. По старой ссылке №25724 задано замедление 0,5 м/с² вместо μ.
+#38597 matches both trials, M=1 kg, μ=0.2 and question. It cites main session 04.06.2024. Old link #25724 gives deceleration 0.5 m/s² instead of μ.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Проверить КИМ 2024 с двумя опытами, кандидат на повышение.
+**Still to check.** Check 2024 two-trial paper for possible promotion.
 
 ### ID 166021
 
-**Начальное расстояние при скорости 0,7 м/с** · 07-32 · практика · №30738 «Брусок + груз + сила под углом»
+**Initial distance at 0.7 m/s** · 07-32 · practice · #30738 “Block, load and angled force”
 
-**В карте · 2.** Вариант задачи группы (источник не подтверждён)
+**Map · 2.** Вариант задачи группы (источник не подтверждён)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · демоверсия · 2024 · № 26 · PDF с. 8](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2024/fi_11_2024.zip) — прототип (официальная публикация).
-- [ФИПИ · демоверсия · 2025 · № 26 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip) — прототип (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 35348](https://phys-ege.sdamgia.ru/problem?id=35348) — прототип (вторичный ресурс).
+- [FIPI · sample paper · 2024 · № 26 · PDF p. 8](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2024/fi_11_2024.zip) — prototype (official publication).
+- [FIPI · sample paper · 2025 · № 26 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip) — prototype (official publication).
+- [Reshu EGE · Type 26 · № 35348](https://phys-ege.sdamgia.ru/problem?id=35348) — prototype (secondary source).
 
-Дано v=0,7 м/с, ищут L. В обеих демоверсиях задано L=32 см, ищут v при тех же массах, μ, угле и силе.
+Given v=0.7 m/s, find L. Both samples give L=32 cm and ask for v with identical masses, μ, angle and force.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Найти обратную редакцию и проверить округление скорости.
+**Still to check.** Find inverse version and check speed rounding.
 
 ### ID 178307
 
-**Доска 4m, минимальное трение** · 07-35 · основная · №178307 «Нить тянет верхний груз»
+**Board 4m, minimum friction** · 07-35 · main · #178307 “String pulling upper load”
 
-**В карте · 2.** Статград 17.04.2026
+**Map · 2.** Статград 17.04.2026
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 51407](https://phys-ege.sdamgia.ru/problem?id=51407) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 51381](https://phys-ege.sdamgia.ru/problem?id=51381) — прототип (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 51407](https://phys-ege.sdamgia.ru/problem?id=51407) — match (secondary source).
+- [Reshu EGE · Type 26 · № 51381](https://phys-ege.sdamgia.ru/problem?id=51381) — prototype (secondary source).
 
-ФИ2510502 от 17.04.2026, совпали 4m, 3m, 3m, нить у верхнего груза и минимум μ. В парном 0501 вопрос о максимуме m₃.
+FI2510502 dated 17.04.2026 matches 4m, 3m, 3m, string at upper load and minimum μ. Companion 0501 asks for maximum m₃.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Сверить полный бланк СтатГрада ФИ2510502. Это тренировка.
+**Still to check.** Check full StatGrad FI2510502 form. This is practice.
 
 ### ID 25392
 
-**Брусок m и доска 2m, два режима** · 07-36 · практика · №136822 «Доска и брусок через блок на стене»
+**Block m and board 2m, two regimes** · 07-36 · practice · #136822 “Board and block connected over wall pulley”
 
-**В карте · 2.** Олимпиада «Физтех» 2018, 10 класс; конструкция есть в материалах ФИПИ (по стороннему аудиту, не сверено) · [исходная карточка, с. 3](../../sources/excluded-original.pdf#page=3)
+**Map · 2.** Олимпиада «Физтех» 2018, 10 класс; конструкция есть в материалах ФИПИ (по стороннему аудиту, не сверено) · [original card, p. 3](../../sources/excluded-original.pdf#page=3)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · Физтех, 10 класс · 2018 · вариант / группа 1 · № 1 · PDF с. 1](https://mathus.ru/olymp/fizteh2018f10v1.pdf#page=1) — совпадение (вторичный ресурс).
-- [MathUs · брусок на доске · 2018 · вариант / группа Физтех-10 · № 5 · PDF с. 2](https://mathus.ru/phys/brusdos.pdf#page=2) — совпадение (вторичный ресурс).
-- [ФИПИ · демоверсия · 2026 · № 26 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — прототип (официальная публикация).
-- [ФИПИ · рекомендации учителям · 2024 · № пр.14 · PDF с. 18](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2024/fi_mr_2024.pdf#page=18) — прототип (официальная публикация).
+- [MathUs · Phystech, grade 10 · 2018 · paper / group 1 · № 1 · PDF p. 1](https://mathus.ru/olymp/fizteh2018f10v1.pdf#page=1) — match (secondary source).
+- [MathUs · block on board · 2018 · paper / group Физтех-10 · № 5 · PDF p. 2](https://mathus.ru/phys/brusdos.pdf#page=2) — match (secondary source).
+- [FIPI · sample paper · 2026 · № 26 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/fi_11_2026.zip) — prototype (official publication).
+- [FIPI · teacher recommendations · 2024 · № пр.14 · PDF p. 18](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2024/fi_mr_2024.pdf#page=18) — prototype (official publication).
 
-У «Физтеха» совпали отношение 1:2, общая μ и оба пункта. У ФИПИ два разных коэффициента и вопрос о F. Присутствие конструкции подтверждено, точная редакция у ФИПИ не обнаружена.
+Phystech matches ratio 1:2, common μ and both parts. FIPI uses two coefficients and asks for F. Setup confirmed, exact FIPI version unfound.
 
-**Предлагается категория 2.** Сохранить принятую преподавателем практику. ФИПИ подтверждает конструкцию, вопрос иной.
+**Proposed category 2.** Retain teacher-approved practice. FIPI confirms the setup but asks a different question.
 
-**Осталось проверить.** Подтвердить сохранение как ранее согласованного исключения из отбора.
+**Still to check.** Confirm retention under the previously agreed selection exception.
 
 ### ID 178370
 
-**Доска 6m, предельная подвешенная масса** · 07-37 · практика · №178307 «Нить тянет верхний груз»
+**Board 6m, limiting hanging mass** · 07-37 · practice · #178307 “String pulling upper load”
 
-**В карте · 2.** Статград 17.04.2026
+**Map · 2.** Статград 17.04.2026
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 51381](https://phys-ege.sdamgia.ru/problem?id=51381) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 51407](https://phys-ege.sdamgia.ru/problem?id=51407) — прототип (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 51381](https://phys-ege.sdamgia.ru/problem?id=51381) — match (secondary source).
+- [Reshu EGE · Type 26 · № 51407](https://phys-ege.sdamgia.ru/problem?id=51407) — prototype (secondary source).
 
-ФИ2510501 от 17.04.2026, 6m и 3m, m=2 кг, 0,2, ищут m₃. В 0502 вместо этого неизвестно трение.
+FI2510501 dated 17.04.2026 gives 6m and 3m, m=2 kg, 0.2, find m₃. In 0502 friction is unknown.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Найти первичный бланк тренировки ФИ2510501.
+**Still to check.** Find original practice form FI2510501.
 
 ### ID 166022
 
-**Жёсткость по длинам 10 и 13 см** · 07-42 · практика · №38781 «Пружина между висящими брусками»
+**Stiffness from 10 and 13 cm** · 07-42 · practice · #38781 “Spring between hanging blocks”
 
-**В карте · 2.** Тренировочные задания
+**Map · 2.** Тренировочные задания
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [ФИПИ · открытый вариант · 2026 · № 26 · PDF с. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Fiz_1_ege2026.zip) — числа (официальная публикация).
-- [ФИПИ · демоверсия · 2027 · № 26 · PDF с. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip) — числа (официальная публикация).
-- [ФИПИ · рекомендации учителям · 2022 · № пр.28 · PDF с. 32](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=32) — прототип (официальная публикация).
+- [FIPI · open paper · 2026 · № 26 · PDF p. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Fiz_1_ege2026.zip) — numbers (official publication).
+- [FIPI · sample paper · 2027 · № 26 · PDF p. 9](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip) — numbers (official publication).
+- [FIPI · teacher recommendations · 2022 · № пр.28 · PDF p. 32](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=32) — prototype (official publication).
 
-У ФИПИ тот же вопрос о k, но 600 и 200 г, 12 и 14 см вместо 800 и 400 г, 10 и 13 см. В примере 28 совпали массы, но ищут L.
+FIPI also asks for k but uses 600 and 200 g, 12 and 14 cm versus 800 and 400 g, 10 and 13 cm. Example 28 matches masses but asks for L.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Проверить редакцию с L=13 см и датировку изменения.
+**Still to check.** Check L=13 cm version and date of change.
 
 ### ID 18308
 
-**Давление на ось с перегрузком 100 г** · 07-46 · основная · №18308 «Сила на ось блока»
+**Axle force with 100 g added mass** · 07-46 · main · #18308 “Force on pulley axle”
 
-**В карте · 2.** Вариант задачи из подборки «Реальные задачи ЕГЭ. Часть С» (грузы 100 г, перегрузок 20 г)
+**Map · 2.** Вариант задачи из подборки «Реальные задачи ЕГЭ. Часть С» (грузы 100 г, перегрузок 20 г)
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Сверх-задача · законы Ньютона · № 29](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — числа (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25700](https://phys-ege.sdamgia.ru/problem?id=25700) — числа (вторичный ресурс).
-- [ФИПИ · рекомендации учителям · 2022 · № пр.23 · PDF с. 25](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=25) — прототип (официальная публикация).
+- [Sverh-Zadacha · Newton’s laws · № 29](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — numbers (secondary source).
+- [Reshu EGE · Type 26 · № 25700](https://phys-ege.sdamgia.ru/problem?id=25700) — numbers (secondary source).
+- [FIPI · teacher recommendations · 2022 · № пр.23 · PDF p. 25](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=25) — prototype (official publication).
 
-Архив и №25700 спрашивают силу на ось, массы 100 и 20 г вместо 1 кг и 100 г. ФИПИ спрашивает давление между телами.
+Archive and #25700 ask for axle force with 100 and 20 g versus 1 kg and 100 g. FIPI asks for contact force between bodies.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Проверить задачу с массами 1 кг по обе стороны.
+**Still to check.** Check version with 1 kg on each side.
 
 ### ID 168103
 
-**Масса перегрузка при нагрузке на ось 21 Н** · 07-47 · практика · №18308 «Сила на ось блока»
+**Added mass for axle load 21 N** · 07-47 · practice · #18308 “Force on pulley axle”
 
-**В карте · 2.** Вариант задачи из подборки «Реальные задачи ЕГЭ. Часть С»
+**Map · 2.** Вариант задачи из подборки «Реальные задачи ЕГЭ. Часть С»
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [Сверх-задача · законы Ньютона · № 29](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — прототип (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25700](https://phys-ege.sdamgia.ru/problem?id=25700) — прототип (вторичный ресурс).
+- [Sverh-Zadacha · Newton’s laws · № 29](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — prototype (secondary source).
+- [Reshu EGE · Type 26 · № 25700](https://phys-ege.sdamgia.ru/problem?id=25700) — prototype (secondary source).
 
-Вместо 100 и 20 г и вопроса о силе даны 1 кг и 21 Н, ищут m. Это обратная постановка.
+Given 1 kg and 21 N, find m. This reverses the question asking for force given 100 and 20 g.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Проверить редакцию с нагрузкой на ось в ньютонах.
+**Still to check.** Check version giving axle load in newtons.
 
 ### ID 65206
 
-**Масса перегрузка при 2 Н** · 07-48 · практика · №160060 «Давление груза на брусок»
+**Added mass at 2 N** · 07-48 · practice · #160060 “Contact force of load on block”
 
-**В карте · 2.** Вариант задачи группы (источник не подтверждён)
+**Map · 2.** Вариант задачи группы (источник не подтверждён)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · рекомендации учителям · 2022 · № пр.23 · PDF с. 25](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=25) — прототип (официальная публикация).
-- [ФИПИ · рекомендации учителям · 2026 · № пр.22 · PDF с. 23](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=23) — прототип (официальная публикация).
+- [FIPI · teacher recommendations · 2022 · № пр.23 · PDF p. 25](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2022/fi_mr_2022.pdf#page=25) — prototype (official publication).
+- [FIPI · teacher recommendations · 2026 · № пр.22 · PDF p. 23](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=23) — prototype (official publication).
 
-При M=600 г и F=2 Н спрашивают m. В примере 23 ищут давление, в примере 22 — массу бруска при известном перегрузке.
+Given M=600 g and F=2 N, find m. Example 23 asks for contact force and example 22 for block mass given added mass.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Искать именно массу верхнего тела.
+**Still to check.** Seek upper body mass specifically.
 
 ### ID 190855
 
-**Атвуд с двумя нитями, 3, 1 и 6 кг** · 07-51 · основная · №190855 «Натяжение нижней нити в связке»
+**Two-string Atwood machine, 3, 1 and 6 kg** · 07-51 · main · #190855 “Lower string tension in chain”
 
-**В карте · 2.** Стрыгин, 2026
+**Map · 2.** Стрыгин, 2026
 
-**Вывод 4 · Только модель.** Уверенность низкая.
+**Finding 4 · Model only.** Confidence is low.
 
-- [Решу ЕГЭ · Тип 26 · № 29766](https://phys-ege.sdamgia.ru/problem?id=29766) — модель (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 29766](https://phys-ege.sdamgia.ru/problem?id=29766) — model (secondary source).
 
-Общий элемент — неравновесная машина Атвуда. В №29766 перегрузок лежит на теле, второй нити нет. Здесь требуется T между 3 и 1 кг.
+Both use an unbalanced Atwood machine. In #29766 the added mass rests on a body with no second string. Here find T between 3 and 1 kg.
 
-**Предлагается категория 2.** Общей модели недостаточно для повышения.
+**Proposed category 2.** A shared model alone cannot justify promotion.
 
-**Осталось проверить.** Найти страницу Стрыгина 2026 с отдельным подвесом.
+**Still to check.** Find Strygin 2026 page with separate suspension.
 
 ### ID 190856
 
-**Атвуд с двумя нитями, 4, 2 и 4 кг** · 07-52 · практика · №190855 «Натяжение нижней нити в связке»
+**Two-string Atwood machine, 4, 2 and 4 kg** · 07-52 · practice · #190855 “Lower string tension in chain”
 
-**В карте · 2.** Стрыгин, 2026
+**Map · 2.** Стрыгин, 2026
 
-**Вывод 4 · Только модель.** Уверенность низкая.
+**Finding 4 · Model only.** Confidence is low.
 
-- [Решу ЕГЭ · Тип 26 · № 29766](https://phys-ege.sdamgia.ru/problem?id=29766) — модель (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 29766](https://phys-ege.sdamgia.ru/problem?id=29766) — model (secondary source).
 
-Вместо перегрузка на опоре груз висит на второй нити. По сравнению с №190855 меняется направление движения пары. Ищут натяжение, не давление.
+A second string suspends the extra load instead of a support. The pair reverses direction compared with #190855. Find tension rather than contact force.
 
-**Предлагается категория 2.** Общей модели недостаточно для повышения.
+**Proposed category 2.** A shared model alone cannot justify promotion.
 
-**Осталось проверить.** Проверить редакцию Стрыгина с равными крайними массами.
+**Still to check.** Check Strygin version with equal outer masses.
 
 ### ID 78747
 
-**Пережигание нити под пружиной** · 07-53 · основная · №78747 «Пережгли нить под пружиной»
+**Burning through string below spring** · 07-53 · main · #78747 “String burned through below spring”
 
-**В карте · 2.** Подборка «Реальные задачи. Часть С» (sverh-zadacha), год и вариант не указаны
+**Map · 2.** Подборка «Реальные задачи. Часть С» (sverh-zadacha), год и вариант не указаны
 
-**Вывод 7 · Ошибка в атрибуции.** Уверенность высокая.
+**Finding 7 · Attribution error.** Confidence is high.
 
-- [Механика С · архив · № 37](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — совпадение (вторичный ресурс).
-- [ВПР-ЕГЭ · «Механика» · № 24 · PDF с. 2](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=2) — совпадение (вторичный ресурс).
+- [Mechanics C · archive · № 37](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — match (secondary source).
+- [VPR-EGE · Mechanics · № 24 · PDF p. 2](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=2) — match (secondary source).
 
-Сохранённая ссылка ведёт на рождественскаяфизика.рф, №37, а подпись называет sverh-zadacha. У №37 и в №24 PDF совпали 0,2 и 0,1 кг и вопрос об ускорении верхнего груза. Ошибка в названии сайта.
+Saved link points to Christmas Physics #37 but label says sverh-zadacha. #37 and PDF #24 match 0.2 and 0.1 kg and upper load acceleration. Wrong site name.
 
-**Предлагается категория 2.** Требуется правка ссылки или подписи. Первичный экзаменационный документ не установлен.
+**Proposed category 2.** Correct the link or label. Primary exam document unidentified.
 
-**Осталось проверить.** Исправить подпись после согласования, найти датированный первоисточник.
+**Still to check.** Correct label after approval. Find dated primary source.
 
 ### ID 78748
 
-**Стержень и сжатая пружина, реакция на m₁** · 07-54 · основная · №78748 «Стержень и сжатая пружина»
+**Rod and compressed spring, reaction on m₁** · 07-54 · main · #78748 “Rod and compressed spring”
 
-**В карте · 2.** Подборка «Реальные задачи. Часть С» (sverh-zadacha), год и вариант не указаны
+**Map · 2.** Подборка «Реальные задачи. Часть С» (sverh-zadacha), год и вариант не указаны
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Сверх-задача · законы Ньютона · № 8](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — совпадение (вторичный ресурс).
-- [Сверх-задача · законы Ньютона · № 9](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — прототип (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 38978](https://phys-ege.sdamgia.ru/problem?id=38978) — числа (вторичный ресурс).
+- [Sverh-Zadacha · Newton’s laws · № 8](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — match (secondary source).
+- [Sverh-Zadacha · Newton’s laws · № 9](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — prototype (secondary source).
+- [Reshu EGE · Type 26 · № 38978](https://phys-ege.sdamgia.ru/problem?id=38978) — numbers (secondary source).
 
-В №8 совпали 100 и 200 г, 30 Н/м, 20 и 10 см, спрашивают силу на m₁. В №9 — на m₂. В №38978 массы 200 и 300 г, k=50 Н/м.
+#8 matches 100 and 200 g, 30 N/m, 20 and 10 cm and force on m₁. #9 asks about m₂. #38978 gives 200 and 300 g, k=50 N/m.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Установить год и вариант для №8.
+**Still to check.** Identify year and paper for #8.
 
 ### ID 37589
 
-**Путь вверх до остановки при μ=0,6** · 08-03 · основная · №37589 «Вверх до остановки: останется ли?»
+**Uphill stopping distance at μ=0.6** · 08-03 · main · #37589 “Will it stay after stopping uphill?”
 
-**В карте · 2.** Без метки
+**Map · 2.** Unlabeled
 
-**Вывод 6 · Источник не найден.** Уверенность низкая.
+**Finding 6 · Source not found.** Confidence is low.
 
-- [MathUs · наклонная плоскость · 2014 · вариант / группа ШЭ-11 · № 18 · PDF с. 5](https://mathus.ru/phys/naplos.pdf#page=5) — модель (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д2 B2 · № 10700](https://phys-ege.sdamgia.ru/problem?id=10700) — модель (вторичный ресурс).
+- [MathUs · inclined plane · 2014 · paper / group ШЭ-11 · № 18 · PDF p. 5](https://mathus.ru/phys/naplos.pdf#page=5) — model (secondary source).
+- [Reshu EGE · Type D2 B2 · № 10700](https://phys-ege.sdamgia.ru/problem?id=10700) — model (secondary source).
 
-30°, 10 м/с, μ=0,6 больше tg 30°. В №18 требуется возврат при μ меньше tg α, в №10700 сравнивают силы при двух углах. Ни один не задаёт этот путь.
+30°, 10 m/s, μ=0.6 exceeds tan 30°. #18 requires return with μ below tan α. #10700 compares forces at two angles. Neither specifies this distance.
 
-**Предлагается категория 2.** До обнаружения источника оставить для практики в широкой подборке.
+**Proposed category 2.** Keep for practice in the broader set pending a source.
 
-**Осталось проверить.** Искать сочетание «до полной остановки» и 10 м/с в учебных сборниках.
+**Still to check.** Search textbooks for “until completely stopped” and 10 m/s together.
 
 ### ID 52215
 
-**Два удара в разные стороны, отношение путей** · 08-04 · основная · №52215 «Путь вверх и вниз: отношение»
+**Opposite strikes, distance ratio** · 08-04 · main · #52215 “Uphill and downhill distance ratio”
 
-**В карте · 2.** Решу ЕГЭ №8878 и №25728, источник там не указан [Д29: устаревший прототип]
+**Map · 2.** Решу ЕГЭ №8878 и №25728, источник там не указан [Д29: устаревший прототип]
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип Д29 C2 · № 8878](https://phys-ege.sdamgia.ru/problem?id=8878) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25728](https://phys-ege.sdamgia.ru/problem?id=25728) — совпадение (вторичный ресурс).
+- [Reshu EGE · Type D29 C2 · № 8878](https://phys-ege.sdamgia.ru/problem?id=8878) — match (secondary source).
+- [Reshu EGE · Type 26 · № 25728](https://phys-ege.sdamgia.ru/problem?id=25728) — match (secondary source).
 
-μ=0,35 и tg α=0,15, один модуль скорости, ищут отношение путей. У Д29 нет новой части обоснования, в №25728 она есть. Дата источника отсутствует.
+μ=0.35, tan α=0.15, same speed, find distance ratio. D29 omits the new justification that #25728 includes. No source date.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Найти исходный С2 и дату переработки.
+**Still to check.** Find original C2 and revision date.
 
 ### ID 168120
 
-**Коэффициент из отношения путей 2,5** · 08-05 · практика · №52215 «Путь вверх и вниз: отношение»
+**Coefficient from distance ratio 2.5** · 08-05 · practice · #52215 “Uphill and downhill distance ratio”
 
-**В карте · 2.** Вариант задачи Решу ЕГЭ №8878 [Д29: устаревший прототип]
+**Map · 2.** Вариант задачи Решу ЕГЭ №8878 [Д29: устаревший прототип]
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип Д29 C2 · № 8878](https://phys-ege.sdamgia.ru/problem?id=8878) — прототип (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25728](https://phys-ege.sdamgia.ru/problem?id=25728) — прототип (вторичный ресурс).
+- [Reshu EGE · Type D29 C2 · № 8878](https://phys-ege.sdamgia.ru/problem?id=8878) — prototype (secondary source).
+- [Reshu EGE · Type 26 · № 25728](https://phys-ege.sdamgia.ru/problem?id=25728) — prototype (secondary source).
 
-При том же tg α=0,15 задано отношение 2,5, искомая μ. В №8878 и №25728 дана μ=0,35, нужно отношение.
+Same tan α=0.15, ratio 2.5 given, find μ. #8878 and #25728 give μ=0.35 and ask for ratio.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Найти обратный вариант с n=2,5.
+**Still to check.** Find inverse version with n=2.5.
 
 ### ID 190820
 
-**Шайба после удара, разность времён** · 08-06 · основная · №190820 «Вверх, потом вниз: время»
+**Puck after strike, time difference** · 08-06 · main · #190820 “Ascent and descent times”
 
-**В карте · 2.** Стрыгин, 2026
+**Map · 2.** Стрыгин, 2026
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [MathUs · наклонная плоскость · 2014 · вариант / группа ШЭ-11 · № 18 · PDF с. 5](https://mathus.ru/phys/naplos.pdf#page=5) — прототип (вторичный ресурс).
+- [MathUs · inclined plane · 2014 · paper / group ШЭ-11 · № 18 · PDF p. 5](https://mathus.ru/phys/naplos.pdf#page=5) — prototype (secondary source).
 
-У №18 возвращение вниз, но дан общий угол и спрашивается отношение времён. Здесь длина 2 м, высота 1,2 м, μ=0,25 и вопрос «на сколько».
+#18 includes the descent but uses a general angle and asks for a time ratio. Here length 2 m, height 1.2 m, μ=0.25, find how much longer.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Проверить текст Стрыгина и единицы ответа.
+**Still to check.** Check Strygin wording and answer units.
 
 ### ID 190826
 
-**Шайба после удара, отношение времён** · 08-07 · практика · №190820 «Вверх, потом вниз: время»
+**Puck after strike, time ratio** · 08-07 · practice · #190820 “Ascent and descent times”
 
-**В карте · 2.** Стрыгин, 2026
+**Map · 2.** Стрыгин, 2026
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [MathUs · наклонная плоскость · 2014 · вариант / группа ШЭ-11 · № 18 · PDF с. 5](https://mathus.ru/phys/naplos.pdf#page=5) — прототип (вторичный ресурс).
+- [MathUs · inclined plane · 2014 · paper / group ШЭ-11 · № 18 · PDF p. 5](https://mathus.ru/phys/naplos.pdf#page=5) — prototype (secondary source).
 
-Даны 2,5 м, 1,6 м и 0,45. В №18 нет размеров, спрашивают подъём к спуску. Здесь обратное отношение. В №190820 нужна разность.
+Given 2.5 m, 1.6 m and 0.45. #18 gives no dimensions and asks for ascent over descent. Here the ratio is reversed. #190820 asks for the difference.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Найти лист Стрыгина с вопросом «во сколько раз».
+**Still to check.** Find Strygin sheet asking by what factor.
 
 ### ID 136136
 
-**Угол склона по графику с минимумом в 4 с** · 08-08 · основная · №136136 «График v(t): угол наклона»
+**Slope angle from graph, minimum at 4 s** · 08-08 · main · #136136 “Slope angle from v(t)”
 
-**В карте · 2.** Демоверсия ЕГЭ 2002 (эта же задача есть во вступительных МФТИ 1992)
+**Map · 2.** Демоверсия ЕГЭ 2002 (эта же задача есть во вступительных МФТИ 1992)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Механика С · раздел демоверсий · № 2](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — совпадение (вторичный ресурс).
-- [Рисунок 2002d.jpg из №2](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/2002d.jpg) — рисунок (вторичный ресурс).
-- [MathUs · наклонная плоскость · 1992 · вариант / группа МФТИ · № 32 · PDF с. 9](https://mathus.ru/phys/naplos.pdf#page=9) — числа (вторичный ресурс).
+- [Mechanics C · sample papers · № 2](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — match (secondary source).
+- [Figure 2002d.jpg from #2](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/2002d.jpg) — figure (secondary source).
+- [MathUs · inclined plane · 1992 · paper / group МФТИ · № 32 · PDF p. 9](https://mathus.ru/phys/naplos.pdf#page=9) — numbers (secondary source).
 
-У №2 и на рисунке 2002d.jpg точки (0,6), (4,0), (8,4) как в карте. У Яковлева для МФТИ 1992 минимум в 3 с. Утверждение о тождестве графиков неверно для этих публикаций. Имя JPEG не доказывает год демо.
+#2 and 2002d.jpg match map points (0,6), (4,0), (8,4). Yakovlev’s MIPT 1992 minimum is at 3 s. The claim of identical graphs fails for these publications. JPEG name cannot establish sample year.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Проверить оригиналы демо 2002 и МФТИ 1992, не утверждать первенство.
+**Still to check.** Check original sample 2002 and MIPT 1992. Avoid priority claims.
 
 ### ID 168448
 
-**Угол склона по графику с минимумом в 6 с** · 08-09 · практика · №136136 «График v(t): угол наклона»
+**Slope angle from graph, minimum at 6 s** · 08-09 · practice · #136136 “Slope angle from v(t)”
 
-**В карте · 2.** Вариант задачи группы (источник не подтверждён)
+**Map · 2.** Вариант задачи группы (источник не подтверждён)
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Механика С · раздел демоверсий · № 2](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — числа (вторичный ресурс).
-- [Рисунок 2002d.jpg из №2](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/2002d.jpg) — числа (вторичный ресурс).
-- [MathUs · наклонная плоскость · 1992 · вариант / группа МФТИ · № 32 · PDF с. 9](https://mathus.ru/phys/naplos.pdf#page=9) — числа (вторичный ресурс).
+- [Mechanics C · sample papers · № 2](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — numbers (secondary source).
+- [Figure 2002d.jpg from #2](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/2002d.jpg) — numbers (secondary source).
+- [MathUs · inclined plane · 1992 · paper / group МФТИ · № 32 · PDF p. 9](https://mathus.ru/phys/naplos.pdf#page=9) — numbers (secondary source).
 
-Точки карты (0,12), (6,0), (12,8). В архивной задаче №2 другие масштабы обеих осей, у МФТИ третий график с остановкой в 3 с.
+Map points (0,12), (6,0), (12,8). Archive #2 changes both axis scales. MIPT has a third graph stopping at 3 s.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Искать график с конечной скоростью 8 м/с.
+**Still to check.** Seek graph ending at 8 m/s.
 
 ### ID 130349
 
-**Горизонтальная сила при движении вверх** · 08-10 · основная · №130349 «Горизонтальная сила на наклонной»
+**Horizontal force during ascent** · 08-10 · main · #130349 “Horizontal force on slope”
 
-**В карте · 2.** Тренировочные задания
+**Map · 2.** Тренировочные задания
 
-**Вывод 4 · Только модель.** Уверенность низкая.
+**Finding 4 · Model only.** Confidence is low.
 
-- [OnlyEGE · реконструкция, печатная с. 17 · 2024 · вариант / группа ФИ24101 · № 26 · PDF с. 9](https://onlyege.ru/wp-content/uploads/2024/04/dosrok-ege2024-fizika.pdf#page=9) — модель (вторичный ресурс).
-- [MathUs · наклонная плоскость · 1995 · вариант / группа МФТИ · № 37 · PDF с. 10](https://mathus.ru/phys/naplos.pdf#page=10) — модель (вторичный ресурс).
+- [OnlyEGE · reconstruction, printed p. 17 · 2024 · paper / group ФИ24101 · № 26 · PDF p. 9](https://onlyege.ru/wp-content/uploads/2024/04/dosrok-ege2024-fizika.pdf#page=9) — model (secondary source).
+- [MathUs · inclined plane · 1995 · paper / group МФТИ · № 37 · PDF p. 10](https://mathus.ru/phys/naplos.pdf#page=10) — model (secondary source).
 
-В №26 ФИ24101 и №37 тоже есть горизонтальная сила, но клин гладкий и нужна сила на стену. Здесь поверхность шероховатая, искомое — ускорение тела.
+FI24101 #26 and #37 also have horizontal force but use a smooth wedge and ask for force on wall. Here surface rough, find body acceleration.
 
-**Предлагается категория 2.** Общей модели недостаточно для повышения.
+**Proposed category 2.** A shared model alone cannot justify promotion.
 
-**Осталось проверить.** Искать редакцию в буквах m, F, μ, α.
+**Still to check.** Seek symbolic version with m, F, μ, α.
 
 ### ID 18313
 
-**Сдвиг шайбы поперёк склона** · 08-12 · основная · №18313 «Сила вдоль нижнего ребра»
+**Moving puck across slope** · 08-12 · main · #18313 “Force along lower edge”
 
-**В карте · 2.** Решу ЕГЭ №25730 (вариант: 500 г, μ = 0,7), источник там не указан
+**Map · 2.** Решу ЕГЭ №25730 (вариант: 500 г, μ = 0,7), источник там не указан
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 25730](https://phys-ege.sdamgia.ru/problem?id=25730) — числа (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 9239](https://phys-ege.sdamgia.ru/problem?id=9239) — числа (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 25730](https://phys-ege.sdamgia.ru/problem?id=25730) — numbers (secondary source).
+- [Reshu EGE · Type D29 C2 · № 9239](https://phys-ege.sdamgia.ru/problem?id=9239) — numbers (secondary source).
 
-Угол 30° и направление силы совпадают. В банке 500 г и 0,7 вместо 1 кг и 0,8, задано округление. №9239 архивный.
+30° and force direction match. Bank uses 500 g and 0.7 versus 1 kg and 0.8 and specifies rounding. #9239 archival.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Проверить текст при μ=0,8.
+**Still to check.** Check wording at μ=0.8.
 
 ### ID 168122
 
-**Поперечный сдвиг при 4,8 Н, найти μ** · 08-13 · практика · №18313 «Сила вдоль нижнего ребра»
+**Transverse motion at 4.8 N, find μ** · 08-13 · practice · #18313 “Force along lower edge”
 
-**В карте · 2.** Тренировочные задания · Решу ЕГЭ №25754 и №25952 (варианты), источник там не указан
+**Map · 2.** Тренировочные задания · Решу ЕГЭ №25754 и №25952 (варианты), источник там не указан
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 25952](https://phys-ege.sdamgia.ru/problem?id=25952) — числа (вторичный ресурс).
-- [Решу ЕГЭ · Тип 26 · № 25754](https://phys-ege.sdamgia.ru/problem?id=25754) — прототип (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 25952](https://phys-ege.sdamgia.ru/problem?id=25952) — numbers (secondary source).
+- [Reshu EGE · Type 26 · № 25754](https://phys-ege.sdamgia.ru/problem?id=25754) — prototype (secondary source).
 
-В №25952 при 30° заданы 500 г, 1,7 Н вместо 1 кг, 4,8 Н. В №25754 неизвестен угол, дано μ=0,7.
+At 30° #25952 gives 500 g and 1.7 N versus 1 kg and 4.8 N. #25754 gives μ=0.7 with unknown angle.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Найти первоисточник с силой 4,8 Н.
+**Still to check.** Find primary source with 4.8 N.
 
 ### ID 32160
 
-**Брусок 1,2 кг на склоне, направление ускорения** · 08-14 · основная · №32160 «Куда поедет система?»
+**1.2 kg block on slope, acceleration direction** · 08-14 · main · #32160 “Which way will the system move?”
 
-**В карте · 2.** ЕГЭХАБ №32391, источник там не указан
+**Map · 2.** ЕГЭХАБ №32391, источник там не указан
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [ЕГЭХАБ · № 32391](https://ege-hub.ru/testing/ege/fizika/mexanika-po-ege/dinamika-po-ege/zadanie-32391) — совпадение (вторичный ресурс).
-- [ФИПИ · демоверсия · 2012 · № С2 · PDF с. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — прототип (официальная публикация).
+- [EGEHub · № 32391](https://ege-hub.ru/testing/ege/fizika/mexanika-po-ege/dinamika-po-ege/zadanie-32391) — match (secondary source).
+- [FIPI · sample paper · 2012 · № С2 · PDF p. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — prototype (official publication).
 
-ЕГЭХАБ повторяет 1,2 и 1 кг, 30°, μ=0,2 и вопрос о направлении. В демо задача на равновесие, не на движение.
+EGEHub repeats 1.2 and 1 kg, 30°, μ=0.2 and direction question. Sample covers equilibrium rather than motion.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Уточнить, из какого материала получена №32391.
+**Still to check.** Trace #32391 to its source.
 
 ### ID 18317
 
-**Максимум массы подвеса при μ=0,2** · 08-17 · практика · №18307 «Покой системы: границы массы»
+**Maximum hanging mass at μ=0.2** · 08-17 · practice · #18307 “Equilibrium mass limits”
 
-**В карте · 2.** Вариант задачи из демоверсии ЕГЭ 2012 (там μ = 0,3)
+**Map · 2.** Вариант задачи из демоверсии ЕГЭ 2012 (там μ = 0,3)
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [ФИПИ · демоверсия · 2012 · № С2 · PDF с. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — числа (официальная публикация).
-- [Механика С · раздел демоверсий · № 3](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — числа (вторичный ресурс).
-- [Архив Сверх-задача · 2016 · вариант / группа 058 · № 29](https://sverh-zadacha.ucoz.ru/ege/2016real/058/2016_058_II.htm) — числа (вторичный ресурс).
+- [FIPI · sample paper · 2012 · № С2 · PDF p. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — numbers (official publication).
+- [Mechanics C · sample papers · № 3](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — numbers (secondary source).
+- [Sverh-Zadacha archive · 2016 · paper / group 058 · № 29](https://sverh-zadacha.ucoz.ru/ege/2016real/058/2016_058_II.htm) — numbers (secondary source).
 
-При M=1 кг и 30° в демо С2 и №29 варианта 058 тоже требуется максимум m, но μ=0,3 и у демо просят рисунок. №160101 ищет минимум.
+At M=1 kg and 30°, sample C2 and paper 058 #29 also ask for maximum m but use μ=0.3. Sample requires a drawing. #160101 asks for minimum.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Проверить параллельную редакцию с 0,2. Сильный кандидат, если допускаются числовые варианты.
+**Still to check.** Check parallel 0.2 version. Strong candidate if numerical variants qualify.
 
 ### ID 87048
 
-**Опускающийся груз 1,5 кг, найти трение** · 08-19 · основная · №87048 «Наклонная + висящий груз»
+**Descending 1.5 kg load, find friction** · 08-19 · main · #87048 “Slope and hanging load”
 
-**В карте · 2.** Без метки
+**Map · 2.** Unlabeled
 
-**Вывод 6 · Источник не найден.** Уверенность низкая.
+**Finding 6 · Source not found.** Confidence is low.
 
-- [Решу ЕГЭ · Тип 26 · № 39939](https://phys-ege.sdamgia.ru/problem?id=39939) — модель (вторичный ресурс).
-- [ФИПИ · демоверсия · 2012 · № С2 · PDF с. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — модель (официальная публикация).
+- [Reshu EGE · Type 26 · № 39939](https://phys-ege.sdamgia.ru/problem?id=39939) — model (secondary source).
+- [FIPI · sample paper · 2012 · № С2 · PDF p. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — model (official publication).
 
-При 30° заданы 0,5 и 1,5 кг, a=6 м/с². В СтатГраде ФИ2410101 при 0,1 и 0,15 кг ищут скорость через 2 с с известным μ. Демо — граница покоя.
+At 30° given 0.5 and 1.5 kg, a=6 m/s². StatGrad FI2410101 uses 0.1 and 0.15 kg and asks for speed after 2 s given μ. Sample covers limiting equilibrium.
 
-**Предлагается категория 2.** До обнаружения источника оставить для практики в широкой подборке.
+**Proposed category 2.** Keep for practice in the broader set pending a source.
 
-**Осталось проверить.** Искать сочетание 6 м/с² и 1,5 кг с неизвестным μ.
+**Still to check.** Seek 6 m/s² and 1.5 kg together with unknown μ.
 
 ### ID 168121
 
-**Жёсткость по растяжению на склоне** · 08-22 · практика · №185872 «Пружина на наклонной»
+**Stiffness from spring extension on slope** · 08-22 · practice · #185872 “Spring on slope”
 
-**В карте · 2.** Тренировочные задания
+**Map · 2.** Тренировочные задания
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · рекомендации учителям · 2026 · № пр.26 · PDF с. 28](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=28) — прототип (официальная публикация).
-- [ФИПИ · открытый вариант · 2022 · № 30 · PDF с. 8](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2022/Fiz_1_ege2022.zip) — прототип (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 29158](https://phys-ege.sdamgia.ru/problem?id=29158) — прототип (вторичный ресурс).
+- [FIPI · teacher recommendations · 2026 · № пр.26 · PDF p. 28](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/fi_mr_2026.pdf#page=28) — prototype (official publication).
+- [FIPI · open paper · 2022 · № 30 · PDF p. 8](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2022/Fiz_1_ege2022.zip) — prototype (official publication).
+- [Reshu EGE · Type 26 · № 29158](https://phys-ege.sdamgia.ru/problem?id=29158) — prototype (secondary source).
 
-Заданы L=30 и l=15 см. В примере 26 и №29158 искомая L, в открытом №30 искомая l. Во всех трёх k дано.
+L=30 and l=15 cm given. Example 26 and #29158 ask for L, open #30 for l. All three give k.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Искать вопрос о k при отношении длин 2.
+**Still to check.** Seek unknown k with length ratio 2.
 
 ### ID 85262
 
-**Равномерное скольжение по клину, найти F** · 08-24 · практика · №112655 «Брусок равномерно по ускоряющемуся клину»
+**Uniform sliding on wedge, find F** · 08-24 · practice · #112655 “Uniform block motion on accelerating wedge”
 
-**В карте · 2.** Вариант задачи группы (источник не подтверждён)
+**Map · 2.** Вариант задачи группы (источник не подтверждён)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 37882](https://phys-ege.sdamgia.ru/problem?id=37882) — совпадение (вторичный ресурс).
-- [ВПР-ЕГЭ · досрочная подборка 2 · 2024 · № 26 · PDF с. 6](https://vpr-ege.ru/images/vpr/Dosrok_Fizika_2024-2.pdf#page=6) — совпадение (вторичный ресурс).
-- [ФИПИ · открытый вариант · 2024 · № 26 · PDF с. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2024/Fiz_1_ege2024.zip) — прототип (официальная публикация).
+- [Reshu EGE · Type 26 · № 37882](https://phys-ege.sdamgia.ru/problem?id=37882) — match (secondary source).
+- [VPR-EGE · early collection 2 · 2024 · № 26 · PDF p. 6](https://vpr-ege.ru/images/vpr/Dosrok_Fizika_2024-2.pdf#page=6) — match (secondary source).
+- [FIPI · open paper · 2024 · № 26 · PDF p. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2024/Fiz_1_ege2024.zip) — prototype (official publication).
 
-В №37882 и подборке «Эбонит» просят силу в буквах. В открытом №26 численно ищут ускорение. Важны направление склона и сила на клин. У обеих перепечаток, как в карте, скат вправо и F вправо. В №112655 скат влево.
+#37882 and Ebonit ask for symbolic force. Open #26 asks for numerical acceleration. Slope and force direction matter. Both reprints and map slope down right with F rightward. #112655 slopes down left.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Нужен номер КИМ 02.04.2024 и оригинальный рисунок до повышения.
+**Still to check.** Get 02.04.2024 paper number and original diagram before promotion.
 
 ### ID 168124
 
-**Масса скользящего по клину бруска** · 08-25 · практика · №112655 «Брусок равномерно по ускоряющемуся клину»
+**Mass of block sliding on wedge** · 08-25 · practice · #112655 “Uniform block motion on accelerating wedge”
 
-**В карте · 2.** Тренировочные задания · Вариант задачи группы (источник не подтверждён)
+**Map · 2.** Тренировочные задания · Вариант задачи группы (источник не подтверждён)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 37882](https://phys-ege.sdamgia.ru/problem?id=37882) — прототип (вторичный ресурс).
-- [ВПР-ЕГЭ · досрочная подборка 2 · 2024 · № 26 · PDF с. 6](https://vpr-ege.ru/images/vpr/Dosrok_Fizika_2024-2.pdf#page=6) — прототип (вторичный ресурс).
-- [ФИПИ · открытый вариант · 2024 · № 26 · PDF с. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2024/Fiz_1_ege2024.zip) — прототип (официальная публикация).
+- [Reshu EGE · Type 26 · № 37882](https://phys-ege.sdamgia.ru/problem?id=37882) — prototype (secondary source).
+- [VPR-EGE · early collection 2 · 2024 · № 26 · PDF p. 6](https://vpr-ege.ru/images/vpr/Dosrok_Fizika_2024-2.pdf#page=6) — prototype (secondary source).
+- [FIPI · open paper · 2024 · № 26 · PDF p. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2024/Fiz_1_ege2024.zip) — prototype (official publication).
 
-Равномерность относительно клина сохранена, но даны F и M, ищут m. Публикации спрашивают F либо a.
+Uniform motion relative to wedge retained, but given F and M, find m. Publications ask for F or a.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Искать обратную задачу в буквах с m в вопросе.
+**Still to check.** Seek symbolic inverse problem with unknown m.
 
 ### ID 168123
 
-**Покой на клине при 0,17 м/с², минимум μ** · 08-28 · практика · №47411 «Тело на ускоряющемся клине»
+**At rest on wedge at 0.17 m/s², minimum μ** · 08-28 · practice · #47411 “Body on accelerating wedge”
 
-**В карте · 2.** Вариант задачи группы (источник не подтверждён)
+**Map · 2.** Вариант задачи группы (источник не подтверждён)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [Архив Сверх-задача · 2018 · вариант / группа 805 · № 29](https://sverh-zadacha.ucoz.ru/ege/2018-real/805/2018-805.htm) — прототип (вторичный ресурс).
-- [ФИПИ · открытый вариант · 2024 · № 26 · PDF с. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2024/Fiz_1_ege2024.zip) — модель (официальная публикация).
+- [Sverh-Zadacha archive · 2018 · paper / group 805 · № 29](https://sverh-zadacha.ucoz.ru/ege/2018-real/805/2018-805.htm) — prototype (secondary source).
+- [FIPI · open paper · 2024 · № 26 · PDF p. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2024/Fiz_1_ege2024.zip) — model (official publication).
 
-805 даёт μ=0,6 и спрашивает максимальное a. Карта меняет известное с искомым. В открытом КИМ режим скольжения.
+805 gives μ=0.6 and asks for maximum a. Map swaps given and unknown. Open paper involves sliding.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Проверить параллельный вариант 2018 с числом 0,17.
+**Still to check.** Check parallel 2018 paper for 0.17.
 
 ### ID 143407
 
-**Сила на малом теле, ускорение большого** · 09-01 · практика · №27107 «Блок на бруске: a = 2a»
+**Force on small body, acceleration of large body** · 09-01 · practice · #27107 “Pulley on block, a = 2a”
 
-**В карте · 2.** Вариант задачи группы (источник не подтверждён)
+**Map · 2.** Вариант задачи группы (источник не подтверждён)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · рекомендации учителям · 2021 · № пр.35 · PDF с. 29](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2021/fiz_mr_2021.pdf#page=29) — прототип (официальная публикация).
-- [ФИПИ · предметные комиссии · 2022 · № 30 · PDF с. 93](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2022/fizika_mr_ege_2022.pdf#page=93) — прототип (официальная публикация).
+- [FIPI · teacher recommendations · 2021 · № пр.35 · PDF p. 29](https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2021/fiz_mr_2021.pdf#page=29) — prototype (official publication).
+- [FIPI · subject commissions · 2022 · № 30 · PDF p. 93](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2022/fizika_mr_ege_2022.pdf#page=93) — prototype (official publication).
 
-В примере 35 та же схема и вопрос, но M=2 кг, m=1 кг, F=3 Н вместо общего вывода. В №30 комиссии тянут за M, а не за m.
+Example 35 matches diagram and question but gives M=2 kg, m=1 kg, F=3 N versus general derivation. Commission #30 pulls M instead of m.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Искать буквенную редакцию примера 35. Кандидат при допуске обобщений.
+**Still to check.** Seek symbolic example 35. Candidate if generalizations qualify.
 
 ### ID 168126
 
-**Блок на бруске, ускорение малого тела** · 09-03 · практика · №27107 «Блок на бруске: a = 2a»
+**Pulley on block, smaller body’s acceleration** · 09-03 · practice · #27107 “Pulley on block, a = 2a”
 
-**В карте · 2.** Тренировочные задания
+**Map · 2.** Тренировочные задания
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [ФИПИ · предметные комиссии · 2022 · № 30 · PDF с. 93](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2022/fizika_mr_ege_2022.pdf#page=93) — прототип (официальная публикация).
-- [Решу ЕГЭ · Тип 26 · № 41585](https://phys-ege.sdamgia.ru/problem?id=41585) — прототип (вторичный ресурс).
+- [FIPI · subject commissions · 2022 · № 30 · PDF p. 93](https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2022/fizika_mr_ege_2022.pdf#page=93) — prototype (official publication).
+- [Reshu EGE · Type 26 · № 41585](https://phys-ege.sdamgia.ru/problem?id=41585) — prototype (secondary source).
 
-Совпали даже 2 кг, 0,75 кг, 10 Н и направление, но спрашивается ускорение m, а в №30 — M. Связь ускорений не делает ответы равными.
+Even 2 kg, 0.75 kg, 10 N and direction match, but here find acceleration of m and in #30 of M. Related accelerations need not be equal.
 
-**Предлагается категория 2.** Изменены условия или искомая величина. Переносить атрибуцию прототипа нельзя.
+**Proposed category 2.** Conditions or unknown changed. Do not transfer the prototype’s attribution.
 
-**Осталось проверить.** Проверить вариант с вопросом «тела m».
+**Still to check.** Check paper asking about “body m”.
 
 ### ID 19940
 
-**Двойной Атвуд, натяжение T₁** · 09-04 · основная · №19940 «Двойная машина Атвуда»
+**Double Atwood, tension T₁** · 09-04 · main · #19940 “Double Atwood machine”
 
-**В карте · 2.** Решу ЕГЭ №25719, источник там не указан
+**Map · 2.** Решу ЕГЭ №25719, источник там не указан
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 25719](https://phys-ege.sdamgia.ru/problem?id=25719) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 23316](https://phys-ege.sdamgia.ru/problem?id=23316) — совпадение (вторичный ресурс).
+- [Reshu EGE · Type 26 · № 25719](https://phys-ege.sdamgia.ru/problem?id=25719) — match (secondary source).
+- [Reshu EGE · Type D29 C2 · № 23316](https://phys-ege.sdamgia.ru/problem?id=23316) — match (secondary source).
 
-Три массы 3, 2, 2 кг, два блока, две нити, тот же вопрос. №23316 — Д29, №25719 с обоснованием. Датировки нет.
+Three masses 3, 2, 2 kg, two pulleys, two strings, same question. #23316 is D29 and #25719 requires justification. Undated.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Найти КИМ или издание для двух редакций.
+**Still to check.** Find exam paper or edition for both versions.
 
 ### ID 47218
 
-**Три равных груза, ускорение нижнего** · 09-05 · основная · №47218 «Три одинаковых груза: куда ускорение?»
+**Three equal loads, acceleration of lowest** · 09-05 · main · #47218 “Three equal loads, acceleration direction”
 
-**В карте · 2.** Без метки
+**Map · 2.** Unlabeled
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [Курчатов · финал · 2014 · вариант / группа 9-кл. · № 3 · PDF с. 5](https://old.olimpiadakurchatov.ru/2014/phys-final7-10.pdf#page=5) — совпадение (официальная публикация).
-- [MathUs · Курчатов · 2014 · вариант / группа 9-кл. · № 3 · PDF с. 1](https://mathus.ru/olymp/kurchatov2014f9.pdf#page=1) — совпадение (вторичный ресурс).
-- [MathUs · динамика связей · 2014 · вариант / группа Курчатов-9 · № 8 · PDF с. 3](https://mathus.ru/phys/kinsv.pdf#page=3) — совпадение (вторичный ресурс).
+- [Kurchatov · final · 2014 · paper / group 9-кл. · № 3 · PDF p. 5](https://old.olimpiadakurchatov.ru/2014/phys-final7-10.pdf#page=5) — match (official publication).
+- [MathUs · Kurchatov · 2014 · paper / group 9-кл. · № 3 · PDF p. 1](https://mathus.ru/olymp/kurchatov2014f9.pdf#page=1) — match (secondary source).
+- [MathUs · constrained dynamics · 2014 · paper / group Курчатов-9 · № 8 · PDF p. 3](https://mathus.ru/phys/kinsv.pdf#page=3) — match (secondary source).
 
-Совпали обе нити, крепление нижнего блока к среднему грузу, правый конец закреплён снизу, требуется модуль и направление. Официальный финал и перепечатка совпадают.
+Both strings, lower pulley attached to middle load, right end fixed below and requested magnitude and direction match. Official final and reprint agree.
 
-**Предлагается категория 3.** Есть оригинал олимпиады. При общем правиле отбора исключить, если преподавателю не нужен этот приём.
+**Proposed category 3.** Original olympiad source found. Under the general rule, exclude unless the teacher needs this technique.
 
-**Осталось проверить.** Согласовать исключение как олимпиадной либо обосновать отдельное учебное исключение.
+**Still to check.** Agree to exclude as olympiad or justify a teaching exception.
 
 ### ID 19941
 
-**Три груза 1, 2 и 3 кг, ускорение m₂** · 09-08 · основная · №19941 «Три груза и подвижный блок»
+**Three loads 1, 2 and 3 kg, acceleration of m₂** · 09-08 · main · #19941 “Three loads and movable pulley”
 
-**В карте · 2.** Без метки
+**Map · 2.** Unlabeled
 
-**Вывод 6 · Источник не найден.** Уверенность низкая.
+**Finding 6 · Source not found.** Confidence is low.
 
-- [Решу ЕГЭ · Тип Д29 C2 · № 9010](https://phys-ege.sdamgia.ru/problem?id=9010) — модель (вторичный ресурс).
-- [MathUs · динамика связей · 2017 · вариант / группа МОШ-9 · № 18 · PDF с. 5](https://mathus.ru/phys/kinsv.pdf#page=5) — модель (вторичный ресурс).
+- [Reshu EGE · Type D29 C2 · № 9010](https://phys-ege.sdamgia.ru/problem?id=9010) — model (secondary source).
+- [MathUs · constrained dynamics · 2017 · paper / group МОШ-9 · № 18 · PDF p. 5](https://mathus.ru/phys/kinsv.pdf#page=5) — model (secondary source).
 
-У №9010 те же числа, но по рисунку на столе два груза, висит m₃ и ищут его ускорение. Здесь на столе только m₃, m₂ висит на оси. У МОШ два тела на столе.
+#9010 has the same numbers but shows two loads on table and asks for acceleration of hanging m₃. Here only m₃ rests on table and m₂ hangs from axle. Moscow Olympiad has two bodies on table.
 
-**Предлагается категория 2.** До обнаружения источника оставить для практики в широкой подборке.
+**Proposed category 2.** Keep for practice in the broader set pending a source.
 
-**Осталось проверить.** Искать рисунок с двумя верхними блоками и одним нижним под m₂.
+**Still to check.** Seek diagram with two upper pulleys and a lower one beneath m₂.
 
 ### ID 19942
 
-**Каскад, модуль ускорения M** · 09-09 · основная · №19942 «Каскад из двух подвижных блоков»
+**Cascade, magnitude of M’s acceleration** · 09-09 · main · #19942 “Cascade of two movable pulleys”
 
-**В карте · 2.** Решу ЕГЭ №7805, тип Д29 (устаревший прототип), источник там не указан
+**Map · 2.** Решу ЕГЭ №7805, тип Д29 (устаревший прототип), источник там не указан
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип Д29 C2 · № 7805](https://phys-ege.sdamgia.ru/problem?id=7805) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 25718](https://phys-ege.sdamgia.ru/problem?id=25718) — совпадение (вторичный ресурс).
+- [Reshu EGE · Type D29 C2 · № 7805](https://phys-ege.sdamgia.ru/problem?id=7805) — match (secondary source).
+- [Reshu EGE · Type D29 C2 · № 25718](https://phys-ege.sdamgia.ru/problem?id=25718) — match (secondary source).
 
-Схема и вопрос о M совпали в двух карточках Д29. В №25718 есть обоснование, как в карте. Оба номера принадлежат одному ресурсу.
+Two D29 cards match diagram and question about M. #25718 requires justification like the map. Both IDs belong to one site.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Проверить печатный С2 и выпуск.
+**Still to check.** Check printed C2 and edition.
 
 ### ID 19909
 
-**Подвижный блок, трение на столе** · 09-11 · основная · №19909 «Подвижный блок + трение»
+**Movable pulley, table friction** · 09-11 · main · #19909 “Movable pulley and friction”
 
-**В карте · 2.** Вариант задачи ЕГЭ части C прошлых лет (тело 3 кг, груз 2 кг, a = 1 м/с²)
+**Map · 2.** Вариант задачи ЕГЭ части C прошлых лет (тело 3 кг, груз 2 кг, a = 1 м/с²)
 
-**Вывод 2 · Числовой вариант.** Уверенность средняя.
+**Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип Д29 C2 · № 25715](https://phys-ege.sdamgia.ru/problem?id=25715) — числа (вторичный ресурс).
-- [Сверх-задача · законы Ньютона · № 37](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — числа (вторичный ресурс).
-- [Механика С · архив · № 36](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — числа (вторичный ресурс).
+- [Reshu EGE · Type D29 C2 · № 25715](https://phys-ege.sdamgia.ru/problem?id=25715) — numbers (secondary source).
+- [Sverh-Zadacha · Newton’s laws · № 37](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — numbers (secondary source).
+- [Mechanics C · archive · № 36](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — numbers (secondary source).
 
-У карты 1 и 3 кг, 2 м/с². В №25715 заданы 2 и 2,5 кг, 2 м/с². В двух подборках — 3 и 2 кг, 1 м/с². Искомая μ совпала.
+Map gives 1 and 3 kg, 2 m/s². #25715 gives 2 and 2.5 kg, 2 m/s². Two collections give 3 and 2 kg, 1 m/s². All ask for μ.
 
-**Предлагается категория 2.** Изменены данные. У названного варианта нет самостоятельного подтверждения ФИПИ.
+**Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Осталось проверить.** Искать числовую тройку карты в вариантах С2.
+**Still to check.** Seek map’s numerical triple in C2 papers.
 
 ### ID 60888
 
-**Подвижный блок на столе, ускорение подвеса** · 09-12 · основная · №60888 «Блок на бруске + висящий груз»
+**Movable pulley on table, hanging load acceleration** · 09-12 · main · #60888 “Pulley on block and hanging load”
 
-**В карте · 2.** Без метки
+**Map · 2.** Unlabeled
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип 26 · № 32308](https://phys-ege.sdamgia.ru/problem?id=32308) — совпадение (вторичный ресурс).
-- [ФИПИ · открытый вариант · 2023 · № 30 · PDF с. 8](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2023/Fiz_1_ege2023.zip) — контроль (официальная публикация).
+- [Reshu EGE · Type 26 · № 32308](https://phys-ege.sdamgia.ru/problem?id=32308) — match (secondary source).
+- [FIPI · open paper · 2023 · № 30 · PDF p. 8](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2023/Fiz_1_ege2023.zip) — control (official publication).
 
-Совпали весь вопрос, обоснование, 2 и 4 кг, неподвижный блок слева, ось правого связана с m₂. №32308 даёт досрочную 30.03.2023. В открытом варианте 2023 №30 — гантель.
+Full question, justification, 2 and 4 kg, fixed left pulley and right axle connected to m₂ match. #32308 cites early 30.03.2023. Open 2023 #30 concerns a dumbbell.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Получить номер и скан другого комплекта 30.03.2023, затем рассмотреть повышение.
+**Still to check.** Obtain number and scan of another 30.03.2023 set, then consider promotion.
 
 ### ID 19908
 
-**Три блока, ускорение грузика 1 кг** · 09-13 · основная · №19908 «Тройная нить и трение»
+**Three pulleys, acceleration of 1 kg load** · 09-13 · main · #19908 “Triple string and friction”
 
-**В карте · 2.** Решу ЕГЭ №6837, источник там не указан [Д29: устаревший прототип]
+**Map · 2.** Решу ЕГЭ №6837, источник там не указан [Д29: устаревший прототип]
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип Д29 C2 · № 6837](https://phys-ege.sdamgia.ru/problem?id=6837) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д30 C7 · № 25716](https://phys-ege.sdamgia.ru/problem?id=25716) — совпадение (вторичный ресурс).
+- [Reshu EGE · Type D29 C2 · № 6837](https://phys-ege.sdamgia.ru/problem?id=6837) — match (secondary source).
+- [Reshu EGE · Type D30 C7 · № 25716](https://phys-ege.sdamgia.ru/problem?id=25716) — match (secondary source).
 
-Совпали 1 и 11 кг, 0,25, привязка к оси правого блока и вопрос о a₁. №6837 — Д29, №25716 — Д30 с обоснованием.
+1 and 11 kg, 0.25, attachment to right pulley axle and unknown a₁ match. #6837 is D29 and #25716 D30 with justification.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Проверить первичную публикацию и год.
+**Still to check.** Check primary publication and year.
 
 ### ID 19907
 
-**Балка на двух блоках, ускорение m₁** · 09-14 · основная · №19907 «Балка на двух подвижных блоках»
+**Beam on two pulleys, acceleration of m₁** · 09-14 · main · #19907 “Beam on two movable pulleys”
 
-**В карте · 2.** Решу ЕГЭ №10962 и Яндекс Репетитор T3838, источник не указан [Д29: устаревший прототип]
+**Map · 2.** Решу ЕГЭ №10962 и Яндекс Репетитор T3838, источник не указан [Д29: устаревший прототип]
 
-**Вывод 7 · Ошибка в атрибуции.** Уверенность высокая.
+**Finding 7 · Attribution error.** Confidence is high.
 
-- [Решу ЕГЭ · Тип Д29 C2 · № 10962](https://phys-ege.sdamgia.ru/problem?id=10962) — неверная ссылка (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 11003](https://phys-ege.sdamgia.ru/problem?id=11003) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 25741](https://phys-ege.sdamgia.ru/problem?id=25741) — прототип (вторичный ресурс).
+- [Reshu EGE · Type D29 C2 · № 10962](https://phys-ege.sdamgia.ru/problem?id=10962) — wrong link (secondary source).
+- [Reshu EGE · Type D29 C2 · № 11003](https://phys-ege.sdamgia.ru/problem?id=11003) — match (secondary source).
+- [Reshu EGE · Type D29 C2 · № 25741](https://phys-ege.sdamgia.ru/problem?id=25741) — prototype (secondary source).
 
-№10962 и №25741 спрашивают m₃. При тех же массах 1, 3, 0,5 кг и симметрии балки именно №11003 спрашивает m₁. Схемы совпали. Все три — Д29.
+#10962 and #25741 ask about m₃. With the same 1, 3, 0.5 kg and beam symmetry, #11003 asks about m₁. Diagrams match. All three D29.
 
-**Предлагается категория 2.** Требуется правка ссылки или подписи. Первичный экзаменационный документ не установлен.
+**Proposed category 2.** Correct the link or label. Primary exam document unidentified.
 
-**Осталось проверить.** Замену ссылки согласовать, отдельно сверить Яндекс T3838.
+**Still to check.** Agree on link replacement. Check Yandex T3838 separately.
 
 ### ID 53846
 
-**Ускорение оси A при силе 16 Н вверх** · 09-18 · основная · №53846 «Сила на ось блока A»
+**Acceleration of axle A with 16 N upward** · 09-18 · main · #53846 “Force on pulley axle A”
 
-**В карте · 2.** Без метки
+**Map · 2.** Unlabeled
 
-**Вывод 6 · Источник не найден.** Уверенность низкая.
+**Finding 6 · Source not found.** Confidence is low.
 
-- [Решу ЕГЭ · Тип Д29 C2 · № 25706](https://phys-ege.sdamgia.ru/problem?id=25706) — модель (вторичный ресурс).
-- [MathUs · динамика связей · 2020 · вариант / группа Росатом-9–10 · № 16 · PDF с. 5](https://mathus.ru/phys/kinsv.pdf#page=5) — модель (вторичный ресурс).
+- [Reshu EGE · Type D29 C2 · № 25706](https://phys-ege.sdamgia.ru/problem?id=25706) — model (secondary source).
+- [MathUs · constrained dynamics · 2020 · paper / group Росатом-9–10 · № 16 · PDF p. 5](https://mathus.ru/phys/kinsv.pdf#page=5) — model (secondary source).
 
-Здесь два блока, грузы 2 и 4 кг и сила вверх на верхнюю ось. В №25706 сила вниз на нижнюю ось, два тела на столе. В №16 другой вопрос о начале скольжения.
+Here two pulleys, loads 2 and 4 kg and upward force on upper axle. #25706 applies downward force to lower axle with two bodies on table. #16 asks about onset of slip.
 
-**Предлагается категория 2.** До обнаружения источника оставить для практики в широкой подборке.
+**Proposed category 2.** Keep for practice in the broader set pending a source.
 
-**Осталось проверить.** Искать по рисунку со свободным правым концом и силой вверх.
+**Still to check.** Search by diagram with free right end and upward force.
 
 ### ID 19906
 
-**Два тела на столе, ускорение оси O** · 09-20 · основная · №19906 «Ось подвижного блока: полусумма»
+**Two bodies on table, acceleration of axle O** · 09-20 · main · #19906 “Movable pulley axle, half the sum”
 
-**В карте · 2.** Подборка «Реальные задачи. Часть С» (sverh-zadacha), год и вариант не указаны
+**Map · 2.** Подборка «Реальные задачи. Часть С» (sverh-zadacha), год и вариант не указаны
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Сверх-задача · законы Ньютона · № 33](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 4107](https://phys-ege.sdamgia.ru/problem?id=4107) — совпадение (вторичный ресурс).
-- [Решу ЕГЭ · Тип Д29 C2 · № 25706](https://phys-ege.sdamgia.ru/problem?id=25706) — совпадение (вторичный ресурс).
+- [Sverh-Zadacha · Newton’s laws · № 33](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — match (secondary source).
+- [Reshu EGE · Type D29 C2 · № 4107](https://phys-ege.sdamgia.ru/problem?id=4107) — match (secondary source).
+- [Reshu EGE · Type D29 C2 · № 25706](https://phys-ege.sdamgia.ru/problem?id=25706) — match (secondary source).
 
-0,5 и 2 кг, 4 Н вниз, два неподвижных блока и один подвижный. Архив и обе карточки Д29 совпали по вопросу. Требования к обоснованию различаются.
+0.5 and 2 kg, 4 N downward, two fixed pulleys and one movable. Archive and both D29 cards match question. Justification requirements vary.
 
-**Предлагается категория 2.** Публикация вторичная. Официального подтверждения именно этого условия для категории 1 пока нет.
+**Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Осталось проверить.** Проверить печатный источник №33.
+**Still to check.** Check printed source #33.
 
-## Категория 3
+## Category 3
 
 [78751](#id-78751), [52211](#id-52211), [52213](#id-52213), [25393](#id-25393), [19210](#id-19210), [19211](#id-19211), [205135](#id-205135), [126094](#id-126094), [86862](#id-86862), [84096](#id-84096), [19212](#id-19212), [25407](#id-25407), [27621](#id-27621), [52214](#id-52214), [25408](#id-25408), [146323](#id-146323), [146324](#id-146324), [146325](#id-146325), [146328](#id-146328), [146330](#id-146330), [146331](#id-146331), [149179](#id-149179), [47217](#id-47217), [147387](#id-147387), [53848](#id-53848), [23085](#id-23085), [47220](#id-47220), [168380](#id-168380), [53845](#id-53845), [19910](#id-19910), [28056](#id-28056), [147442](#id-147442), [147453](#id-147453), [170312](#id-170312)
 
 ### ID 78751
 
-**Доска 3m, порог проскальзывания** · 07-06 · вне карты · без узла
+**Board 3m, slip threshold** · 07-06 · excluded · no node
 
-**В карте · 3.** Олимпиада «Физтех», 2018, 9 класс (найдено поиском). · [исходная карточка, с. 1](../../sources/excluded-original.pdf#page=1)
+**Map · 3.** Олимпиада «Физтех», 2018, 9 класс (найдено поиском). · [original card, p. 1](../../sources/excluded-original.pdf#page=1)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · Физтех, 9 класс · 2018 · вариант / группа 2 · № 3(1) · PDF с. 1](https://mathus.ru/olymp/fizteh2018f9v2.pdf#page=1) — совпадение (вторичный ресурс).
-- [MathUs · брусок на доске · 2018 · вариант / группа Физтех-9 · № 4 · PDF с. 1](https://mathus.ru/phys/brusdos.pdf#page=1) — совпадение (вторичный ресурс).
+- [MathUs · Phystech, grade 9 · 2018 · paper / group 2 · № 3(1) · PDF p. 1](https://mathus.ru/olymp/fizteh2018f9v2.pdf#page=1) — match (secondary source).
+- [MathUs · block on board · 2018 · paper / group Физтех-9 · № 4 · PDF p. 1](https://mathus.ru/phys/brusdos.pdf#page=1) — match (secondary source).
 
-Вариант 2, №3(1) совпал по 3m и вопросу о Fmin. В олимпиаде есть ещё п. 2 о времени прохождения L, здесь оставлен первый. №158974 предполагает также трение о стол.
+Paper 2 #3(1) matches 3m and Fmin. Olympiad adds part 2 on time to travel L. Only part 1 retained here. #158974 also assumes table friction.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Проверить оригинал и решить, считать ли отдельно взятый пункт исключением.
+**Still to check.** Check original and decide whether to exclude a single part.
 
 ### ID 52211
 
-**Сила 0,7 Н на бруске, ускорение доски** · 07-13 · вне карты · без узла
+**0.7 N on block, board acceleration** · 07-13 · excluded · no node
 
-**В карте · 3.** Олимпиада «Физтех», 2015, 10–11 класс (найдено поиском). · [исходная карточка, с. 1](../../sources/excluded-original.pdf#page=1)
+**Map · 3.** Олимпиада «Физтех», 2015, 10–11 класс (найдено поиском). · [original card, p. 1](../../sources/excluded-original.pdf#page=1)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · Физтех · 2014/15 · вариант / группа онлайн-10 · № 5 · PDF с. 1](https://mathus.ru/olymp/fizteh-online2015f10.pdf#page=1) — совпадение (вторичный ресурс).
-- [MathUs · Физтех · 2014/15 · вариант / группа онлайн-11 · № 4 · PDF с. 1](https://mathus.ru/olymp/fizteh-online2015f11.pdf#page=1) — прототип (вторичный ресурс).
-- [MathUs · брусок на доске · 2015 · вариант / группа Физтех · № 2 · PDF с. 1](https://mathus.ru/phys/brusdos.pdf#page=1) — совпадение (вторичный ресурс).
+- [MathUs · Phystech · 2014/15 · paper / group онлайн-10 · № 5 · PDF p. 1](https://mathus.ru/olymp/fizteh-online2015f10.pdf#page=1) — match (secondary source).
+- [MathUs · Phystech · 2014/15 · paper / group онлайн-11 · № 4 · PDF p. 1](https://mathus.ru/olymp/fizteh-online2015f11.pdf#page=1) — prototype (secondary source).
+- [MathUs · block on board · 2015 · paper / group Физтех · № 2 · PDF p. 1](https://mathus.ru/phys/brusdos.pdf#page=1) — match (secondary source).
 
-5 кг, 0,2 кг и 0,25. В онлайн-этапе для 10 класса ищут ускорение доски, для 11 — бруска. Сводный лист объединяет классы. В карте вместо округления просят обоснование.
+5 kg, 0.2 kg and 0.25. Online grade 10 asks for board acceleration and grade 11 for block acceleration. Combined sheet merges grades. Map requests justification instead of rounding.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Уточнить метку до 10 класса для этого вопроса, проверить бланк организатора.
+**Still to check.** Narrow label to grade 10 for this question. Check organizer’s form.
 
 ### ID 52213
 
-**Доска m, брусок 5m, груз 3m** · 07-25 · вне карты · без узла
+**Board m, block 5m, load 3m** · 07-25 · excluded · no node
 
-**В карте · 3.** Вступительный экзамен МФТИ, 2001 (найдено поиском). · [исходная карточка, с. 2](../../sources/excluded-original.pdf#page=2)
+**Map · 3.** Вступительный экзамен МФТИ, 2001 (найдено поиском). · [original card, p. 2](../../sources/excluded-original.pdf#page=2)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · брусок на доске · 2001 · вариант / группа МФТИ · № 14 · PDF с. 4](https://mathus.ru/phys/brusdos.pdf#page=4) — совпадение (вторичный ресурс).
+- [MathUs · block on board · 2001 · paper / group МФТИ · № 14 · PDF p. 4](https://mathus.ru/phys/brusdos.pdf#page=4) — match (secondary source).
 
-У Яковлева оба пункта, t=1,4 с, μ₁=0,1, μ₂=0,3. Совпадает поиск начального расстояния. Год МФТИ указан составителем.
+Yakovlev has both parts, t=1.4 s, μ₁=0.1, μ₂=0.3. Finding initial distance matches. Compiler gives MIPT year.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Найти оригинальный билет 2001 с 1,4 с.
+**Still to check.** Find original 2001 paper with 1.4 s.
 
 ### ID 25393
 
-**Груз m, брусок 2m, доска 3m** · 07-28 · вне карты · без узла
+**Load m, block 2m, board 3m** · 07-28 · excluded · no node
 
-**В карте · 3.** МФТИ, 2001 · Вступительный экзамен вуза: МФТИ, 2001. Убрано по решению преподавателя. · [исходная карточка, с. 9](../../sources/excluded-original.pdf#page=9)
+**Map · 3.** МФТИ, 2001 · Вступительный экзамен вуза: МФТИ, 2001. Убрано по решению преподавателя. · [original card, p. 9](../../sources/excluded-original.pdf#page=9)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · брусок на доске · 2001 · вариант / группа МФТИ · № 13 · PDF с. 4](https://mathus.ru/phys/brusdos.pdf#page=4) — совпадение (вторичный ресурс).
+- [MathUs · block on board · 2001 · paper / group МФТИ · № 13 · PDF p. 4](https://mathus.ru/phys/brusdos.pdf#page=4) — match (secondary source).
 
-В №13 совпали 49 см, 0,35 и 0,10, ускорение и время. В №14 обратный вопрос и другие массы.
+#13 matches 49 cm, 0.35 and 0.10, acceleration and time. #14 reverses question and changes masses.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Подтвердить номер вступительного варианта 2001.
+**Still to check.** Confirm 2001 entrance paper number.
 
 ### ID 19210
 
-**Нить через блок на краю доски** · 07-38 · вне карты · без узла
+**String over pulley at board edge** · 07-38 · excluded · no node
 
-**В карте · 3.** Всеросс., 2017, МЭ, 10 · Олимпиадный источник: Всеросс., 2017, МЭ, 10. · [исходная карточка, с. 20](../../sources/excluded-original.pdf#page=20)
+**Map · 3.** Всеросс., 2017, МЭ, 10 · Олимпиадный источник: Всеросс., 2017, МЭ, 10. · [original card, p. 20](../../sources/excluded-original.pdf#page=20)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ВсОШ · Москва · 2016/17 · вариант / группа МЭ-10 · № 4 · PDF с. 2](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2016-17/mun/phys/tasks-phys-10-msk-mun-16-7.pdf#page=2) — совпадение (официальная публикация).
-- [ВсОШ · Москва, решение · 2016/17 · вариант / группа МЭ-10 · № 4 · PDF с. 4](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2016-17/mun/phys/ans-phys-10-msk-mun-16-7.pdf#page=4) — совпадение (официальная публикация).
-- [MathUs · брусок на доске · 2017 · вариант / группа МЭ-10 · № 15 · PDF с. 5](https://mathus.ru/phys/brusdos.pdf#page=5) — совпадение (вторичный ресурс).
+- [All-Russian Olympiad · Moscow · 2016/17 · paper / group МЭ-10 · № 4 · PDF p. 2](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2016-17/mun/phys/tasks-phys-10-msk-mun-16-7.pdf#page=2) — match (official publication).
+- [All-Russian Olympiad · Moscow, solution · 2016/17 · paper / group МЭ-10 · № 4 · PDF p. 4](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2016-17/mun/phys/ans-phys-10-msk-mun-16-7.pdf#page=4) — match (official publication).
+- [MathUs · block on board · 2017 · paper / group МЭ-10 · № 15 · PDF p. 5](https://mathus.ru/phys/brusdos.pdf#page=5) — match (secondary source).
 
-Доска 2 кг, брусок 1 кг, оба коэффициента 0,1, тянут вниз 5 Н. Оба ускорения спрашиваются в №4. В карте добавлено обоснование. Год соответствует окончанию сезона.
+Board 2 kg, block 1 kg, both coefficients 0.1, downward pull 5 N. #4 asks for both accelerations. Map adds justification. Year corresponds to season end.
 
-**Предлагается категория 3.** Исключение подкреплено публикацией организатора или вуза.
+**Proposed category 3.** Organizer or university publication supports exclusion.
 
-**Осталось проверить.** Хранить сезон 2016/17 и этап, не путать с осенью 2017.
+**Still to check.** Keep season 2016/17 and round distinct from autumn 2017.
 
 ### ID 19211
 
-**Человек тянет ящик к стене** · 07-43 · вне карты · без узла
+**Person pulling crate toward wall** · 07-43 · excluded · no node
 
-**В карте · 3.** Вступительный экзамен МФТИ, 1998 (найдено поиском). · [исходная карточка, с. 4](../../sources/excluded-original.pdf#page=4)
+**Map · 3.** Вступительный экзамен МФТИ, 1998 (найдено поиском). · [original card, p. 4](../../sources/excluded-original.pdf#page=4)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · связанные тела · 1998 · вариант / группа МФТИ · № 9 · PDF с. 3](https://mathus.ru/phys/svtela.pdf#page=3) — совпадение (вторичный ресурс).
+- [MathUs · connected bodies · 1998 · paper / group МФТИ · № 9 · PDF p. 3](https://mathus.ru/phys/svtela.pdf#page=3) — match (secondary source).
 
-Масса ящика 3m, 600 Н, затем упор ногами в ящик, вопрос о минимальной силе. Содержательное совпадение с перепечаткой.
+Crate mass 3m, 600 N, then feet braced against crate, find minimum force. Substantive match to reprint.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Получить исходный экзамен МФТИ 1998.
+**Still to check.** Get original MIPT 1998 exam.
 
 ### ID 205135
 
-**Три шара, две пружины, пережигание нити** · 07-55 · вне карты · без узла
+**Three balls, two springs, burning through string** · 07-55 · excluded · no node
 
-**В карте · 3.** МФТИ 1995 · Вступительный экзамен вуза: МФТИ 1995. Убрано по решению преподавателя. · [исходная карточка, с. 10](../../sources/excluded-original.pdf#page=10)
+**Map · 3.** МФТИ 1995 · Вступительный экзамен вуза: МФТИ 1995. Убрано по решению преподавателя. · [original card, p. 10](../../sources/excluded-original.pdf#page=10)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · сила упругости · 1995 · вариант / группа МФТИ · № 13 · PDF с. 3](https://mathus.ru/phys/silaupr.pdf#page=3) — совпадение (вторичный ресурс).
+- [MathUs · elastic force · 1995 · paper / group МФТИ · № 13 · PDF p. 3](https://mathus.ru/phys/silaupr.pdf#page=3) — match (secondary source).
 
-Совпадают натяжение до и ускорение m₁ сразу после разрыва. Дата 1995 взята из тематического листка.
+Tension before break and acceleration of m₁ immediately after match. Year 1995 from topical worksheet.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Проверить оригинальную схему МФТИ 1995.
+**Still to check.** Check original MIPT 1995 diagram.
 
 ### ID 126094
 
-**Неподвижная призма на шероховатом столе** · 08-01 · вне карты · без узла
+**Stationary prism on rough table** · 08-01 · excluded · no node
 
-**В карте · 3.** Вступительный экзамен МФТИ, 1995 (найдено поиском). · [исходная карточка, с. 4](../../sources/excluded-original.pdf#page=4)
+**Map · 3.** Вступительный экзамен МФТИ, 1995 (найдено поиском). · [original card, p. 4](../../sources/excluded-original.pdf#page=4)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · наклонная плоскость · 1995 · вариант / группа МФТИ · № 36 · PDF с. 10](https://mathus.ru/phys/naplos.pdf#page=10) — совпадение (вторичный ресурс).
+- [MathUs · inclined plane · 1995 · paper / group МФТИ · № 36 · PDF p. 10](https://mathus.ru/phys/naplos.pdf#page=10) — match (secondary source).
 
-В листке те же буквенные данные, брусок скользит, призма остаётся в покое. Спрашивается трение между ней и столом.
+Worksheet has same symbolic data, sliding block and stationary prism. Find friction between prism and table.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Сверить номер варианта 1995 и рисунок.
+**Still to check.** Check 1995 paper number and figure.
 
 ### ID 86862
 
-**Трение под призмой, брусок 5 кг** · 08-02 · вне карты · без узла
+**Friction under prism, 5 kg block** · 08-02 · excluded · no node
 
-**В карте · 3.** Вступительный экзамен МФТИ, 1995 (найдено поиском). · [исходная карточка, с. 5](../../sources/excluded-original.pdf#page=5)
+**Map · 3.** Вступительный экзамен МФТИ, 1995 (найдено поиском). · [original card, p. 5](../../sources/excluded-original.pdf#page=5)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [MathUs · наклонная плоскость · 1995 · вариант / группа МФТИ · № 36 · PDF с. 10](https://mathus.ru/phys/naplos.pdf#page=10) — прототип (вторичный ресурс).
+- [MathUs · inclined plane · 1995 · paper / group МФТИ · № 36 · PDF p. 10](https://mathus.ru/phys/naplos.pdf#page=10) — prototype (secondary source).
 
-В листке m, μ и α заданы символами. В карте 5 кг, 0,1 и 30°, добавлено обоснование. Переработка правдоподобна, происхождение чисел не установлено.
+Worksheet gives symbolic m, μ and α. Map uses 5 kg, 0.1 and 30° and adds justification. Adaptation plausible, origin of numbers unknown.
 
-**Предлагается категория 3.** Основание исключения требует проверки. Сохранить решение до просмотра преподавателем.
+**Proposed category 3.** Verify the grounds for exclusion. Retain the decision pending teacher review.
 
-**Осталось проверить.** Проверить числовую редакцию независимо от №126094 и критерий исключения.
+**Still to check.** Check numerical version independently of #126094 and review exclusion criterion.
 
 ### ID 84096
 
-**Шайба под действием 5 Н, давление клина на стену** · 08-11 · вне карты · без узла
+**Puck under 5 N, wedge force on wall** · 08-11 · excluded · no node
 
-**В карте · 3.** Вступительный экзамен МФТИ, 1995 (найдено поиском). · [исходная карточка, с. 5](../../sources/excluded-original.pdf#page=5)
+**Map · 3.** Вступительный экзамен МФТИ, 1995 (найдено поиском). · [original card, p. 5](../../sources/excluded-original.pdf#page=5)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [OnlyEGE · реконструкция, печатная с. 17 · 2024 · вариант / группа ФИ24101 · № 26 · PDF с. 9](https://onlyege.ru/wp-content/uploads/2024/04/dosrok-ege2024-fizika.pdf#page=9) — совпадение (вторичный ресурс).
-- [MathUs · наклонная плоскость · 1995 · вариант / группа МФТИ · № 37 · PDF с. 10](https://mathus.ru/phys/naplos.pdf#page=10) — прототип (вторичный ресурс).
+- [OnlyEGE · reconstruction, printed p. 17 · 2024 · paper / group ФИ24101 · № 26 · PDF p. 9](https://onlyege.ru/wp-content/uploads/2024/04/dosrok-ege2024-fizika.pdf#page=9) — match (secondary source).
+- [MathUs · inclined plane · 1995 · paper / group МФТИ · № 37 · PDF p. 10](https://mathus.ru/phys/naplos.pdf#page=10) — prototype (secondary source).
 
-В ФИ24101 совпадает весь вопрос с обоснованием, m=0,1 кг, 5 Н, 30°, гладкая стена справа. МФТИ у Яковлева — только буквенный прототип. Точное совпадение в досрочной подборке весомее для отбора, но подлинность КИМ не доказана.
+FI24101 matches full question with justification, m=0.1 kg, 5 N, 30°, smooth wall on right. Yakovlev’s MIPT version is only a symbolic prototype. Exact early collection match weighs more for selection but paper authenticity remains unproven.
 
-**Предлагается категория 2.** Рассмотреть возврат для практики. В экзаменационной подборке есть точное условие, доказательств для категории 1 мало.
+**Proposed category 2.** Consider reinstating for practice. An exam collection matches exactly but evidence for category 1 is limited.
 
-**Осталось проверить.** Согласовать возврат в 2 и проверить оригинал 02.04.2024. Не выдавать за подтверждённый экзамен.
+**Still to check.** Agree on return to 2 and check original 02.04.2024. Do not claim confirmed exam use.
 
 ### ID 19212
 
-**Пружина между двумя брусками на склоне** · 08-18 · вне карты · без узла
+**Spring between blocks on slope** · 08-18 · excluded · no node
 
-**В карте · 3.** Всероссийская олимпиада, 2019, школьный этап (найдено поиском). · [исходная карточка, с. 6](../../sources/excluded-original.pdf#page=6)
+**Map · 3.** Всероссийская олимпиада, 2019, школьный этап (найдено поиском). · [original card, p. 6](../../sources/excluded-original.pdf#page=6)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ВсОШ · Москва · 2018/19 · вариант / группа ШЭ-11 · № 2 · PDF с. 1](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2018-19/school/phys/tasks-phys-11-sch-18-9.pdf#page=1) — совпадение (официальная публикация).
+- [All-Russian Olympiad · Moscow · 2018/19 · paper / group ШЭ-11 · № 2 · PDF p. 1](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2018-19/school/phys/tasks-phys-11-sch-18-9.pdf#page=1) — match (official publication).
 
-У организаторов 11 класс, школьный этап, 0,6 кг, 80 Н/м, 30°, 0,8, максимум деформации. В карте добавлено требование обоснования. 2019 — конец сезона.
+Organizer gives grade 11, school round, 0.6 kg, 80 N/m, 30°, 0.8, maximum deformation. Map adds justification. 2019 ends the season.
 
-**Предлагается категория 3.** Исключение подкреплено публикацией организатора или вуза.
+**Proposed category 3.** Organizer or university publication supports exclusion.
 
-**Осталось проверить.** Уточнить сезон 2018/19 в подписи.
+**Still to check.** Specify 2018/19 season in label.
 
 ### ID 25407
 
-**Два груза, реакция стола под клином** · 08-29 · вне карты · без узла
+**Two loads, table reaction under wedge** · 08-29 · excluded · no node
 
-**В карте · 3.** «Физтех», 2017, 10 · Олимпиадный источник: «Физтех», 2017, 10. · [исходная карточка, с. 21](../../sources/excluded-original.pdf#page=21)
+**Map · 3.** «Физтех», 2017, 10 · Олимпиадный источник: «Физтех», 2017, 10. · [original card, p. 21](../../sources/excluded-original.pdf#page=21)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · Физтех, 10 класс · 2017 · вариант / группа 2 · № 2 · PDF с. 1](https://mathus.ru/olymp/fizteh2017f10v2.pdf#page=1) — совпадение (вторичный ресурс).
-- [MathUs · наклонная плоскость · 2017 · вариант / группа Физтех-10 · № 15 · PDF с. 4](https://mathus.ru/phys/naplos.pdf#page=4) — совпадение (вторичный ресурс).
+- [MathUs · Phystech, grade 10 · 2017 · paper / group 2 · № 2 · PDF p. 1](https://mathus.ru/olymp/fizteh2017f10v2.pdf#page=1) — match (secondary source).
+- [MathUs · inclined plane · 2017 · paper / group Физтех-10 · № 15 · PDF p. 4](https://mathus.ru/phys/naplos.pdf#page=4) — match (secondary source).
 
-M=2m, m и 2m, π/6. Совпадают три вопроса об ускорении, натяжении и реакции. Год и вариант из перепечатки.
+M=2m, m and 2m, π/6. All three questions on acceleration, tension and reaction match. Year and paper from reprint.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Сверить оригинал 2017, 10 класс, вариант 2.
+**Still to check.** Check original 2017 grade 10 paper 2.
 
 ### ID 27621
 
-**Ускоряемая призма, начало движения 2m** · 08-30 · вне карты · без узла
+**Accelerating prism, onset of motion of 2m** · 08-30 · excluded · no node
 
-**В карте · 3.** МФТИ, 2004 · Вступительный экзамен вуза: МФТИ, 2004. Убрано по решению преподавателя. · [исходная карточка, с. 11](../../sources/excluded-original.pdf#page=11)
+**Map · 3.** МФТИ, 2004 · Вступительный экзамен вуза: МФТИ, 2004. Убрано по решению преподавателя. · [original card, p. 11](../../sources/excluded-original.pdf#page=11)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · наклонная плоскость · 2004 · вариант / группа МФТИ · № 44 · PDF с. 11](https://mathus.ru/phys/naplos.pdf#page=11) — совпадение (вторичный ресурс).
+- [MathUs · inclined plane · 2004 · paper / group МФТИ · № 44 · PDF p. 11](https://mathus.ru/phys/naplos.pdf#page=11) — match (secondary source).
 
-sin α=3/5, μ=1/6 и 2μ, движение влево, вопрос a/g. В карте требуется также обоснование.
+sin α=3/5, μ=1/6 and 2μ, leftward motion, find a/g. Map also requires justification.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Установить вариант МФТИ 2004 с горизонтальной гранью.
+**Still to check.** Identify MIPT 2004 paper with horizontal face.
 
 ### ID 52214
 
-**Человек упирается в ящик на склоне** · 08-31 · вне карты · без узла
+**Person bracing against crate on slope** · 08-31 · excluded · no node
 
-**В карте · 3.** МФТИ, 1998 · Вступительный экзамен вуза: МФТИ, 1998. Убрано по решению преподавателя. · [исходная карточка, с. 12](../../sources/excluded-original.pdf#page=12)
+**Map · 3.** МФТИ, 1998 · Вступительный экзамен вуза: МФТИ, 1998. Убрано по решению преподавателя. · [original card, p. 12](../../sources/excluded-original.pdf#page=12)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · наклонная плоскость · 1998 · вариант / группа МФТИ · № 41 · PDF с. 11](https://mathus.ru/phys/naplos.pdf#page=11) — совпадение (вторичный ресурс).
+- [MathUs · inclined plane · 1998 · paper / group МФТИ · № 41 · PDF p. 11](https://mathus.ru/phys/naplos.pdf#page=11) — match (secondary source).
 
-В обоих текстах канат параллелен склону, ищут минимум силы при k. В №19211 ситуация на горизонтали.
+Both texts have rope parallel to slope and ask for minimum force given k. #19211 uses horizontal ground.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Нужна исходная публикация 1998 с рисунком.
+**Still to check.** Get original 1998 publication with diagram.
 
 ### ID 25408
 
-**Шайба в скользящем ящике** · 08-32 · вне карты · без узла
+**Puck in sliding box** · 08-32 · excluded · no node
 
-**В карте · 3.** МФТИ, 2001 · Вступительный экзамен вуза: МФТИ, 2001. Убрано по решению преподавателя. · [исходная карточка, с. 13](../../sources/excluded-original.pdf#page=13)
+**Map · 3.** МФТИ, 2001 · Вступительный экзамен вуза: МФТИ, 2001. Убрано по решению преподавателя. · [original card, p. 13](../../sources/excluded-original.pdf#page=13)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · наклонная плоскость · 2001 · вариант / группа МФТИ · № 42 · PDF с. 11](https://mathus.ru/phys/naplos.pdf#page=11) — совпадение (вторичный ресурс).
+- [MathUs · inclined plane · 2001 · paper / group МФТИ · № 42 · PDF p. 11](https://mathus.ru/phys/naplos.pdf#page=11) — match (secondary source).
 
-Совпали 30°, 1 с, 0,23 и 0,27, двукратная масса ящика, вопросы об ускорении и расстоянии до стенки.
+30°, 1 s, 0.23 and 0.27, double box mass, acceleration and distance to wall match.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Проверить вариант МФТИ 2001 именно с ящиком.
+**Still to check.** Check MIPT 2001 paper specifically with box.
 
 ### ID 146323
 
-**Связанные бруски 8 и 4 кг на склоне** · 08-33 · вне карты · без узла
+**Connected 8 and 4 kg blocks on slope** · 08-33 · excluded · no node
 
-**В карте · 3.** ДВИ МГУ 2018 · Вступительный экзамен вуза: ДВИ МГУ 2018. Убрано по решению преподавателя. · [исходная карточка, с. 14](../../sources/excluded-original.pdf#page=14)
+**Map · 3.** ДВИ МГУ 2018 · Вступительный экзамен вуза: ДВИ МГУ 2018. Убрано по решению преподавателя. · [original card, p. 14](../../sources/excluded-original.pdf#page=14)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [МГУ · ДВИ, изд. 2018, механика · 2011–2017 · № 5 · PDF с. 6](https://www.phys.msu.ru/rus/entrants/publications/DVI7.pdf#page=6) — совпадение (официальная публикация).
-- [МГУ · ДВИ, изд. 2026, раздел 2018 на с. 9–10 PDF · 2018 · № 18.I.1–2 · PDF с. 9](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=9) — контроль (официальная публикация).
+- [MSU · additional entrance test, 2018 ed., mechanics · 2011–2017 · № 5 · PDF p. 6](https://www.phys.msu.ru/rus/entrants/publications/DVI7.pdf#page=6) — match (official publication).
+- [MSU · additional entrance test, 2026 ed., 2018 section on PDF pp. 9–10 · 2018 · № 18.I.1–2 · PDF p. 9](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=9) — control (official publication).
 
-В №5 те же 30°, 0,2 и 0,5, нужны оба ускорения. У МГУ перед условием вопрос об ИСО, в карте вместо него обоснование. Сборник 2018 на с. 2 ограничен 2011–2017. В разделе 2018 нового сборника стержень и бобслей.
+#5 matches 30°, 0.2 and 0.5, both accelerations sought. MSU opens with an inertial frame question. Map substitutes justification. The 2018 collection p. 2 limits coverage to 2011–2017. New collection’s 2018 section has rod and bobsleigh.
 
-**Предлагается категория 3.** Исключение подкреплено публикацией организатора или вуза.
+**Proposed category 3.** Organizer or university publication supports exclusion.
 
-**Осталось проверить.** Установить точный год ДВИ. Повтор в 2018 по двум сборникам не доказан.
+**Still to check.** Identify exact MSU entrance test year. Neither collection establishes a 2018 repeat.
 
 ### ID 146324
 
-**Клин 10 кг с двумя блоками, равномерное движение** · 08-34 · вне карты · без узла
+**10 kg wedge with two pulleys, uniform motion** · 08-34 · excluded · no node
 
-**В карте · 3.** Ломоносов 2005 · Олимпиадный источник: Ломоносов 2005. · [исходная карточка, с. 22](../../sources/excluded-original.pdf#page=22)
+**Map · 3.** Ломоносов 2005 · Олимпиадный источник: Ломоносов 2005. · [original card, p. 22](../../sources/excluded-original.pdf#page=22)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [МГУ · Ломоносов, 11 класс · 2005 · вариант / группа 3 · № 5 · PDF с. 4](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/zadachi_Lomonosov.pdf#page=4) — совпадение (официальная публикация).
+- [MSU · Lomonosov, grade 11 · 2005 · paper / group 3 · № 5 · PDF p. 4](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/zadachi_Lomonosov.pdf#page=4) — match (official publication).
 
-Задание 3, пункт 5. Масса 1 кг, 45°, μ=0,1, требуется F. Схема с нижним участком нити у опоры. В карте добавлены рисунок и обоснование.
+Task 3 part 5. Mass 1 kg, 45°, μ=0.1, find F. Lower string segment by support. Map adds drawing and justification.
 
-**Предлагается категория 3.** Исключение подкреплено публикацией организатора или вуза.
+**Proposed category 3.** Organizer or university publication supports exclusion.
 
-**Осталось проверить.** Для отбора достаточно архива МГУ.
+**Still to check.** MSU archive suffices for selection.
 
 ### ID 146325
 
-**Клин у стены, давление при ускорении 6 м/с²** · 08-35 · вне карты · без узла
+**Wedge at wall, pressure at 6 m/s²** · 08-35 · excluded · no node
 
-**В карте · 3.** ДВИ МГУ 2007 · Вступительный экзамен вуза: ДВИ МГУ 2007. Убрано по решению преподавателя. · [исходная карточка, с. 15](../../sources/excluded-original.pdf#page=15)
+**Map · 3.** ДВИ МГУ 2007 · Вступительный экзамен вуза: ДВИ МГУ 2007. Убрано по решению преподавателя. · [original card, p. 15](../../sources/excluded-original.pdf#page=15)
 
-**Вывод 6 · Источник не найден.** Уверенность низкая.
+**Finding 6 · Source not found.** Confidence is low.
 
-- [MathUs · наклонная плоскость · 1995 · вариант / группа МФТИ · № 37 · PDF с. 10](https://mathus.ru/phys/naplos.pdf#page=10) — модель (вторичный ресурс).
-- [OnlyEGE · реконструкция, печатная с. 17 · 2024 · вариант / группа ФИ24101 · № 26 · PDF с. 9](https://onlyege.ru/wp-content/uploads/2024/04/dosrok-ege2024-fizika.pdf#page=9) — модель (вторичный ресурс).
+- [MathUs · inclined plane · 1995 · paper / group МФТИ · № 37 · PDF p. 10](https://mathus.ru/phys/naplos.pdf#page=10) — model (secondary source).
+- [OnlyEGE · reconstruction, printed p. 17 · 2024 · paper / group ФИ24101 · № 26 · PDF p. 9](https://onlyege.ru/wp-content/uploads/2024/04/dosrok-ege2024-fizika.pdf#page=9) — model (secondary source).
 
-Ищут давление при свободном соскальзывании 0,1 кг. У обоих аналогов тело толкают вверх. Ни один не подтверждает ДВИ 2007, который предшествует периоду двух сборников МГУ.
+Find pressure as 0.1 kg slides freely down. Both analogues push the body up. Neither confirms the 2007 entrance test, which predates both MSU collections’ coverage.
 
-**Предлагается категория 3.** Основание исключения требует проверки. Сохранить решение до просмотра преподавателем.
+**Proposed category 3.** Verify the grounds for exclusion. Retain the decision pending teacher review.
 
-**Осталось проверить.** Искать вступительные билеты 2007 и название испытания. Не снимать исключение автоматически.
+**Still to check.** Seek 2007 entrance papers and test name. Do not automatically reverse exclusion.
 
 ### ID 146328
 
-**Горка с двумя скатами, подъём 2m** · 08-36 · вне карты · без узла
+**Two slopes, ascent of 2m** · 08-36 · excluded · no node
 
-**В карте · 3.** МФТИ, 2004 · Вступительный экзамен вуза: МФТИ, 2004. Убрано по решению преподавателя. · [исходная карточка, с. 16](../../sources/excluded-original.pdf#page=16)
+**Map · 3.** МФТИ, 2004 · Вступительный экзамен вуза: МФТИ, 2004. Убрано по решению преподавателя. · [original card, p. 16](../../sources/excluded-original.pdf#page=16)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · наклонная плоскость · 2004 · вариант / группа МФТИ · № 45 · PDF с. 12](https://mathus.ru/phys/naplos.pdf#page=12) — совпадение (вторичный ресурс).
+- [MathUs · inclined plane · 2004 · paper / group МФТИ · № 45 · PDF p. 12](https://mathus.ru/phys/naplos.pdf#page=12) — match (secondary source).
 
-Совпадают sin α=4/5, дополнительный угол β, гладкая BD и μ=1/3 на AB. Требуется минимум ускорения. В карте добавлено обоснование.
+sin α=4/5, complementary angle β, smooth BD and μ=1/3 on AB match. Find minimum acceleration. Map adds justification.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Уточнить вариант 2004 с двумя наклонными гранями.
+**Still to check.** Identify 2004 paper with two inclined faces.
 
 ### ID 146330
 
-**Брусок и массивная верёвка, натяжение в B** · 08-37 · вне карты · без узла
+**Block and massive rope, tension at B** · 08-37 · excluded · no node
 
-**В карте · 3.** МФТИ, 2002 · Вступительный экзамен вуза: МФТИ, 2002. Убрано по решению преподавателя. · [исходная карточка, с. 17](../../sources/excluded-original.pdf#page=17)
+**Map · 3.** МФТИ, 2002 · Вступительный экзамен вуза: МФТИ, 2002. Убрано по решению преподавателя. · [original card, p. 17](../../sources/excluded-original.pdf#page=17)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [MathUs · письменный экзамен МФТИ · 2002 · вариант / группа 3 · № 1 · PDF с. 1](https://mathus.ru/olymp/MIPTphys2002v3.pdf#page=1) — прототип (вторичный ресурс).
+- [MathUs · MIPT written exam · 2002 · paper / group 3 · № 1 · PDF p. 1](https://mathus.ru/olymp/MIPTphys2002v3.pdf#page=1) — prototype (secondary source).
 
-В №1 варианта 3 канат 3 кг, брусок 2m, μ=0,3 и AB=AC/3. Здесь брусок 0,5 кг, верёвка 3m, 0,4, BD=AD/6. Различаются точка сечения и формулировка ускорения.
+Paper 3 #1 gives 3 kg rope, 2m block, μ=0.3 and AB=AC/3. Here 0.5 kg block, 3m rope, 0.4, BD=AD/6. Section point and acceleration wording differ.
 
-**Предлагается категория 3.** Основание исключения требует проверки. Сохранить решение до просмотра преподавателем.
+**Proposed category 3.** Verify the grounds for exclusion. Retain the decision pending teacher review.
 
-**Осталось проверить.** Проверить другие комплекты МФТИ 2002 до окончательного исключения.
+**Still to check.** Check other MIPT 2002 sets before final exclusion.
 
 ### ID 146331
 
-**Бруски m и 4m на склоне, минимальное трение** · 08-38 · вне карты · без узла
+**Blocks m and 4m on slope, minimum friction** · 08-38 · excluded · no node
 
-**В карте · 3.** МФТИ, 1998 · Вступительный экзамен вуза: МФТИ, 1998. Убрано по решению преподавателя. · [исходная карточка, с. 18](../../sources/excluded-original.pdf#page=18)
+**Map · 3.** МФТИ, 1998 · Вступительный экзамен вуза: МФТИ, 1998. Убрано по решению преподавателя. · [original card, p. 18](../../sources/excluded-original.pdf#page=18)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · наклонная плоскость · 1998 · вариант / группа МФТИ · № 40 · PDF с. 10](https://mathus.ru/phys/naplos.pdf#page=10) — совпадение (вторичный ресурс).
+- [MathUs · inclined plane · 1998 · paper / group МФТИ · № 40 · PDF p. 10](https://mathus.ru/phys/naplos.pdf#page=10) — match (secondary source).
 
-В источнике та же гладкая плоскость 30°, трение требуется между брусками, условие покоя. Содержательного расхождения не найдено.
+Source has same smooth 30° plane, friction between blocks and rest condition. No substantive difference found.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Найти исходный билет МФТИ 1998.
+**Still to check.** Find original MIPT 1998 paper.
 
 ### ID 149179
 
-**Падение доски на лёд после разрыва верёвки** · 08-39 · вне карты · без узла
+**Board falling onto ice after rope breaks** · 08-39 · excluded · no node
 
-**В карте · 3.** Курчатов, 2014, 9–10 · Олимпиадный источник: Курчатов, 2014, 9–10. · [исходная карточка, с. 22](../../sources/excluded-original.pdf#page=22)
+**Map · 3.** Курчатов, 2014, 9–10 · Олимпиадный источник: Курчатов, 2014, 9–10. · [original card, p. 22](../../sources/excluded-original.pdf#page=22)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [Курчатов · финал · 2014 · вариант / группа 9-кл. · № 5 · PDF с. 6](https://old.olimpiadakurchatov.ru/2014/phys-final7-10.pdf#page=6) — совпадение (официальная публикация).
-- [Курчатов · финал · 2014 · вариант / группа 10-кл. · № 1 · PDF с. 6](https://old.olimpiadakurchatov.ru/2014/phys-final7-10.pdf#page=6) — совпадение (официальная публикация).
+- [Kurchatov · final · 2014 · paper / group 9-кл. · № 5 · PDF p. 6](https://old.olimpiadakurchatov.ru/2014/phys-final7-10.pdf#page=6) — match (official publication).
+- [Kurchatov · final · 2014 · paper / group 10-кл. · № 1 · PDF p. 6](https://old.olimpiadakurchatov.ru/2014/phys-final7-10.pdf#page=6) — match (official publication).
 
-Длина 2 м, обрыв при 60°, смещение нижнего конца. У организатора общее задание двух классов с разными номерами. Не подменять соседней карточкой со страницы 22.
+Length 2 m, break at 60°, displacement of lower end. Organizer gives same task to two grades under different numbers. Avoid substituting adjacent card on page 22.
 
-**Предлагается категория 3.** Исключение подкреплено публикацией организатора или вуза.
+**Proposed category 3.** Organizer or university publication supports exclusion.
 
-**Осталось проверить.** Обе ссылки относятся к одной странице, достаточно для отбора.
+**Still to check.** Both links refer to one page, sufficient for selection.
 
 ### ID 47217
 
-**Неподвижный и подвижный блоки, покой и подъём** · 09-06 · вне карты · без узла
+**Fixed and movable pulleys, rest and ascent** · 09-06 · excluded · no node
 
-**В карте · 3.** Физтех, 2018, 9 · Олимпиадный источник: Физтех, 2018, 9. · [исходная карточка, с. 23](../../sources/excluded-original.pdf#page=23)
+**Map · 3.** Физтех, 2018, 9 · Олимпиадный источник: Физтех, 2018, 9. · [original card, p. 23](../../sources/excluded-original.pdf#page=23)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · Физтех, 9 класс · 2018 · вариант / группа 2 · № 1 · PDF с. 1](https://mathus.ru/olymp/fizteh2018f9v2.pdf#page=1) — совпадение (вторичный ресурс).
-- [MathUs · динамика связей · 2018 · вариант / группа Физтех-9 · № 4 · PDF с. 2](https://mathus.ru/phys/kinsv.pdf#page=2) — совпадение (вторичный ресурс).
+- [MathUs · Phystech, grade 9 · 2018 · paper / group 2 · № 1 · PDF p. 1](https://mathus.ru/olymp/fizteh2018f9v2.pdf#page=1) — match (secondary source).
+- [MathUs · constrained dynamics · 2018 · paper / group Физтех-9 · № 4 · PDF p. 2](https://mathus.ru/phys/kinsv.pdf#page=2) — match (secondary source).
 
-Вариант 2. Нужны отношения масс в покое и при g/5 вверх. В парном варианте 1 первый груз движется вниз.
+Paper 2 asks for mass ratios at rest and accelerating upward at g/5. In companion paper 1 the first load moves down.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Найти подлинник «Физтеха» 2018, 9 класс.
+**Still to check.** Find original Phystech 2018 grade 9 paper.
 
 ### ID 147387
 
-**Два блока, первый груз ускоряется вниз** · 09-07 · вне карты · без узла
+**Two pulleys, first load accelerating down** · 09-07 · excluded · no node
 
-**В карте · 3.** Физтех, 2018, 9 · Олимпиадный источник: Физтех, 2018, 9. · [исходная карточка, с. 24](../../sources/excluded-original.pdf#page=24)
+**Map · 3.** Физтех, 2018, 9 · Олимпиадный источник: Физтех, 2018, 9. · [original card, p. 24](../../sources/excluded-original.pdf#page=24)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · Физтех, 9 класс · 2018 · вариант / группа 1 · № 1 · PDF с. 1](https://mathus.ru/olymp/fizteh2018f9v1.pdf#page=1) — совпадение (вторичный ресурс).
-- [MathUs · динамика связей · 2018 · вариант / группа Физтех-9 · № 3 · PDF с. 1](https://mathus.ru/phys/kinsv.pdf#page=1) — совпадение (вторичный ресурс).
+- [MathUs · Phystech, grade 9 · 2018 · paper / group 1 · № 1 · PDF p. 1](https://mathus.ru/olymp/fizteh2018f9v1.pdf#page=1) — match (secondary source).
+- [MathUs · constrained dynamics · 2018 · paper / group Физтех-9 · № 3 · PDF p. 1](https://mathus.ru/phys/kinsv.pdf#page=1) — match (secondary source).
 
-Вариант 1. g/5 вниз, спрашивают ускорение второго и отношение масс. Совпадает направление в отличие от №47217.
+Paper 1 gives g/5 downward, asks for second acceleration and mass ratio. Direction matches here, unlike #47217.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Сверить лист организатора и обозначения блоков.
+**Still to check.** Check organizer’s sheet and pulley notation.
 
 ### ID 53848
 
-**Три груза, скорость и натяжение после спуска** · 09-10 · вне карты · без узла
+**Three loads, speed and tension after descent** · 09-10 · excluded · no node
 
-**В карте · 3.** Физтех, 2019, 9 · Олимпиадный источник: Физтех, 2019, 9. · [исходная карточка, с. 25](../../sources/excluded-original.pdf#page=25)
+**Map · 3.** Физтех, 2019, 9 · Олимпиадный источник: Физтех, 2019, 9. · [original card, p. 25](../../sources/excluded-original.pdf#page=25)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · Физтех, 9 класс · 2019 · вариант / группа 1 · № 4 · PDF с. 2](https://mathus.ru/olymp/Phystech2019Phys9v1.pdf#page=2) — совпадение (вторичный ресурс).
-- [MathUs · динамика связей · 2019 · вариант / группа Физтех-9 · № 5 · PDF с. 2](https://mathus.ru/phys/kinsv.pdf#page=2) — совпадение (вторичный ресурс).
+- [MathUs · Phystech, grade 9 · 2019 · paper / group 1 · № 4 · PDF p. 2](https://mathus.ru/olymp/Phystech2019Phys9v1.pdf#page=2) — match (secondary source).
+- [MathUs · constrained dynamics · 2019 · paper / group Физтех-9 · № 5 · PDF p. 2](https://mathus.ru/phys/kinsv.pdf#page=2) — match (secondary source).
 
-Крайние по 0,1 кг, средний 3m, H=0,5 м, нужны V₁ и T₂. Совпали оба пункта варианта 1.
+Outer loads 0.1 kg each, middle 3m, H=0.5 m, find V₁ and T₂. Both parts of paper 1 match.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Проверить оригинальную публикацию для 9 класса 2019.
+**Still to check.** Check original grade 9 publication for 2019.
 
 ### ID 23085
 
-**Подвижный блок, неизвестная масса подвеса** · 09-15 · вне карты · без узла
+**Movable pulley, unknown hanging mass** · 09-15 · excluded · no node
 
-**В карте · 3.** ДВИ МГУ 2018 · Вступительный экзамен вуза: ДВИ МГУ 2018. Убрано по решению преподавателя. · [исходная карточка, с. 19](../../sources/excluded-original.pdf#page=19)
+**Map · 3.** ДВИ МГУ 2018 · Вступительный экзамен вуза: ДВИ МГУ 2018. Убрано по решению преподавателя. · [original card, p. 19](../../sources/excluded-original.pdf#page=19)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [МГУ · ДВИ, изд. 2018, механика, продолжение на с. 4 · 2011–2017 · № 2 · PDF с. 3](https://www.phys.msu.ru/rus/entrants/publications/DVI7.pdf#page=3) — совпадение (официальная публикация).
-- [МГУ · ДВИ, изд. 2026, раздел 2018 на с. 9–10 PDF · 2018 · № 18.I.1–2 · PDF с. 9](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=9) — контроль (официальная публикация).
+- [MSU · additional entrance test, 2018 ed., mechanics, continued on p. 4 · 2011–2017 · № 2 · PDF p. 3](https://www.phys.msu.ru/rus/entrants/publications/DVI7.pdf#page=3) — match (official publication).
+- [MSU · additional entrance test, 2026 ed., 2018 section on PDF pp. 9–10 · 2018 · № 18.I.1–2 · PDF p. 9](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=9) — control (official publication).
 
-В №2 те же 2 кг, 30°, μ=0,2 и 0,5 м/с². У МГУ «лёгкие» вместо «идеальные» и вводный теоретический вопрос. 2018 на обложке, на с. 2 период 2011–2017. В разделе 2018 нового сборника другая механика.
+#2 matches 2 kg, 30°, μ=0.2 and 0.5 m/s². MSU uses “light” for “ideal” and adds introductory theory. Cover dated 2018 but p. 2 specifies 2011–2017. New collection’s 2018 section has different mechanics problems.
 
-**Предлагается категория 3.** Исключение подкреплено публикацией организатора или вуза.
+**Proposed category 3.** Organizer or university publication supports exclusion.
 
-**Осталось проверить.** Не датировать экзамен по году издания. Проверить повтор в другом комплекте ДВИ.
+**Still to check.** Do not date exam by publication year. Check reuse in another entrance set.
 
 ### ID 47220
 
-**Две грани призмы, ускорение левого груза** · 09-16 · вне карты · без узла
+**Two prism faces, left load acceleration** · 09-16 · excluded · no node
 
-**В карте · 3.** ДВИ МГУ, 2011–2017 (сборник физфака МГУ, найдено поиском). · [исходная карточка, с. 7](../../sources/excluded-original.pdf#page=7)
+**Map · 3.** ДВИ МГУ, 2011–2017 (сборник физфака МГУ, найдено поиском). · [original card, p. 7](../../sources/excluded-original.pdf#page=7)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [МГУ · ДВИ, изд. 2026, печатная с. 4 · 2015 · № 15.I.1 · PDF с. 6](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=6) — совпадение (официальная публикация).
-- [МГУ · ДВИ, изд. 2018, механика · 2011–2017 · № 11 · PDF с. 11](https://www.phys.msu.ru/rus/entrants/publications/DVI7.pdf#page=11) — совпадение (официальная публикация).
-- [МГУ · ДВИ, изд. 2026, печатная с. 11 · 2023 · № 23.I.1 · PDF с. 13](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=13) — совпадение (официальная публикация).
+- [MSU · additional entrance test, 2026 ed., printed p. 4 · 2015 · № 15.I.1 · PDF p. 6](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=6) — match (official publication).
+- [MSU · additional entrance test, 2018 ed., mechanics · 2011–2017 · № 11 · PDF p. 11](https://www.phys.msu.ru/rus/entrants/publications/DVI7.pdf#page=11) — match (official publication).
+- [MSU · additional entrance test, 2026 ed., printed p. 11 · 2023 · № 23.I.1 · PDF p. 13](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=13) — match (official publication).
 
-2 и 1 кг, 60° и 30°, μ=0,6, ищут a₁. Есть датированное 15.I.1. В 23.I.1 дополнительно указаны направления. В карте добавлено обоснование.
+2 and 1 kg, 60° and 30°, μ=0.6, find a₁. Dated 15.I.1 exists. 23.I.1 also specifies directions. Map adds justification.
 
-**Предлагается категория 3.** Исключение подкреплено публикацией организатора или вуза.
+**Proposed category 3.** Organizer or university publication supports exclusion.
 
-**Осталось проверить.** Использовать 2015 как документированную дату, не как дату первого появления.
+**Still to check.** Use 2015 as a documented date without claiming first appearance.
 
 ### ID 168380
 
-**Две грани призмы, отношение масс** · 09-17 · вне карты · без узла
+**Two prism faces, mass ratio** · 09-17 · excluded · no node
 
-**В карте · 3.** ДВИ МГУ, 2011–2017 (вариант задачи из сборника физфака МГУ, найдено поиском). · [исходная карточка, с. 8](../../sources/excluded-original.pdf#page=8)
+**Map · 3.** ДВИ МГУ, 2011–2017 (вариант задачи из сборника физфака МГУ, найдено поиском). · [original card, p. 8](../../sources/excluded-original.pdf#page=8)
 
-**Вывод 3 · Близкий прототип.** Уверенность средняя.
+**Finding 3 · Close prototype.** Confidence is medium.
 
-- [МГУ · ДВИ, изд. 2026, печатная с. 4 · 2015 · № 15.I.1 · PDF с. 6](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=6) — прототип (официальная публикация).
-- [МГУ · ДВИ, изд. 2026, печатная с. 11 · 2023 · № 23.I.1 · PDF с. 13](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=13) — прототип (официальная публикация).
-- [МГУ · ДВИ, изд. 2018, механика · 2011–2017 · № 11 · PDF с. 11](https://www.phys.msu.ru/rus/entrants/publications/DVI7.pdf#page=11) — прототип (официальная публикация).
+- [MSU · additional entrance test, 2026 ed., printed p. 4 · 2015 · № 15.I.1 · PDF p. 6](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=6) — prototype (official publication).
+- [MSU · additional entrance test, 2026 ed., printed p. 11 · 2023 · № 23.I.1 · PDF p. 13](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=13) — prototype (official publication).
+- [MSU · additional entrance test, 2018 ed., mechanics · 2011–2017 · № 11 · PDF p. 11](https://www.phys.msu.ru/rus/entrants/publications/DVI7.pdf#page=11) — prototype (official publication).
 
-У МГУ обе массы заданы, ищут a₁. Здесь дано a₁=0,2 м/с², требуется m₁/m₂. Угол и трение совпали. В реестре уже есть оговорка о варианте.
+MSU gives both masses and asks for a₁. Here a₁=0.2 m/s², find m₁/m₂. Angle and friction match. Register already flags variant.
 
-**Предлагается категория 3.** Основание исключения требует проверки. Сохранить решение до просмотра преподавателем.
+**Proposed category 3.** Verify the grounds for exclusion. Retain the decision pending teacher review.
 
-**Осталось проверить.** Проверить происхождение обратной задачи и распространение запрета на переработки.
+**Still to check.** Trace inverse problem and check whether exclusion covers adaptations.
 
 ### ID 53845
 
-**Ускорение конца нити при покое правого груза** · 09-19 · вне карты · без узла
+**String end acceleration with right load at rest** · 09-19 · excluded · no node
 
-**В карте · 3.** Всеросс., 2018, МЭ, 10 · Олимпиадный источник: Всеросс., 2018, МЭ, 10. · [исходная карточка, с. 26](../../sources/excluded-original.pdf#page=26)
+**Map · 3.** Всеросс., 2018, МЭ, 10 · Олимпиадный источник: Всеросс., 2018, МЭ, 10. · [original card, p. 26](../../sources/excluded-original.pdf#page=26)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ВсОШ · Москва · 2017/18 · вариант / группа МЭ-10 · № 2 · PDF с. 1](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2017-18/mun/phys/tasks-phys-10-mun-msk-17-8.pdf#page=1) — совпадение (официальная публикация).
-- [ВсОШ · Москва, решение · 2017/18 · вариант / группа МЭ-10 · № 2 · PDF с. 2](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2017-18/mun/phys/ans-phys-10-mun-msk-17-8.pdf#page=2) — совпадение (официальная публикация).
-- [MathUs · динамика связей · 2018 · вариант / группа МЭ-10 · № 17 · PDF с. 5](https://mathus.ru/phys/kinsv.pdf#page=5) — совпадение (вторичный ресурс).
+- [All-Russian Olympiad · Moscow · 2017/18 · paper / group МЭ-10 · № 2 · PDF p. 1](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2017-18/mun/phys/tasks-phys-10-mun-msk-17-8.pdf#page=1) — match (official publication).
+- [All-Russian Olympiad · Moscow, solution · 2017/18 · paper / group МЭ-10 · № 2 · PDF p. 2](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2017-18/mun/phys/ans-phys-10-mun-msk-17-8.pdf#page=2) — match (official publication).
+- [MathUs · constrained dynamics · 2018 · paper / group МЭ-10 · № 17 · PDF p. 5](https://mathus.ru/phys/kinsv.pdf#page=5) — match (secondary source).
 
-2 и 3 кг, правый груз остаётся неподвижным, требуются модуль и направление ускорения конца нити. Совпали задание и решение сезона 2017/18.
+2 and 3 kg, right load stationary, find magnitude and direction of string end acceleration. Problem and solution for 2017/18 match.
 
-**Предлагается категория 3.** Исключение подкреплено публикацией организатора или вуза.
+**Proposed category 3.** Organizer or university publication supports exclusion.
 
-**Осталось проверить.** Указать сезон целиком, чтобы не спутать с осенью 2018.
+**Still to check.** Give full season to avoid confusion with autumn 2018.
 
 ### ID 19910
 
-**Медленное вытаскивание яхты лебёдкой** · 09-21 · вне карты · без узла
+**Slowly winching yacht out** · 09-21 · excluded · no node
 
-**В карте · 3.** Статика: медленное вытаскивание яхты, простые механизмы (выигрыш в силе). Статику в этот проход не берём. Источник не указан. · [исходная карточка, с. 31](../../sources/excluded-original.pdf#page=31)
+**Map · 3.** Статика: медленное вытаскивание яхты, простые механизмы (выигрыш в силе). Статику в этот проход не берём. Источник не указан. · [original card, p. 31](../../sources/excluded-original.pdf#page=31)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Решу ЕГЭ · Тип Д29 C2 · № 4402](https://phys-ege.sdamgia.ru/problem?id=4402) — совпадение (вторичный ресурс).
+- [Reshu EGE · Type D29 C2 · № 4402](https://phys-ege.sdamgia.ru/problem?id=4402) — match (secondary source).
 
-В Д29 тоже 10 т, выигрыш 5 и α=0,1. Есть вводный текст про слип. Несмотря на рубрику банка «Динамика», по условию достаточно квазистатического баланса, ускорение не ищут.
+D29 also gives 10 t, mechanical advantage 5 and α=0.1. Adds slipway introduction. Despite bank’s dynamics heading, quasistatic balance suffices and acceleration is never requested.
 
-**Предлагается категория 3.** Статика. Оставить вне динамики независимо от рубрики в архиве.
+**Proposed category 3.** Statics. Keep outside dynamics regardless of archive heading.
 
-**Осталось проверить.** Сохранить вне динамики, рассмотреть отдельно при подготовке статики.
+**Still to check.** Keep outside dynamics. Consider separately for statics.
 
 ### ID 28056
 
-**Тележка и брусок, относительная скорость** · 09-22 · вне карты · без узла
+**Cart and block, relative speed** · 09-22 · excluded · no node
 
-**В карте · 3.** Всеросс., 2017, МЭ, 10 · Олимпиадный источник: Всеросс., 2017, МЭ, 10. · [исходная карточка, с. 27](../../sources/excluded-original.pdf#page=27)
+**Map · 3.** Всеросс., 2017, МЭ, 10 · Олимпиадный источник: Всеросс., 2017, МЭ, 10. · [original card, p. 27](../../sources/excluded-original.pdf#page=27)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [ВсОШ · Москва · 2016/17 · вариант / группа МЭ-10 · № 1 · PDF с. 1](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2016-17/mun/phys/tasks-phys-10-msk-mun-16-7.pdf#page=1) — совпадение (официальная публикация).
-- [MathUs · кинематические связи · 2017 · вариант / группа МЭ-10 · № 3 · PDF с. 2](https://mathus.ru/phys/zakopal.pdf#page=2) — совпадение (вторичный ресурс).
+- [All-Russian Olympiad · Moscow · 2016/17 · paper / group МЭ-10 · № 1 · PDF p. 1](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2016-17/mun/phys/tasks-phys-10-msk-mun-16-7.pdf#page=1) — match (official publication).
+- [MathUs · kinematic constraints · 2017 · paper / group МЭ-10 · № 3 · PDF p. 2](https://mathus.ru/phys/zakopal.pdf#page=2) — match (secondary source).
 
-Постоянная скорость 2 м/с, угол 60°, спрашивают относительную скорость. У карты добавлено обоснование. Совпали этап и сезон, задача кинематическая.
+Constant 2 m/s, angle 60°, find relative speed. Map adds justification. Round and season match. Kinematics problem.
 
-**Предлагается категория 3.** Исключение подкреплено публикацией организатора или вуза.
+**Proposed category 3.** Organizer or university publication supports exclusion.
 
-**Осталось проверить.** Нормализовать учебный год до 2016/17.
+**Still to check.** Normalize school year to 2016/17.
 
 ### ID 147442
 
-**Тела m и m/2 на столе, ускорение конца нити** · 09-23 · вне карты · без узла
+**Bodies m and m/2 on table, string end acceleration** · 09-23 · excluded · no node
 
-**В карте · 3.** Росатом, 2011, 9 · Олимпиадный источник: Росатом, 2011, 9. · [исходная карточка, с. 28](../../sources/excluded-original.pdf#page=28)
+**Map · 3.** Росатом, 2011, 9 · Олимпиадный источник: Росатом, 2011, 9. · [original card, p. 28](../../sources/excluded-original.pdf#page=28)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · Росатом · 2011 · вариант / группа 9-кл. · № 5 · PDF с. 1](https://mathus.ru/olymp/rosatom2011f9.pdf#page=1) — совпадение (вторичный ресурс).
-- [MathUs · динамика связей · 2011 · вариант / группа Росатом-9 · № 11 · PDF с. 3](https://mathus.ru/phys/kinsv.pdf#page=3) — совпадение (вторичный ресурс).
+- [MathUs · Rosatom · 2011 · paper / group 9-кл. · № 5 · PDF p. 1](https://mathus.ru/olymp/rosatom2011f9.pdf#page=1) — match (secondary source).
+- [MathUs · constrained dynamics · 2011 · paper / group Росатом-9 · № 11 · PDF p. 3](https://mathus.ru/phys/kinsv.pdf#page=3) — match (secondary source).
 
-Два закреплённых на телах блока, сила F на конце, ищут ускорение конца. В карточке есть дополнительное обоснование.
+Two pulleys attached to bodies, force F on end, find end acceleration. Card adds justification.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Найти оригинальный комплект Росатома 2011 для 9 класса.
+**Still to check.** Find original Rosatom 2011 grade 9 set.
 
 ### ID 147453
 
-**Стержень в двугранном угле** · 09-24 · вне карты · без узла
+**Rod in dihedral angle** · 09-24 · excluded · no node
 
-**В карте · 3.** Курчатов, 2015, 10 · Олимпиадный источник: Курчатов, 2015, 10. · [исходная карточка, с. 29](../../sources/excluded-original.pdf#page=29)
+**Map · 3.** Курчатов, 2015, 10 · Олимпиадный источник: Курчатов, 2015, 10. · [original card, p. 29](../../sources/excluded-original.pdf#page=29)
 
-**Вывод 1 · Точное совпадение по физическому условию в официальном источнике.** Уверенность высокая.
+**Finding 1 · Exact physical match in an official source.** Confidence is high.
 
-- [Курчатов · финал · 2015 · вариант / группа 10-кл. · № 1 · PDF с. 4](https://old.olimpiadakurchatov.ru/2015/phys2015-final.pdf#page=4) — совпадение (официальная публикация).
-- [Курчатов · решения финала · 2015 · вариант / группа 10-кл. · № 1 · PDF с. 13](https://old.olimpiadakurchatov.ru/2015/phys2015-final-sols.pdf#page=13) — совпадение (официальная публикация).
-- [MathUs · кинематические связи · 2015 · вариант / группа Курчатов-10 · № 5 · PDF с. 2](https://mathus.ru/phys/zakopal.pdf#page=2) — совпадение (вторичный ресурс).
+- [Kurchatov · final · 2015 · paper / group 10-кл. · № 1 · PDF p. 4](https://old.olimpiadakurchatov.ru/2015/phys2015-final.pdf#page=4) — match (official publication).
+- [Kurchatov · final solutions · 2015 · paper / group 10-кл. · № 1 · PDF p. 13](https://old.olimpiadakurchatov.ru/2015/phys2015-final-sols.pdf#page=13) — match (official publication).
+- [MathUs · kinematic constraints · 2015 · paper / group Курчатов-10 · № 5 · PDF p. 2](https://mathus.ru/phys/zakopal.pdf#page=2) — match (secondary source).
 
-OA:OB=2:1, α=60°, скорость верхнего конца. Совпали условие и решение финала 28.03.2015. Отдельная причина исключения — кинематика.
+OA:OB=2:1, α=60°, upper end speed. Statement and solution from final 28.03.2015 match. Kinematics independently warrants exclusion.
 
-**Предлагается категория 3.** Исключение подкреплено публикацией организатора или вуза.
+**Proposed category 3.** Organizer or university publication supports exclusion.
 
-**Осталось проверить.** Для отбора достаточно финальной публикации.
+**Still to check.** Final publication suffices for selection.
 
 ### ID 170312
 
-**Два блока, ускорения m, 2m и 3m** · 09-25 · вне карты · без узла
+**Two pulleys, accelerations of m, 2m and 3m** · 09-25 · excluded · no node
 
-**В карте · 3.** Росатом, 2020, 11 · Олимпиадный источник: Росатом, 2020, 11. · [исходная карточка, с. 30](../../sources/excluded-original.pdf#page=30)
+**Map · 3.** Росатом, 2020, 11 · Олимпиадный источник: Росатом, 2020, 11. · [original card, p. 30](../../sources/excluded-original.pdf#page=30)
 
-**Вывод 5 · Совпадение во вторичном источнике.** Уверенность средняя.
+**Finding 5 · Secondary source match.** Confidence is medium.
 
-- [MathUs · Росатом, 11 класс · 2020 · вариант / группа 2 · № 3 · PDF с. 1](https://mathus.ru/olymp/Rosatom2020Phys11v2.pdf#page=1) — совпадение (вторичный ресурс).
-- [MathUs · динамика связей · 2020 · вариант / группа Росатом-11 · № 15 · PDF с. 4](https://mathus.ru/phys/kinsv.pdf#page=4) — совпадение (вторичный ресурс).
+- [MathUs · Rosatom, grade 11 · 2020 · paper / group 2 · № 3 · PDF p. 1](https://mathus.ru/olymp/Rosatom2020Phys11v2.pdf#page=1) — match (secondary source).
+- [MathUs · constrained dynamics · 2020 · paper / group Росатом-11 · № 15 · PDF p. 4](https://mathus.ru/phys/kinsv.pdf#page=4) — match (secondary source).
 
-В варианте 2 и листке 2m на оси, m и 3m на концах, спрашивают все ускорения после отпускания. Нет существенных отличий.
+Paper 2 and worksheet have 2m on axle, m and 3m at ends and ask for all accelerations after release. No substantive differences.
 
-**Предлагается категория 3.** Есть свидетельство в пользу исключения в перепечатке. Проверить исходный комплект.
+**Proposed category 3.** A reprint supports exclusion. Check the original set.
 
-**Осталось проверить.** Уточнить номер по бланку организатора Росатома 2020.
+**Still to check.** Confirm number from organizer’s Rosatom 2020 form.

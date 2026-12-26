@@ -1,4 +1,4 @@
-"""Локальная проверка среза №22. Запуск python3 docs/statics-22/verify.py."""
+"""Check the Statics 22 snapshot with python3 docs/statics-22/verify.py."""
 import csv
 import json
 import math
@@ -36,7 +36,7 @@ def close(a, b):
 
 
 def calculations():
-    # СИ. Независимые подстановки, без чтения значений ответов из CSV.
+    # Independent SI calculations without reading CSV answers.
     ans = {}
 
     def record(key, value, unit):
@@ -50,7 +50,7 @@ def calculations():
     record("14419", math.sqrt(40 * 10), "N")
     record("150010", (2 * .5 + .5 * .36 + .5) / (2 + 7.5 + .5 + .5), "m")
 
-    # Главная и обратные задачи. Контроль относительно противоположного конца.
+    # Check direct and inverse problems about the opposite end.
     g = 10
     for key, load, rod, length, arm, force in [
         ("34599", 75, 10, 4, 1.6, None), ("93792", 80, 20, 4, 1, None),
@@ -79,7 +79,7 @@ def calculations():
     record("r3306", 15 * g * .5 / 1, "N")
     record("r3418", 2 * 400 / g, "kg")
 
-    # Свес из положения общего центра масс и проверка моментов у края.
+    # Derive overhang from combined center of mass and check moments at the edge.
     def fraction(mass, payload):
         x = 1 - (mass / 2 + payload) / (mass + payload)
         close(mass * (.5 - x), payload * x)
@@ -113,7 +113,7 @@ def calculations():
     record("20560", math.sqrt(.5**2 - (.1*g - .6)**2), "N")
     a = math.pi / 4
     ab = 1.75 / math.cos(a)
-    check(ab < 2.5, "Недостаточна длина балки")
+    check(ab < 2.5, "Beam too short")
     normal = 700 * 1.25 * math.sin(a) / ab
     tension, floor = normal * math.cos(a), 700 - normal * math.sin(a)
     close(floor * 1.75, tension * 1.75 + 700 * (1.75 - 1.25 / math.sqrt(2)))
@@ -132,13 +132,13 @@ def main():
     owners = {}
     for n in nodes:
         for i in [n["id"], *n["practice"]]:
-            check(i not in owners, ("Двойное назначение", i))
+            check(i not in owners, ("Duplicate assignment", i))
             owners[i] = n["id"]
-    check(set(owners) == active, "Назначение задач")
+    check(set(owners) == active, "Problem assignments")
     category = Counter(tasks[i]["cat"] for i in active)
     bank = Counter(t["bank"] for t in tasks.values())
     edges = {(e["source"], e["target"]): e["type"] for e in data["edges"]}
-    check(len(edges) == len(data["edges"]), "Повтор ребра")
+    check(len(edges) == len(data["edges"]), "Duplicate edge")
     stats = dict(total=len(tasks), included=len(active), excluded=len(tasks)-len(active),
                  totalSk=bank["sk"], totalRe=bank["re"], nodes=len(nodes),
                  practice=len(owners)-len(nodes), cat1=category[1], cat2=category[2],
@@ -154,42 +154,51 @@ def main():
     sources = indexed("SOURCES.md")
     figures = indexed("FIGURES.md")
     physics = indexed("PHYSICS.md")
-    check(set(tasks) == set(sources), "Источники")
-    check(active == set(figures) == set(physics), "Физика и рисунки")
+    check(set(tasks) == set(sources), "Sources")
+    check(active == set(figures) == set(physics), "Physics and figures")
     method = list(rows("METHODOLOGY.md"))
-    check([(r[0], r[1], r[2]) for r in method if r[2] in ("нужно", "полезно")] ==
-          [(a, b, "нужно" if kind == "req" else "полезно") for (a, b), kind in edges.items()],
-          "Рёбра и их порядок")
+    # Older audit snapshots used the original map language for edge types and ratings.
+    confidence = {'В': 'H', 'С': 'M'}
+    grades = {'К': 'C', 'М': 'M', 'Р': 'R', 'О': 'O'}
+    edge_types = {"required": "req", "useful": "use", "нужно": "req", "полезно": "use"}
+    check([(r[0], r[1], edge_types[r[2]]) for r in method if r[2] in edge_types] ==
+          [(a, b, kind) for (a, b), kind in edges.items()],
+          "Edges and order")
     for n in nodes:
         check(any(r[:2] == [n["id"], ", ".join(n["practice"]) or "—"] for r in method), n["id"])
     answers, alternatives = calculations()
-    check(set(answers) == active and len(active) == 30, "Расчёты")
+    check(set(answers) == active and len(active) == 30, "Calculations")
     for r in registry:
         i = r["id"]
         t = tasks[i]
         check(None not in r and (t["id"], t["code"], t["bank"]) == (i, r["code"], r["bank"]), i)
         check(str(t["cat"]) == r["cat_now"] and r["model"] and r["evidence"], i)
-        check(sources[i][1:4] == [r["source_status"].replace("+", ","),
-              r["cat_now"] + "→" + r["cat_proposed"], r["source_priority"] + " " + r["confidence"]], i)
+        priority, rating = sources[i][3].split()
+        rating = confidence.get(rating, rating)
+        check(rating == confidence.get(r["confidence"], r["confidence"]), i)
+        check(sources[i][1:3] == [r["source_status"].replace("+", ","),
+              r["cat_now"] + "→" + r["cat_proposed"]] and priority == r["source_priority"], i)
         if i not in active:
             check(r["role"] == "excluded" and any(row[0] == i for row in method), i)
             continue
         check(owners[i] == r["node"] and r["role"] == ("main" if i == owners[i] else "practice"), i)
         check(t["fig"] == "fig/" + r["figure"] and (MAP / t["fig"]).is_file(), i)
-        check(t["fig"] in figures[i][1] and figures[i][2].split()[0] == r["figure_grade"], i)
+        grade = figures[i][2].split()[0]
+        check(t["fig"] in figures[i][1] and
+              grades.get(grade, grade) == grades.get(r["figure_grade"], r["figure_grade"]), i)
         value, unit = answers[i]
         check(r["unit"] == unit and bool(r["alternative_si"]) == (i in alternatives), i)
         close(r["answer_si"], value)
         if i in alternatives:
             close(r["alternative_si"], alternatives[i])
     files = list((MAP / "fig").glob("*.svg"))
-    check({f.name for f in files} == {r["figure"] for r in registry if r["figure"]}, "Состав SVG")
+    check({f.name for f in files} == {r["figure"] for r in registry if r["figure"]}, "SVG inventory")
     check(len(files) == 19 and len({sha256(f.read_bytes()).digest() for f in files}) == 18, "SVG")
     check(sha256(raw).hexdigest() == "6fc9170b5268a8bb590889d14f392045f19ffd52bf5c97cb09785068a902a602",
-          "После аудита изменился data.js. Нужна повторная предметная сверка.")
-    print("Проверены 33 ID, 30 расчётов, 2 альтернативы, 19 SVG, 13 узлов, 12 связей.")
-    print("Категории по предложению", Counter(r["cat_proposed"] for r in registry))
-    print("Статусы включённых", Counter(s for r in registry if r["id"] in active
+          "data.js changed since the audit. Repeat the subject review.")
+    print("Checked 33 IDs, 30 calculations, 2 alternatives, 19 SVGs, 13 nodes and 12 edges.")
+    print("Proposed categories", Counter(r["cat_proposed"] for r in registry))
+    print("Included problem statuses", Counter(s for r in registry if r["id"] in active
                                         for s in r["source_status"].split("+")))
 
 

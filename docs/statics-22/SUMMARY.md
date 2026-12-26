@@ -1,73 +1,73 @@
-# Статика №22. Итоги ревизии
+# Statics 22 review
 
-14 декабря 2026 · исходный срез `d190930` · [карта](../../maps/22/statics.html) · [план](../statics-22.md)
+14 December 2026 · original snapshot `d190930` · [Map](../../maps/22/statics.html) · [Plan](../statics-22.md)
 
-[Источники по ID](SOURCES.md) · [Решения для преподавателя](PHYSICS.md) · [Рисунки](FIGURES.md) · [Узлы и связи](METHODOLOGY.md) · [CSV](audit.csv) · [Проверка](verify.py)
+[Sources by ID](SOURCES.md) · [Teacher solutions](PHYSICS.md) · [Figures](FIGURES.md) · [Nodes and edges](METHODOLOGY.md) · [CSV](audit.csv) · [Check](verify.py)
 
-**Карта пригодна для подготовки занятия после отбора преподавателем.** Сильная сторона — последовательный переход от двух моментов к собственному весу, предельному равновесию и контактам под углом. До самостоятельной выдачи нужно решить четыре вопроса ниже. Классификация пока смешивает точные совпадения, редакторские версии и пересказы. Действующие условия, иллюстрации, состав, связи, категории и интерфейс не изменены.
+**Teachers can use the map to plan lessons after selecting problems.** It progresses from two moments to self-weight, limiting equilibrium and angled contacts. Resolve four issues before assigning independent work. Classification still mixes exact matches, edited versions and retellings. Statements, figures, selection, edges, categories and interface remain unchanged.
 
-## Сначала проверить
+## Check first
 
-| ID | Что меняется для ученика | Что делать до согласования |
+| ID | Impact on students | Pending approval |
 |---|---|---|
-| 64973 | По картинке 8 м, по примечанию и рисунку перепечатки 2021 — 4 м. Различаются положение шарнира и направление силы. | P0 В. Не выдавать как задачу с единственным ключом. |
-| r51041 | При 250 г линейка не опрокинулась. Из этого не следует, что груз был предельным. Для массы линейки 250 г и 500 г получаются соответственно 1/3 и 2/5. | P0 В. Явно принять первый опыт предельным либо дать как задачу на недостаточность данных. |
-| r3418 | Отсутствует рисунок упора, F(α) заменён на F(h), подпись называет 400 Н. Число 80 кг совпадает лишь при нужной постановке. | P0 В. Использовать обе исходные иллюстрации, уточнить плавный подъём. |
-| 14419 | Истинный вес не меняется при перестановке. Нужны два опыта с гирями, а показан один баланс. | P0 В. Уточнить тарировку и показания, дать две схемы. |
+| 64973 | Diagram gives 8 m. Note and 2021 reprint diagram give 4 m. Hinge position and force direction differ. | P0 H. Do not assign with one answer key. |
+| r51041 | No tipping at 250 g does not establish a limiting load. Ruler masses 250 g and 500 g give 1/3 and 2/5 respectively. | P0 H. Explicitly assume the first trial is limiting or ask about insufficient data. |
+| r3418 | Missing support diagram, F(h) replaces F(α), caption gives 400 N. Only the intended setup yields 80 kg. | P0 H. Use both original figures and specify gradual lifting. |
+| 14419 | True weight survives swapping sides. Two trials with weights are needed but only one balance is shown. | P0 H. Clarify calibration and readings. Give two diagrams. |
 
-В — высокая, С — средняя уверенность в действии. P0 — до выдачи, P1 — ближайшая редактура, P2 — планово. Доказательств ошибки в первичном документе ФИПИ нет. Для r51041 показана неполнота записи на вторичной площадке.
+H and M indicate high and medium confidence in the action. P0 before assignment, P1 next edit, P2 scheduled. No evidence of errors in a primary FIPI document. For r51041 the secondary site’s record is incomplete.
 
-## Что пересчитано
+## Recount
 
-| Показатель | Результат по данным |
+| Metric | Data |
 |---|---|
-| Реестр | 33 разных ID, 30 включены, 3 исключены |
-| Происхождение записей | 27 школьных, из них 24 включены. Все 6 из «Решу ЕГЭ» включены |
-| Организация | 13 главных, 17 практических, каждый ID назначен один раз. 9 основных узлов, 3 расширенных, 1 на потом |
-| Связи | 9 обязательных, 3 полезных |
-| Действующие категории | 16 первых, 14 вторых, 0 третьих. У исключённых cat = 0 |
-| Рисунки | 30 применений, 19 файлов, 18 разных наборов байтов. 8 общих или одиночных файлов на 19 школьных карточек, ещё 5 новых схем и 6 перерисовок площадки |
+| Register | 33 distinct IDs, 30 included, 3 excluded |
+| Origin | 27 school bank entries, 24 included. All 6 Reshu EGE entries included |
+| Structure | 13 main, 17 practice, each assigned once. 9 core nodes, 3 extended, 1 deferred |
+| Edges | 9 required, 3 useful |
+| Current categories | 16 first, 14 second, 0 third. Excluded cat = 0 |
+| Figures | 30 uses, 19 files, 18 distinct byte sequences. 8 shared or single-use files for 19 school cards, 5 more new diagrams and 6 site redraws |
 
-[README](../../README.md) и план повторяют деление «11 исходных + 19 восстановленных». В данных **все 30** имеют пояснения о построении или перерисовке. Проверить происхождение 11 исходников и семь повторов в выгрузке по репозиторию нельзя. Единственный исходный PDF относится к динамике. Встроенное noSrc = 13 совпадает с числом включённых без labels. Пустое src у 14, разница — найденная метка 14417. Ссылка «Открыть оригинал» есть у шести r-ID. Вложенные ссылки из labels школьных задач не становятся ссылками в панели.
+The [README](../../README.md) and plan report 11 original and 19 reconstructed figures. **All 30** data entries describe construction or redrawing. The repository cannot establish the origin of the 11 originals or seven repeats in the export. The only source PDF covers dynamics. Built-in noSrc = 13 matches included problems without labels. Of 14 with empty src, 14417 has a recovered label. Six r-IDs have an “Open original” link. Links nested in school problem labels do not become panel links.
 
-**Наблюдение в Chromium.** Из каталога открывается сразу граф. На 1366×850 и 375×850 проверены оба режима, легенда, реестр, поиск, переход по связи, просмотр всех 30 карточек, тема и возврат в каталог. Реестр показывает 33 строки. В «Подтверждённых» шесть узлов приглушены, в том числе шаги 1 и 2. Щелчок по 14420 всё равно показывает главную категории 2, практика 14421 скрыта. Поиск 9130 переводит в расширенный режим источников. Это поведение расходится с ожиданием строгого фильтра. В легенде есть оговорка о предварительной разметке, но сам переключатель её не передаёт.
+**Chromium observations.** The catalog opens the graph directly. At 1366×850 and 375×850 the review covered both modes, legend, register, search, edge navigation, all 30 cards, theme and return to catalog. Register shows 33 rows. “Confirmed” dims six nodes including steps 1 and 2. Clicking 14420 still shows its category 2 main problem while hiding practice 14421. Searching 9130 switches to expanded sources. This falls short of strict filtering. The legend flags provisional labels but the toggle omits that caveat.
 
-## Доказательность и предлагаемая классификация
+## Evidence and proposed classification
 
-- Из 30 задач **три** сверены по содержанию непосредственно с документами ФИПИ. Это 34599 (демо 2022 №25), 14417 (демо 2013 А22, выбор ответа снят), 102953 (рекомендации 2021, пример 19).
-- **Две** найдены в полных нумерованных архивных копиях КИМ. Это 14417 (2012, в частности в. 104 А22) и 20560 (2010, в частности в. 103 В3). Пересечение — 14417. Итого **четыре разных ID**. Для двух экзаменационных меток сохранять пометку об архивной копии. Условия не доказывают, из какого именно издания их взяла школа.
-- Ещё **пять** имеют конкретные соответствия в перепечатках Демидовой, от совпадения до переработки — 64973, 93792, 94030, 86311, 97075. Отдельно 20560 уже посчитана по архиву. Перепечатки отличаются по надёжности от официальных материалов.
-- Проверены все шесть r-ID по страницам самой площадки. У четырёх нет указания на экзамен, у r37904 и r51041 есть датированные подборки без подтверждённого номера КИМ. Прямых кодов открытого банка установлено **0** из-за HTTP 503. Текст нужной ЕГКР 21.12.2023 не получен. Отсутствие подтверждения не означает отсутствия на экзамене.
-- Частоты статусов среди 30 в порядке 1–7 — **4, 6, 13, 7, 15, 13, 0**. Они пересекаются. Редакторское несовпадение и отсутствие номера КИМ сами по себе не являются доказанной ложной датой.
+- **Three** of 30 match FIPI documents directly in content. 34599 (sample 2022 #25), 14417 (sample 2013 A22, choices removed), 102953 (2021 recommendations, example 19).
+- **Two** appear in complete numbered archival exam copies. 14417 (2012, including paper 104 A22) and 20560 (2010, including paper 103 B3). Overlap at 14417 gives **four distinct IDs**. Label both exam attributions as archival copies. Statements cannot establish the edition used by the school.
+- **Five** more correspond to Demidova reprints, from matches to adaptations. 64973, 93792, 94030, 86311, 97075. Already counted 20560 under archives. Reprints carry different evidentiary weight from official material.
+- All six r-IDs were checked on the site. Four lack exam references. Dated collections for r37904 and r51041 lack confirmed paper numbers. HTTP 503 left **0** direct open bank codes verified. EGKR 21.12.2023 text unavailable. Lack of confirmation cannot rule out exam use.
+- Overlapping status counts for 1–7 among the 30 are **4, 6, 13, 7, 15, 13, 0**. Editorial differences or a missing paper number alone cannot disprove a date.
 
-**P1 С.** Для строгого режима сохранить 34599, 102953, 20560 и повысить 14417. Предложить временно перевести в 2 тринадцать ID — 64973, 94030, 169712, 27741, 93792, 64701, 86311, 97075, 81710, 171251, 189673, r37904, r51041. Тогда получится **4 + 26**. При требовании публикации только на домене ФИПИ останутся три. Принятие перепечаток как отдельных оснований требует решения владельца, особенно для переработанных рисунков и вопросов.
+**P1 M.** For strict mode retain 34599, 102953, 20560 and promote 14417. Temporarily move thirteen to 2 pending approval (64973, 94030, 169712, 27741, 93792, 64701, 86311, 97075, 81710, 171251, 189673, r37904, r51041). Result **4 + 26**. Restricting publication to FIPI domains leaves three. The owner must decide whether reprints suffice independently, especially for adapted figures and questions.
 
-Строгое применение 4 + 26 при текущей логике подсветит только три узла — 34599, 102953 и 97075, причём последний благодаря практике 20560. Уровень доказательности нельзя использовать как единственный порядок обучения. Исключения 201293, 14392 и 147699 предлагается сохранить по разным причинам, изложенным в методике.
+Under current logic, 4 + 26 highlights only 34599, 102953 and 97075, the last through practice 20560. Evidence strength alone cannot dictate teaching order. Retain exclusions 201293, 14392 and 147699 for the distinct reasons in the methodology.
 
-## Десять приоритетов
+## Ten priorities
 
-| № | Действие | Основание | Оценка |
+| # | Action | Reason | Rating |
 |---|---|---|---|
-| 1 | Выделить 64973 отдельную схему и выбрать конвенцию длины | Смена оси удваивает результат | P0 В |
-| 2 | Уточнить границу первого опыта r51041 | Есть два физически допустимых ответа | P0 В |
-| 3 | Вернуть r3418 угол с единицами, балку и шкалу | Изменены исходные данные, подсказано чтение графика | P0 В |
-| 4 | Разделить взвешивания 14419 | Рисунок изображает другую систему | P0 В |
-| 5 | Разнести источник, степень проверки и готовность к занятию | Фильтр пропускает главные категории 2, строгая выборка теряет начало маршрута | P1 В |
-| 6 | Указать однородность, концы подвесов и единственность опоры в ветке A, модель точечного груза в C | Иначе неизвестны центр масс или плечи | P1 В |
-| 7 | Уточнить отсчёт в ruler, box30, three-loads и контакт в ledge и jar | Полный свес, приращение и расстояние от другого конца дают разные числа | P1 В |
-| 8 | Убрать оптимальную стрелку r3306, показывать вспомогательные схемы после попытки | Выбор направления и построение составляют часть решения | P1 В |
-| 9 | Добавить в рекомендации по маршруту нормаль к кромке, проекции и условие покоя | Приёмы 97075 помогают 14414, угол для банки вычислять не нужно | P1 В |
-| 10 | Согласовать границу охвата и роль повторов | 39935 и 39961 проверяют предел трения, три задачи на выступе используют одну систему | P1 С |
+| 1 | Give 64973 its own diagram and choose a length convention | Moving the pivot doubles the result | P0 H |
+| 2 | Clarify first trial limit in r51041 | Two physically valid answers | P0 H |
+| 3 | Restore angle with units, beam and scale in r3418 | Given data changed and graph reading revealed | P0 H |
+| 4 | Separate weighings in 14419 | Diagram shows another system | P0 H |
+| 5 | Separate source, verification level and lesson readiness | Filter admits category 2 main problems while strict selection loses route start | P1 H |
+| 6 | Specify uniformity, end suspensions and single support in A, point load in C | Otherwise center of mass or lever arms unknown | P1 H |
+| 7 | Clarify origins in ruler, box30 and three-loads and contacts in ledge and jar | Total overhang, increment and distance from opposite end differ | P1 H |
+| 8 | Remove optimal arrow in r3306 and show aids after an attempt | Direction choice and drawing are part of the solution | P1 H |
+| 9 | Add edge normal, components and rest condition to route guidance | 97075 helps with 14414. Jar needs no angle calculation | P1 H |
+| 10 | Agree on scope and role of repeats | 39935 and 39961 test limiting friction. Three ledge problems share a system | P1 M |
 
-## Вопросы преподавателю
+## Questions for the teacher
 
-1. Для 64973 выбираем вариант сборника с внутренней опорой или сохраняем концевой шарнир как авторскую задачу с другим ключом?
-2. Уточняем r51041 до стандартного расчёта или оставляем как пример недостаточности данных? Допустима ли редактура 14419 и r3418 по предложенным схемам?
-3. Какие доказательства достаточны для категории 1 — публикация ФИПИ, полная архивная копия КИМ, перепечатка с номером варианта сборника? Как обозначать адаптации?
-4. Должны ли оставаться доступными базовые шаги 1–2 в режиме строгого отбора? Включать ли позднее задачи на границу трения в рамки этой карты?
+1. For 64973, use the collection’s interior support or retain the end hinge as an original problem with a different key?
+2. Clarify r51041 for a standard calculation or keep it as an insufficient-data example? May we edit 14419 and r3418 as diagrammed?
+3. Which evidence qualifies for category 1 (FIPI publication, complete archived paper, reprint with collection paper number)? How should adaptations be labeled?
+4. Should basic steps 1–2 stay accessible in strict mode? Should the map later cover limiting friction?
 
-## Как повторить проверку
+## Repeat the check
 
-Из корня репозитория выполнить `python3 docs/statics-22/verify.py`. Нужна только стандартная библиотека. Проверяются состав, ID и роли, строки всех четырёх отчётов, порядок связей, файлы SVG, числовые подстановки и единицы CSV. Контрольная сумма data.js привязывает вывод к срезу. Визуальная и источниковедческая проверки выполнены отдельно и скриптом не заменяются.
+Run `python3 docs/statics-22/verify.py` from the repository root. Only the standard library is required. It checks membership, IDs and roles, rows in all four reports, edge order, SVGs, substitutions and CSV units. The data.js checksum ties results to this snapshot. Visual and source checks were separate and remain necessary.
 
-В CSV разделитель — запятая, кодировка UTF-8, точка в десятичных числах. source_status содержит номера статусов через плюс, source_priority и confidence относятся к рекомендации по источнику. figure_grade расшифрован в отчёте о рисунках. answer_si — контрольное число в СИ при допущении model, для доли единица 1. alternative_si — второй расчёт для 64973 и контрпример для r51041. Исключённые не имеют учебного узла, обязательного ответа и иллюстрации. Источники, полные оговорки и расчёты сопоставляются по id.
+The UTF-8 CSV uses commas and decimal points. `source_status` joins status numbers with plus signs. `source_priority` and `confidence` rate the source recommendation. See the figures report for `figure_grade`. `answer_si` gives the SI check value under `model`, using unit 1 for fractions. `alternative_si` holds the second calculation for 64973 and counterexample for r51041. Exclusions lack teaching nodes, required answers and illustrations. Join sources, full caveats and calculations by `id`.
