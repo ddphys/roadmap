@@ -1,124 +1,124 @@
-# Динамика №26. Проверка происхождения задач
+# Dynamics 26 source audit
 
-14 декабря 2026 года · [119 карточек](register.md) · [JSON](audit.json) · [Методика, документы и проверка](method.md) · [План](../dynamics-26.md)
+14 December 2026 · [119 cards](register.md) · [JSON](audit.json) · [Method, documents and checks](method.md) · [Plan](../dynamics-26.md)
 
-**Для 22 задач есть совпадение физического условия с официальной публикацией.** Из них 11 опубликованы ФИПИ, ещё 11 найдены в материалах олимпиад и МГУ. Подтверждены 35 мест в 27 официальных документах, или 33 уникальные пары «задача и документ». Задания и решения, повторы по годам и классы одной олимпиады могут зависеть друг от друга. Всего в реестре 290 сопоставлений со 133 адресами, включая отвергнутые аналоги. Если учитывать также перепечатки, совпадения основного вопроса и данных нашлись у 72 ID, включая случаи с ошибками исходных подписей.
+**22 problems match official publications in their physics.** FIPI published 11. Olympiads and MSU account for 11. The 35 confirmed locations in 27 official documents represent 33 distinct problem-document pairs. Problems and solutions, repeats across years and grades of one olympiad may be related. The register compares 290 locations at 133 URLs, including rejected analogues. Including reprints, 72 IDs match in data and main question, even where original labels contain errors.
 
-**Конкретный день реального ЕГЭ по первичному КИМ не удостоверен ни для одной задачи.** Для ряда условий известны год и номер по стороннему архиву. Отсутствие удостоверенного оригинала ограничивает точность подписи. Оно не опровергает проведение экзамена. При запросе карточек банка ФИПИ сервер возвращал HTTP 503. Полные тексты двух нужных печатных изданий проверить не удалось.
+**No primary exam paper establishes the exact EGE day for any problem.** Third-party archives give years and numbers for some. Missing originals limit label precision without ruling out exam use. FIPI bank card requests returned HTTP 503. Two required print editions could not be checked in full.
 
-## Сверка с картой
+## Comparison with the map
 
-[План](../dynamics-26.md) верно описывает объём. Из 119 ID включены 85, в восьми ветках 43 основных и 42 для практики. Из 59 связей 47 обязательных и 12 полезных. В категориях 1 и 2 соответственно 32 и 53 задачи. Исключены 34 (15 олимпиадных, 18 вступительных, одна по статике). В старом PDF 35 карточек, поскольку №25392 возвращена в практику №136822. Из 40 записей с полем `found` у 31 исходная строка пуста, у девяти уже есть исходная атрибуция. Это объясняет счётчик `foundSrc`. Шесть включённых без метки указаны в плане правильно для исходного снимка.
+The [plan](../dynamics-26.md) correctly reports 85 of 119 IDs included across eight branches, with 43 main and 42 practice problems. Of 59 links, 47 are required and 12 useful. Categories 1 and 2 contain 32 and 53 problems. The 34 exclusions comprise 15 olympiad, 18 entrance and one statics problem. The old PDF has 35 cards because #25392 returned to #136822 practice. Of 40 entries with `found`, 31 have a blank source line and nine already have attribution. This explains `foundSrc`. The plan correctly lists six unlabeled included problems for the original snapshot.
 
-В [интерфейсе](../../maps/26/map.js) первая категория отражает запись исходного банка. Она шире результата независимой проверки. Переключатель приглушает узел по основной задаче. В 12 узлах у 20 примеров практики стоит 2 при основной категории 1. Из 32 задач первой категории 18 основных и 14 дополнительных. При предлагаемых изменениях возможна и обратная ситуация, см. №34611 у №98138. Для будущей выборки нужен собственный ID каждой практики.
+The [interface](../../maps/26/map.js) uses the bank’s broader category 1. Its toggle dims nodes by main problem. In 12 nodes, 20 category 2 practice problems accompany category 1 main problems. Category 1 contains 18 main and 14 practice problems. Proposed changes could reverse the mismatch, as with #34611 under #98138. Future filters must use each practice ID.
 
-| Итог проверки | Кат. 1 | Кат. 2 | Вне карты | Всего |
+| Finding | Cat. 1 | Cat. 2 | Excluded | Total |
 | --- | ---: | ---: | ---: | ---: |
-| 1. Совпало физическое условие в официальной публикации | 11 | 1 | 10 | 22 |
-| 2. Числовой вариант | 4 | 10 | 0 | 14 |
-| 3. Близкий прототип | 5 | 18 | 3 | 26 |
-| 4. Совпадает модель | 0 | 3 | 0 | 3 |
-| 5. Вторичная публикация | 12 | 15 | 20 | 47 |
-| 6. Источник не найден | 0 | 4 | 1 | 5 |
-| 7. Проверяемая ошибка атрибуции | 0 | 2 | 0 | 2 |
-| **Всего** | **32** | **53** | **34** | **119** |
+| 1. Exact physical match in official publication | 11 | 1 | 10 | 22 |
+| 2. Numerical variant | 4 | 10 | 0 | 14 |
+| 3. Close prototype | 5 | 18 | 3 | 26 |
+| 4. Model only | 0 | 3 | 0 | 3 |
+| 5. Secondary publication | 12 | 15 | 20 | 47 |
+| 6. Source not found | 0 | 4 | 1 | 5 |
+| 7. Verifiable attribution error | 0 | 2 | 0 | 2 |
+| **Total** | **32** | **53** | **34** | **119** |
 
-## Первая категория
+## Category 1
 
-Совпадение означает тождество физической задачи с учётом редакционных различий, указанных в каждой карточке. Ссылки на ID ведут к прямым источникам, номерам и страницам.
+Matches preserve the physical problem with the editorial differences noted on each card. Follow IDs for direct sources, numbers and pages.
 
-| Основание для сохранения | ID | Что именно подтверждено |
+| Basis for retention | ID | Confirmed evidence |
 | --- | --- | --- |
-| Демо | [34611](register.md#id-34611), [30738](register.md#id-30738), [136822](register.md#id-136822) | №30 в 2022, №26 в 2024–2025 и 2026 соответственно. У последней также пример 14 рекомендаций 2024. |
-| Открытые варианты | [166516](register.md#id-166516), [112655](register.md#id-112655), [183342](register.md#id-183342) | 2022 №30, 2024 №26, 2026 №26 соответственно. Последняя повторяется в демо 2027. |
-| Рекомендации учителям | [160060](register.md#id-160060), [38781](register.md#id-38781), [198826](register.md#id-198826), [185872](register.md#id-185872) | 2022, примеры 23 и 28. 2026, примеры 22 и 26. №38781 также воспроизводится в материалах комиссий 2023–2026. |
-| Предметная комиссия | [27107](register.md#id-27107) | Материалы 2022, №30, с. 93. |
-| ЕГКР, условно | [158974](register.md#id-158974), [158831](register.md#id-158831) | Варианты 951 и 952, №26, с. 7. Полные экземпляры с обозначением ФИПИ 2025, дата 18.12 по публикации OnlyEGE. |
+| Samples | [34611](register.md#id-34611), [30738](register.md#id-30738), [136822](register.md#id-136822) | Respectively 2022 #30, 2024–2025 #26 and 2026 #26. The last also matches 2024 recommendations example 14. |
+| Open papers | [166516](register.md#id-166516), [112655](register.md#id-112655), [183342](register.md#id-183342) | Respectively 2022 #30, 2024 #26 and 2026 #26. The last recurs in sample 2027. |
+| Teacher recommendations | [160060](register.md#id-160060), [38781](register.md#id-38781), [198826](register.md#id-198826), [185872](register.md#id-185872) | 2022 examples 23 and 28, 2026 examples 22 and 26. #38781 also appears in 2023–2026 commission materials. |
+| Subject commission | [27107](register.md#id-27107) | 2022 materials, #30, p. 93. |
+| EGKR, provisional | [158974](register.md#id-158974), [158831](register.md#id-158831) | Papers 951 and 952, #26, p. 7. Complete copies marked FIPI 2025, dated 18.12 by OnlyEGE. |
 
-**Предложение по критерию.** Для первой категории достаточно совпадения в официальном экзаменационном или методическом документе ФИПИ. Для ЕГКР предлагается отдельно допустить полную нумерованную копию с выходными данными и датировкой, обозначив вторичный адрес. Цель здесь — показать содержание тренировочной работы. Для метки реального дня важно также подтвердить применение конкретного комплекта. Если допускать исключительно публикацию организатора, обе задачи ЕГКР тоже перейдут в 2, итог составит 11 / 74 / 34 и 23 перемещения. При сохранении исторического смысла «так помечено в банке» действующие категории можно оставить, а выводы проверки учитывать отдельным полем.
+**Proposed criterion.** Accept matches in official FIPI exam or teaching documents. For EGKR practice content, also accept complete numbered copies with publication details and dates, identifying the secondary host. An actual exam date additionally requires evidence that the specific set was used. If only organizer publications qualify, move both EGKR problems to 2 for 11 / 74 / 34 and 23 moves. To retain the historical bank-label meaning, keep current categories and store audit findings separately.
 
-## Все предлагаемые изменения
+## All proposed changes
 
-**21 предложение** при указанном выше критерии. Из 1 в 2 переходят 19, из 2 в 3 одна, из 3 в 2 одна. Получится 13 / 72 / 34. Вместо №47218 предлагается включить №84096. Общее число задач останется равным 85. Действующая карта и её подписи сохранены.
+**21 proposals** under this criterion. Move 19 from 1 to 2, one from 2 to 3 and one from 3 to 2 for 13 / 72 / 34. Replace #47218 with #84096 to retain 85 included problems. Live map and labels unchanged.
 
-| Задача | Переход | Самый сильный довод против изменения | Результат повторной проверки |
+| Problem | Move | Strongest counterargument | Recheck |
 | --- | --- | --- | --- |
-| [47412](register.md#id-47412) | 1 → 2 | Две датировки одного условия, 2011 (01-2) и резерв 2016 (2). | Нет привязки к основной волне 2012. Проверить повтор. |
-| [166019](register.md#id-166019) | 1 → 2 | Есть та же схема разгона при смене угла. | Отличаются оба угла и μ. Нужна редакция 60→45°. |
-| [186552](register.md#id-186552) | 1 → 2 | Для резерва 2026 есть близкая карточка №51053. | Там ищут длину. В карте ищут трение, изменены массы и время. |
-| [177351](register.md#id-177351) | 1 → 2 | У ЕГКР 952 тот же предельный режим и вопрос. | 48 Н вместо 25 Н, другие массы и трение. Нужен ID ФИПИ. |
-| [159048](register.md#id-159048) | 1 → 2 | В 951 также ищут предельную силу. | Сила приложена к другому телу. Проверить остальные варианты ЕГКР. |
-| [18315](register.md#id-18315) | 1 → 2 | Архив 010 и карточка Д29 дают совпадающую досрочную задачу. | Число и дата согласуются, отсутствует удостоверенный комплект 010. |
-| [78750](register.md#id-78750) | 1 → 2 | №29066 указывает три экзамена, в том числе вариант 1 в 2022. | Для Сибири 2026 ссылка ведёт к тому же банку. В демо ищут F. |
-| [125661](register.md#id-125661) | 1 → 2 | №38485 воспроизводит данные и вопрос, даёт 04.06.2024. | Нужен номер варианта. В материалах комиссии иной вопрос. |
-| [113723](register.md#id-113723) | 1 → 2 | У комиссии та же длина и трение. | Расхождение масс в 10 раз, вместо силы требуется время. |
-| [199834](register.md#id-199834) | 1 → 2 | Демо 2026 и пример 14 ФИПИ подтверждают схему. | Масса доски дана, в карте её ищут. Нет ID банка. |
-| [18311](register.md#id-18311) | 1 → 2 | Вариант 1 2016 по Д29, та же пара опытов. | 450 вместо 1800 г. Нужна страница Демидовой 2019. |
-| [98138](register.md#id-98138) | 1 → 2 | Демо 2022 совпадает с практикой №34611. | У основной задачи ищут M. Проверить этот вопрос у Демидовой. |
-| [177763](register.md#id-177763) | 1 → 2 | Две досрочные публикации с Δl=2 см. | Нужны номер КИМ или ID банка. В открытом 2026 ищут k. |
-| [179615](register.md#id-179615) | 1 → 2 | Совпадение с теми же публикациями и №177763. | Пересчёт граммов в килограммы не добавляет доказательств. |
-| [125663](register.md#id-125663) | 1 → 2 | №38595 повторяет даже оговорку о бруске. | Дата с перечнем регионов без номера КИМ. |
-| [18307](register.md#id-18307) | 1 → 2 | Повтор в Д29 и помета о пересдаче 2026. | Ссылка на Школково. В подборке 2020 другая неизвестная. |
-| [160101](register.md#id-160101) | 1 → 2 | Вариант 114 и подборка 2020 дают именно минимум. | Проверить первичный 114 или ID банка. В демо максимум. |
-| [25394](register.md#id-25394) | 1 → 2 | Есть две даты, вариант 2 за 2022 и перепечатки 2024. | У ФИПИ 100 вместо 20 Н/м либо обратный вопрос. Нужен подлинник. |
-| [47411](register.md#id-47411) | 1 → 2 | Перепечатка 805 даёт ровно этот режим покоя. | Проверить комплект 2018. В открытом варианте 2024 скольжение. |
-| [47218](register.md#id-47218) | 2 → 3 | Важный учебный приём, есть прецедент №25392. | Оригинал финала Курчатова. Сохранить только по решению преподавателя. |
-| [84096](register.md#id-84096) | 3 → 2 | Возможна переработка задачи МФТИ 1995. | Буквенный прототип слабее полного совпадения с ФИ24101. Возврат только в широкую подборку. |
+| [47412](register.md#id-47412) | 1 → 2 | Same statement dated 2011 (01-2) and reserve 2016 (2). | No link to main 2012. Check reuse. |
+| [166019](register.md#id-166019) | 1 → 2 | Same acceleration setup when angle changes. | Both angles and μ differ. Need 60→45°. |
+| [186552](register.md#id-186552) | 1 → 2 | Reserve 2026 has close card #51053. | It asks for length. Map asks for friction with changed masses and time. |
+| [177351](register.md#id-177351) | 1 → 2 | EGKR 952 matches limiting regime and question. | 48 N versus 25 N, masses and friction differ. Need FIPI ID. |
+| [159048](register.md#id-159048) | 1 → 2 | 951 also asks for limiting force. | Force acts on another body. Check remaining EGKR papers. |
+| [18315](register.md#id-18315) | 1 → 2 | Archive 010 and D29 match early problem. | Number and date agree. Authenticated set 010 missing. |
+| [78750](register.md#id-78750) | 1 → 2 | #29066 lists three exams including paper 1 in 2022. | Siberia 2026 links back to same bank. Sample asks for F. |
+| [125661](register.md#id-125661) | 1 → 2 | #38485 matches data and question and gives 04.06.2024. | Need paper number. Commission asks a different question. |
+| [113723](register.md#id-113723) | 1 → 2 | Commission matches length and friction. | Masses differ tenfold. Find time instead of force. |
+| [199834](register.md#id-199834) | 1 → 2 | Sample 2026 and FIPI example 14 support setup. | Board mass given there, unknown here. Bank ID missing. |
+| [18311](register.md#id-18311) | 1 → 2 | D29 cites 2016 paper 1 with same two trials. | 450 versus 1800 g. Need Demidova 2019 page. |
+| [98138](register.md#id-98138) | 1 → 2 | Sample 2022 matches practice #34611. | Main problem asks for M. Check Demidova for that question. |
+| [177763](register.md#id-177763) | 1 → 2 | Two early publications with Δl=2 cm. | Need paper number or bank ID. Open 2026 asks for k. |
+| [179615](register.md#id-179615) | 1 → 2 | Matches same publications and #177763. | Converting grams to kilograms adds no evidence. |
+| [125663](register.md#id-125663) | 1 → 2 | #38595 repeats even the block wording slip. | Date and regions lack paper number. |
+| [18307](register.md#id-18307) | 1 → 2 | D29 repeat and 2026 resit label. | Links to Shkolkovo. Different unknown in 2020 collection. |
+| [160101](register.md#id-160101) | 1 → 2 | Paper 114 and 2020 collection ask for minimum. | Verify original 114 or bank ID. Sample asks for maximum. |
+| [25394](register.md#id-25394) | 1 → 2 | Two dates, paper 2 in 2022 and 2024 reprints. | FIPI uses 100 versus 20 N/m or inverse question. Need original. |
+| [47411](register.md#id-47411) | 1 → 2 | Reprint 805 matches rest regime exactly. | Check 2018 set. Open 2024 involves sliding. |
+| [47218](register.md#id-47218) | 2 → 3 | Important technique, precedent #25392. | Original Kurchatov final. Retain only by teacher decision. |
+| [84096](register.md#id-84096) | 3 → 2 | Possible MIPT 1995 adaptation. | Symbolic prototype weaker than full FI24101 match. Restore only in broader set. |
 
-## Шесть задач без прежней атрибуции
+## Six previously unattributed problems
 
-| ID | Найденное свидетельство | Решение для обсуждения |
+| ID | Evidence | Decision for discussion |
 | --- | --- | --- |
-| [47218](register.md#id-47218) | Курчатов, финал 2014, 9 класс, №3, с. 5. Совпали крепления обеих нитей и вопрос о нижнем грузе. | 2 → 3 по общему отбору. Отдельный конечный узел, к которому ведут №19940 и №19942. |
-| [60888](register.md#id-60888) | «Решу ЕГЭ» №32308, включая схему, 2 и 4 кг и обоснование. Указано 30.03.2023. Открытый №30 того года про гантель. | 2 до получения номера и скана досрочного варианта. |
-| [37589](register.md#id-37589) | Задано движение вверх до остановки при μ=0,6. В найденном аналоге нужен возврат. | 2, источник неизвестен. |
-| [87048](register.md#id-87048) | Нужен коэффициент трения при 6 м/с². В аналоге СтатГрада ищут скорость. | 2, источник неизвестен. |
-| [19941](register.md#id-19941) | У №9010 те же массы, другое распределение тел между столом и подвесом. | 2, источник неизвестен. |
-| [53846](register.md#id-53846) | Сила 16 Н вверх на ось A. Аналог с силой вниз на нижний блок имеет другую схему. | 2, источник неизвестен. |
+| [47218](register.md#id-47218) | Kurchatov final 2014, grade 9, #3, p. 5. Both string attachments and question about lowest load match. | 2 → 3 under general selection. Separate terminal node reached from #19940 and #19942. |
+| [60888](register.md#id-60888) | Reshu EGE #32308 matches diagram, 2 and 4 kg and justification. Gives 30.03.2023. That year’s open #30 concerns a dumbbell. | 2 pending early paper number and scan. |
+| [37589](register.md#id-37589) | Ascent to rest at μ=0.6. Analogue requires return. | 2, unknown source. |
+| [87048](register.md#id-87048) | Find friction coefficient at 6 m/s². StatGrad asks for speed. | 2, unknown source. |
+| [19941](register.md#id-19941) | #9010 matches masses but changes which bodies hang and which rest on table. | 2, unknown source. |
+| [53846](register.md#id-53846) | 16 N upward on axle A. Analogue applies downward force to lower pulley in another setup. | 2, unknown source. |
 
-## Ошибки и спорные метки
+## Errors and disputed labels
 
-Две проверяемые ошибки затрагивают ссылки и подписи. В [19907](register.md#id-19907) номер 10962 ведёт к ускорению m₃, вопрос об ускорении m₁ есть в №11003. Упоминание Яндекс T3838 остаётся без отдельного подтверждения. У [78747](register.md#id-78747) в подписи sverh-zadacha, ссылка фактически открывает другой сайт с задачей №37. Эти находки не означают двух ложных заявлений о реальном ЕГЭ.
+Two verifiable errors concern links and labels. For [19907](register.md#id-19907), #10962 asks for acceleration of m₃ and #11003 for m₁. Yandex T3838 lacks independent confirmation. For [78747](register.md#id-78747), the label says sverh-zadacha but the link opens problem #37 on another site. Neither finding establishes a false claim of EGE use.
 
-Отдельно о [136136](register.md#id-136136). В карте и у вторичной публикации «демо» скорость обращается в ноль в 4 с. В графике под подписью «МФТИ 1992» в MathUs минимум в 3 с. Фраза интерфейса о первом появлении в 1992 году требует оригинала. Рисунок с именем 2002d.jpg не устанавливает статус демо. Проверить оба года.
+For [136136](register.md#id-136136), speed reaches zero at 4 s on the map and in the secondary “sample”. The MathUs graph marked “MIPT 1992” has a minimum at 3 s. The interface’s first-appearance claim for 1992 needs the original. Filename 2002d.jpg cannot establish sample status. Check both years.
 
-### Экзаменационные атрибуции без окончательного подтверждения
+### Unconfirmed exam attributions
 
-Все 21 ID с меткой типа `exam` перечислены ниже. Соседние задачи и дополнительные датировки из поиска выделены отдельно. Несколько дат для одного условия допустимы.
+All 21 IDs labeled `exam` appear below. Related problems and additional search dates follow separately. One statement may have several dates.
 
-| Даты из карты | ID | Что мешает точной подписи |
+| Map dates | ID | Limits on precise labeling |
 | --- | --- | --- |
-| 2011 и основная 2012 | [47412](register.md#id-47412), [166019](register.md#id-166019) | Архив 01-2, также резерв 2016. У второй задачи другие числа. |
-| Досрочная 2015, основная 2018 | [18315](register.md#id-18315), [47411](register.md#id-47411), [78749](register.md#id-78749) | Номера 010, 805 и 527 известны по архиву. |
-| 2020, 2022, 2024, досрочная 2026 | [30738](register.md#id-30738), [34611](register.md#id-34611), [38781](register.md#id-38781) | Демо и методические примеры подтверждены отдельно. ФИ24105 и ФИ24109 существуют в копиях. Общая ссылка у №30738 не удостоверяет 2020. Для №34611 также проверить архив 2011 №201 и 2016 №063. |
-| Досрочные 2022 и 2024 | [25394](register.md#id-25394), [112655](register.md#id-112655) | Для первой указан вариант 2, вторая совпала с открытым вариантом, в пересказе досрочного ищут другую величину. |
-| Основная 2024 | [125661](register.md#id-125661), [113723](register.md#id-113723), [125663](register.md#id-125663) | Для двух есть вторичные совпадения. У №113723 обратный вопрос. |
-| Досрочная 2026 | [177763](register.md#id-177763), [179615](register.md#id-179615), [183342](register.md#id-183342) | Две редакции одной задачи и отдельно подтверждённый открытый вариант. |
-| Основная 2026, резерв и пересдача | [78750](register.md#id-78750), [160060](register.md#id-160060), [185872](register.md#id-185872), [186552](register.md#id-186552), [18307](register.md#id-18307) | Региональные подборки частично ссылаются на Школково. У №78750 есть также 2022 и 2024, у №160060 и №18307 — 2020. Нужна проверка каждого дня. |
+| 2011 and main 2012 | [47412](register.md#id-47412), [166019](register.md#id-166019) | Archive 01-2 and reserve 2016. Second problem changes numbers. |
+| Early 2015, main 2018 | [18315](register.md#id-18315), [47411](register.md#id-47411), [78749](register.md#id-78749) | Archive gives 010, 805 and 527. |
+| 2020, 2022, 2024, early 2026 | [30738](register.md#id-30738), [34611](register.md#id-34611), [38781](register.md#id-38781) | Samples and teaching examples independently confirmed. FI24105 and FI24109 available as copies. General #30738 link cannot establish 2020. For #34611 also check 2011 #201 and 2016 #063. |
+| Early 2022 and 2024 | [25394](register.md#id-25394), [112655](register.md#id-112655) | First cites paper 2. Second matches open paper but early account asks for another quantity. |
+| Main 2024 | [125661](register.md#id-125661), [113723](register.md#id-113723), [125663](register.md#id-125663) | Two secondary matches. #113723 reverses the question. |
+| Early 2026 | [177763](register.md#id-177763), [179615](register.md#id-179615), [183342](register.md#id-183342) | Two versions of one problem and a separately confirmed open paper. |
+| Main 2026, reserve and resit | [78750](register.md#id-78750), [160060](register.md#id-160060), [185872](register.md#id-185872), [186552](register.md#id-186552), [18307](register.md#id-18307) | Some regional collections cite Shkolkovo. #78750 also has 2022 and 2024, #160060 and #18307 have 2020. Check each day. |
 
-Среди остальных меток [168102](register.md#id-168102) и [168013](register.md#id-168013) явно названы вариантами, даты прототипов переносить нельзя. В [18309](register.md#id-18309), [18308](register.md#id-18308), [168103](register.md#id-168103), [78747](register.md#id-78747), [78748](register.md#id-78748), [19909](register.md#id-19909) и [19906](register.md#id-19906) заголовок подборки или слова «часть С» не дают дня. Копии ФИ24101 ([84096](register.md#id-84096)), варианта 114 ([160101](register.md#id-160101)), досрочные [60888](register.md#id-60888) и [85262](register.md#id-85262), основная [18310](register.md#id-18310) — дополнительные направления проверки. Наличие заданий СтатГрада ФИ2510501 и ФИ2510502 у [178370](register.md#id-178370) и [178307](register.md#id-178307) подтверждается вторичным ресурсом, это тренировка.
+[168102](register.md#id-168102) and [168013](register.md#id-168013) explicitly identify variants. Never transfer prototype dates. For [18309](register.md#id-18309), [18308](register.md#id-18308), [168103](register.md#id-168103), [78747](register.md#id-78747), [78748](register.md#id-78748), [19909](register.md#id-19909) and [19906](register.md#id-19906), collection headings or “Part C” cannot establish a day. Also check copies FI24101 ([84096](register.md#id-84096)), paper 114 ([160101](register.md#id-160101)), early [60888](register.md#id-60888) and [85262](register.md#id-85262), and main [18310](register.md#id-18310). A secondary source supports StatGrad FI2510501 and FI2510502 for [178370](register.md#id-178370) and [178307](register.md#id-178307). These are practice sets.
 
-## Кандидаты на повышение
+## Promotion candidates
 
-- Ближе всего к 2 → 1 при получении удостоверенного варианта [78749](register.md#id-78749) (527), [60888](register.md#id-60888) (30.03.2023), [85262](register.md#id-85262) (02.04.2024) и [18310](register.md#id-18310) (04.06.2024). У последней новый №38597 точнее старой ссылки №25724. Безусловных повышений из 2 в 1 нет.
-- Если допускать замену чисел, проверить [18317](register.md#id-18317) по демо 2012 и [166022](register.md#id-166022) по открытому 2026 и демо 2027. Буквенная [143407](register.md#id-143407) обобщает пример 35 2021 года. У [168126](register.md#id-168126) и [27107](register.md#id-27107) даже при одинаковых данных спрашиваются ускорения разных тел.
+- With authenticated papers, the strongest 2 → 1 candidates are [78749](register.md#id-78749) (527), [60888](register.md#id-60888) (30.03.2023), [85262](register.md#id-85262) (02.04.2024) and [18310](register.md#id-18310) (04.06.2024). For the last, new #38597 is closer than old #25724. No unconditional promotions.
+- If numerical changes qualify, check [18317](register.md#id-18317) against sample 2012 and [166022](register.md#id-166022) against open 2026 and sample 2027. Symbolic [143407](register.md#id-143407) generalizes 2021 example 35. [168126](register.md#id-168126) and [27107](register.md#id-27107) ask for different bodies’ accelerations despite identical data.
 
-## Риск ошибочного исключения
+## Risk of mistaken exclusion
 
-Из 34 исключённых для 10 есть оригиналы организаторов или МГУ, для 20 есть вторичное совпадение, у трёх найден лишь прототип, у одной искомый источник не найден. Достоверность происхождения и педагогическая пригодность оцениваются отдельно.
+Of 34 exclusions, 10 have organizer or MSU originals, 20 secondary matches, three prototypes only and one no identified source. Assess provenance and teaching value separately.
 
-- **Первый кандидат на возврат — [84096](register.md#id-84096).** В копии ФИ24101 №26 с. 9 совпали 0,1 кг, 5 Н, 30°, стена и вопрос о давлении. У МФТИ по MathUs постановка буквенная. Печатная с. 17 копии ещё не удостоверяет экзамен. В официальном открытом варианте 2024 года другой сюжет, [112655](register.md#id-112655).
-- **Проверить основания** у [86862](register.md#id-86862), [146325](register.md#id-146325), [146330](register.md#id-146330) и [168380](register.md#id-168380). Есть численная переработка, неподтверждённый ДВИ 2007, отличающееся сечение каната и обратная задача соответственно. Пересматривать исключение только после решения о производных задачах.
-- У [23085](register.md#id-23085) и [146323](register.md#id-146323) сборник издан в 2018, охват указан как 2011–2017. Отдельная сверка с разделом 2018 более позднего сборника не дала совпадения. Это основание уточнить год, сохранив принадлежность ДВИ. У [47220](register.md#id-47220) есть датированная задача 2015 и повтор 2023.
-- [19210](register.md#id-19210) и [28056](register.md#id-28056) относятся к сезону 2016/17, [53845](register.md#id-53845) к 2017/18, [19212](register.md#id-19212) к 2018/19. Год окончания сезона сам по себе не ошибка. Для [52211](register.md#id-52211) уточнить класс, для [78751](register.md#id-78751) обозначить использование первого пункта. У [19910](register.md#id-19910) найдена задача Д29 №4402, при медленном подъёме достаточно статики.
-- [25392](register.md#id-25392) уже возвращена по учебным соображениям. Перепечатка «Физтеха» воспроизводит оба пункта. У ФИПИ есть похожая конструкция с другим вопросом. Сохранение этой практики учтено независимо от решения по №47218.
+- **First reinstatement candidate [84096](register.md#id-84096).** Copy FI24101 #26 p. 9 matches 0.1 kg, 5 N, 30°, wall and pressure question. MathUs gives symbolic MIPT wording. Printed p. 17 of the copy cannot establish exam use. Official open 2024 covers [112655](register.md#id-112655) instead.
+- **Check grounds** for [86862](register.md#id-86862), [146325](register.md#id-146325), [146330](register.md#id-146330) and [168380](register.md#id-168380). Respectively numerical adaptation, unconfirmed 2007 entrance test, different rope section and inverse problem. Reconsider only after deciding how to treat derivatives.
+- For [23085](register.md#id-23085) and [146323](register.md#id-146323), the 2018 collection covers 2011–2017. A later collection’s 2018 section yielded no match. Refine the year while retaining MSU entrance attribution. [47220](register.md#id-47220) has a dated 2015 problem and 2023 repeat.
+- [19210](register.md#id-19210) and [28056](register.md#id-28056) belong to 2016/17, [53845](register.md#id-53845) to 2017/18 and [19212](register.md#id-19212) to 2018/19. Season end year alone is acceptable. Clarify grade for [52211](register.md#id-52211) and first-part use for [78751](register.md#id-78751). For [19910](register.md#id-19910), D29 #4402 was found. Statics suffices for slow lifting.
+- [25392](register.md#id-25392) already returned for teaching reasons. A Phystech reprint reproduces both parts. FIPI has a similar setup with a different question. Retention here is independent of #47218.
 
-## Вопросы преподавателю
+## Questions for the teacher
 
-1. Сохранить исходный смысл первой категории или отбирать в неё задачи по проверенным публикациям? При втором подходе принимать ли нумерованные копии ЕГКР и методические примеры?
-2. Принять ли 19 понижений и две перестановки между включёнными и исключёнными? Особенно важны учебная роль №47218 и возврат №84096.
-3. Считать ли отдельным основанием числовые варианты, обратные задачи и самостоятельные переработки олимпиадных условий? Разрешить ли правку двух ошибочных ссылок и уточнение спорных дат?
+1. Keep category 1 as originally labeled or base it on verified publications? If verified, accept numbered EGKR copies and teaching examples?
+2. Accept 19 demotions and the two moves across the inclusion boundary? Consider #47218’s teaching role and #84096’s return in particular.
+3. Should numerical variants, inverse problems and independent olympiad adaptations count separately? May we correct two erroneous references and refine disputed dates?
 
-## Открытые задачи поиска
+## Open searches
 
-Сначала восстановить доступ к банку по кодам [навигатора](method.md), найти печатные страницы Демидовой 2019 для [18311](register.md#id-18311), [98138](register.md#id-98138) и [34611](register.md#id-34611) и Стрыгина 2026 для [190829](register.md#id-190829), [190852](register.md#id-190852), [190855](register.md#id-190855), [190856](register.md#id-190856), [190820](register.md#id-190820) и [190826](register.md#id-190826). Затем сопоставить комплекты ЕГКР и экзаменационных дней по таблицам выше, запросить ранние демо и вузовские билеты, продолжить поиск четырёх неизвестных условий и ДВИ 2007. Конкретная следующая проверка есть у каждого ID в [реестре](register.md).
+First restore bank access using the [navigator](method.md) codes. Find printed pages in Demidova 2019 for [18311](register.md#id-18311), [98138](register.md#id-98138) and [34611](register.md#id-34611) and Strygin 2026 for [190829](register.md#id-190829), [190852](register.md#id-190852), [190855](register.md#id-190855), [190856](register.md#id-190856), [190820](register.md#id-190820) and [190826](register.md#id-190826). Then compare EGKR and exam-day sets using the tables above, request early samples and university entrance papers, and continue searching for four unknown statements and the 2007 entrance test. Each ID has a next check in the [register](register.md).

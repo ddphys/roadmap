@@ -1,64 +1,64 @@
-# Статика №22. Что видно на рисунках
+# Statics 22 figure review
 
-[Сводка](SUMMARY.md) · [Расчёты](PHYSICS.md) · [Происхождение](SOURCES.md) · [Узлы](METHODOLOGY.md)
+[Summary](SUMMARY.md) · [Calculations](PHYSICS.md) · [Provenance](SOURCES.md) · [Nodes](METHODOLOGY.md)
 
-## Что действительно хранится в репозитории
+## Repository contents
 
-Проверены все 30 применений в Chromium при 1366×850 и 375×850 CSS-пикселей. Открывал каталог, карту, легенду и реестр, оба режима, поиск по ID, прокручивал каждую задачу в панели, проверял загрузку и снимки изображений. Сравнил отрисовки с доступными внешними изображениями и страницами PDF. Координаты из SVG использованы для проверки увиденного. Это эмуляция размера экрана, без проверки на физическом телефоне.
+I checked all 30 uses in Chromium at 1366×850 and 375×850 CSS pixels. I opened the catalog, map, legend and register, tested both modes and ID search, scrolled through every problem panel, checked loading and screenshots, and compared renderings with available external images and PDF pages. SVG coordinates corroborated the observations. Screen sizes were emulated. No physical phone was tested.
 
-В [папке карты](../../maps/22/fig/) 19 файлов, 18 разных по SHA-256. Два файла с доской идентичны. В 19 карточках школьного банка восемь схем без масштаба. Ещё пять персональных схем добавлены к условиям, где по записи банка рисунка не было. Шесть перерисовок сделаны для «Решу ЕГЭ», включая график по решению. Именно две последние группы дают **11**, но утверждение о 11 исходных иллюстрациях в README не подтверждается. Ниже «исходный» означает изображение в указанной публикации. Мы не знаем, в каком виде оно было в утраченной или недоступной выгрузке школы.
+The [map folder](../../maps/22/fig/) has 19 files with 18 distinct SHA-256 values. Two board files are identical. Eight unscaled diagrams serve 19 school bank cards. Five individual diagrams were added where bank records indicated no figure. Six Reshu EGE redraws include one graph based on a solution. These last two groups total **11**, but the README claim of 11 originals remains unverified. Here “original” means the image in the cited publication. Its form in the missing or inaccessible school export is unknown.
 
-Серьёзность указана по наиболее важному замечанию. **К** — меняет расчёт или исходные данные. **Р** — риск неверного прочтения. **М** — методическая подсказка или потеря учебного действия. **О** — оформление. P0 — до занятия, P1 — при редактуре, P2 — по возможности. В и С — высокая и средняя уверенность. Ссылки на SVG ведут к действующим файлам, которые остались прежними.
+Grade reflects the most serious issue. **C** changes calculation or inputs, **R** risks misreading, **M** gives a hint or removes a learning step, **O** concerns presentation. P0 before class, P1 during editing, P2 when feasible. H and M after priority mean high and medium confidence. SVG links point to unchanged live files.
 
-## Опора и шарнир
+## Support and hinge
 
-| ID | Файл | Класс | Наблюдение и предлагаемая правка |
+| ID | File | Grade | Observation and proposed change |
 |---|---|---|---|
-| 14420 | [14420.svg](../../maps/22/fig/14420.svg) | М · P1 В | 1 кг слева, 3 справа, опора ближе к 3. Отсчёт от большего груза не показан. Вопрос стоит у готовой опоры, размер l длиннее интервала подвесов. Дать ученику самому выбрать сторону и опору, показать после попытки, совместить подвесы с концами. |
-| 14421 | [14421.svg](../../maps/22/fig/14421.svg) | Р · P1 В | 25 см отсчитаны от левого подвеса к опоре, вопрос справа. Отступы подвесов и меньший размер неизвестного подсказывают ответ. Совместить подвесы с концами, сделать грузы одинакового графического размера. |
-| 14423 | [14423.svg](../../maps/22/fig/14423.svg) | М · P1 В | Положение опоры уже выбрано слева. Собственная масса обозначена, её центр не выдан. Убрать готовую опору в первом показе и явно указать однородность в тексте. |
-| 14422 | [14422.svg](../../maps/22/fig/14422.svg) | Р · P1 В | Размер от m₁ верный по смыслу, подвесы внутри концов. При буквальном измерении плечо справа не равно l−25 см. Привязать нити к границам l, разнести размер и низ груза. |
-| 14419 | [14419.svg](../../maps/22/fig/14419.svg) | К · P0 В | Нарисован один горизонтальный баланс с 40 и 10 Н одновременно. При таком прочтении нужно отношение плеч 1:4, показано около 1:2. По задаче это разные взвешивания. Дать два кадра с одной осью, переставляемым телом и одной известной гирей на каждом. |
-| 150010 | [three-loads.svg](../../maps/22/fig/three-loads.svg) | Р · P1 В | Порядок m₁, опора, m₂, середина, m₃ верен. Доля до m₂ около 82/224. Нет l₁ и l₂, угадывается сторона оси, вершина треугольника едва касается балки. Дать прямо размер 36 см и искомый x от m₁, точно соединить опору со стержнем либо скрыть её до решения. |
-| 34599 | [hinge.svg](../../maps/22/fig/hinge.svg) | О · P2 В | В демо 2022, с. 16, тоже левый концевой шарнир и подъём справа. Исчезли L и m. Вернуть размер и подпись массы, не рисовать готовую силу тяжести. |
-| 93792 | [hinge.svg](../../maps/22/fig/hinge.svg) | О · P2 В | Как в варианте 9 сборника 2019, подвес левее середины. Доля b/L задана текстом, не измерять по рисунку. Вернуть размер L. |
-| 14417 | [hinge.svg](../../maps/22/fig/hinge.svg) | Р · P1 В | Совпадает с демо 2013, с. 13, по расположению сил. Подписи b и M появляются без определения в тексте. Подписать расстояние 1 м и отметить 400 Н на конце. |
-| 94030 | [hinge.svg](../../maps/22/fig/hinge.svg) | Р · P1 В | Рисунок задаёт недостающие в тексте направление и точку F, как у варианта 10 сборника 2019. Обозначить L по всему стержню, не путать с b. |
-| 169712 | [hinge.svg](../../maps/22/fig/hinge.svg) | М · P2 С | Для обратной задачи b искомо. Подвес в 31% длины вместо расчётных 40% остаётся левее середины. Схема допустима без масштаба, добавить L. Оригинал ЕГКР не установлен. |
-| 64973 | [hinge.svg](../../maps/22/fig/hinge.svg) | К · P0 В | На карте ось слева и F вверх. [Вариант 5, №28, иллюстрация](https://self-edu.ru/htm/2021/ege2021_phis_30/files/5_28.files/image001.jpg) показывает груз на левом конце, опору правее на b, F вниз на правом конце. Это меняет 4 м на 8 м. Нужна отдельная схема. Общий SVG для остальных пяти не переворачивать. |
-| 86311 | [winch.svg](../../maps/22/fig/winch.svg) | М · P1 В | [Вариант 29, №24](https://self-edu.ru/htm/ege2017_phis_30/files/29_24.files/image002.jpg) пространственный. На карте торцевой вид с нитью слева, рукояткой вправо, F вниз. Моменты противоположны, но навык чтения в перспективе потерян. Назвать вид, провести радиус к касанию и согласовать обозначения. |
+| 14420 | [14420.svg](../../maps/22/fig/14420.svg) | M · P1 H | 1 kg left, 3 right, support nearer 3. No origin at heavier load. Question mark at preselected support, dimension l longer than suspension span. Let students choose side and support. Reveal after attempt. Align strings with ends. |
+| 14421 | [14421.svg](../../maps/22/fig/14421.svg) | R · P1 H | 25 cm from left suspension to support, unknown on right. Inset strings and smaller unknown hint at answer. Align with ends and draw equal-sized loads. |
+| 14423 | [14423.svg](../../maps/22/fig/14423.svg) | M · P1 H | Support preselected on left. Rod mass labeled without revealing its center. Hide support initially and specify uniformity in text. |
+| 14422 | [14422.svg](../../maps/22/fig/14422.svg) | R · P1 H | Dimension from m₁ conceptually correct but strings inset. Measured right arm differs from l−25 cm. Anchor strings at limits of l and separate dimension from load bottom. |
+| 14419 | [14419.svg](../../maps/22/fig/14419.svg) | C · P0 H | One horizontal balance with 40 and 10 N simultaneously would require arms 1:4. Drawing shows about 1:2. These are separate weighings. Show two frames with same pivot, swapped body and one known weight each. |
+| 150010 | [three-loads.svg](../../maps/22/fig/three-loads.svg) | R · P1 H | Correct order m₁, support, m₂, midpoint, m₃. Fraction to m₂ about 82/224. Missing l₁ and l₂, pivot side suggested, triangle barely touches beam. Mark 36 cm and unknown x from m₁. Connect support precisely or hide until solution. |
+| 34599 | [hinge.svg](../../maps/22/fig/hinge.svg) | O · P2 H | Sample 2022 p. 16 also hinges at left end and lifts at right. Restore missing L and m labels without drawing the weight vector. |
+| 93792 | [hinge.svg](../../maps/22/fig/hinge.svg) | O · P2 H | Suspension left of midpoint as in 2019 paper 9. Use b/L from text without measuring diagram. Restore L. |
+| 14417 | [hinge.svg](../../maps/22/fig/hinge.svg) | R · P1 H | Force positions match sample 2013 p. 13. Text leaves b and M undefined. Label 1 m distance and 400 N at end. |
+| 94030 | [hinge.svg](../../maps/22/fig/hinge.svg) | R · P1 H | Figure supplies direction and application point of F missing from text, as in 2019 paper 10. Label L across entire rod to distinguish from b. |
+| 169712 | [hinge.svg](../../maps/22/fig/hinge.svg) | M · P2 M | Inverse problem asks for b. Suspension at 31% versus calculated 40% remains left of center. Acceptable unscaled, add L. EGKR original unidentified. |
+| 64973 | [hinge.svg](../../maps/22/fig/hinge.svg) | C · P0 H | Map pivot left, F up. [Paper 5 #28 illustration](https://self-edu.ru/htm/2021/ege2021_phis_30/files/5_28.files/image001.jpg) shows load at left end, support b to its right, F down at right end. This changes 4 m to 8 m. Create separate diagram. Never flip shared SVG for other five. |
+| 86311 | [winch.svg](../../maps/22/fig/winch.svg) | M · P1 H | [Paper 29 #24](https://self-edu.ru/htm/ege2017_phis_30/files/29_24.files/image002.jpg) uses perspective. Map end view puts string left, handle right, F down. Moments oppose but perspective reading is lost. Name view, draw radius to tangent point and align notation. |
 
-## Край, ящик, банка и выступ
+## Edge, box, jar and ledge
 
-| ID | Файл | Класс | Наблюдение и предлагаемая правка |
+| ID | File | Grade | Observation and proposed change |
 |---|---|---|---|
-| 102953 | [ruler.svg](../../maps/22/fig/ruler.svg) | Р · P1 В | В примере 19 ФИПИ обозначены l и l/4, груз показан малой точкой. На карте x — полный свес, центр квадратного груза смещён влево. Показать первый опыт и точечный груз над концом. |
-| 27741 | [ruler.svg](../../maps/22/fig/ruler.svg) | Р · P1 В | Под x читается весь свес, спрашивают приращение. В №25401 схемы сил находятся в решении. Подписать x₁, x₂ на разных положениях либо оставить ученику рисунок с одним исходным размером. |
-| 64701 | [ruler.svg](../../maps/22/fig/ruler.svg) | Р · P1 В | Один x не различает L/4 и L/3, неизвестна масса. Как в №51042, разумно показать только первый опыт с L/4, второй предложить построить. |
-| 81710 | [box60.svg](../../maps/22/fig/box60.svg) | О · P2 В | Верх слева, нижний угол справа, подвес на трети от верха, шар свободен. arctan(194/112) ≈ 60° к вертикали. Отметить размер 2 м вдоль от правого конца. У ID 110438 из банка «100балльный» геометрия близка к 45° и есть стрелки mg и N. У карты угол точнее, архивная задача 2009 имеет другой угол. |
-| 171251 | [box30.svg](../../maps/22/fig/box30.svg) | Р · P1 В | arctan(66/114) ≈ 30°. Подвес на 40% от верха, искомая доля около 48%. Отметить x вдоль стержня от верхнего конца, без численной подсказки. |
-| 189673 | [box30.svg](../../maps/22/fig/box30.svg) | Р · P1 В | Нужная доля около 35%, те же 40% не данные. В [№51276](https://phys-ege.sdamgia.ru/get_file?id=279931) есть N и mg, сам угол нарисован близким к 45°. Сохранить геометрию карты, указать правую стенку, x и точку отсчёта. |
-| 97075 | [jar.svg](../../maps/22/fig/jar.svg) | Р · P1 В | Верх A слева, C на кромке, B в правом углу, как в варианте 16 сборника 2017. Надпись C сливается со стержнем. Направление BA требует наклона 36,87° к горизонту, по SVG около 31°. Для согласованности взять пропорции 4:3 и BC/BA = 0,8. |
-| 20560 | [jar.svg](../../maps/22/fig/jar.svg) | Р · P1 В | Та же геометрия допустима, совпадает расположение контактов с В3 варианта 103 за 2010. Вынести C на выноску, оставить искомые составляющие ученику. |
-| 14414 | [ledge.svg](../../maps/22/fig/ledge.svg) | Р · P1 В | AC проведена при y=140, центр A около y=145. При буквальном чтении линия натяжения проходит выше A. Совместить, отличить нить от пола цветом или штрихом, показать угол от вертикали. |
-| 14415 | [ledge.svg](../../maps/22/fig/ledge.svg) | Р · P1 В | Точка приложения реакции пола должна совпадать с A, кружок похож на шарнир. Убрать знак закрепления, подписать гладкий пол и высоту BC. |
-| 14416 | [ledge.svg](../../maps/22/fig/ledge.svg) | Р · P1 В | Наклон 45° верен. Выступ касается боковой стороны балки вблизи конца, за B остаётся около 2,5 см. Разделить кромку и конец на увеличенном фрагменте, не рисовать опору как вертикальную стену, в которую упёрся торец. |
+| 102953 | [ruler.svg](../../maps/22/fig/ruler.svg) | R · P1 H | FIPI example 19 labels l and l/4 with a small point load. Map x shows total overhang, square center shifted left. Show first trial and point load over end. |
+| 27741 | [ruler.svg](../../maps/22/fig/ruler.svg) | R · P1 H | x reads as total overhang but question asks for increment. #25401 puts force diagrams in solution. Label x₁ and x₂ on separate positions or give only one initial dimension for students to draw. |
+| 64701 | [ruler.svg](../../maps/22/fig/ruler.svg) | R · P1 H | One x fails to distinguish L/4 and L/3. Mass unknown. As in #51042, show only first trial with L/4 and ask students to draw second. |
+| 81710 | [box60.svg](../../maps/22/fig/box60.svg) | O · P2 H | Top left, bottom corner right, suspension one third from top, ball free. arctan(194/112) ≈ 60° to vertical. Mark 2 m along rod from right end. 100ballny ID 110438 looks close to 45° with mg and N arrows. Map angle more accurate. Archived 2009 problem uses another angle. |
+| 171251 | [box30.svg](../../maps/22/fig/box30.svg) | R · P1 H | arctan(66/114) ≈ 30°. Suspension 40% from top, sought fraction about 48%. Mark x along rod from top without numerical hint. |
+| 189673 | [box30.svg](../../maps/22/fig/box30.svg) | R · P1 H | Required fraction about 35%. Drawn 40% is illustrative. [#51276](https://phys-ege.sdamgia.ru/get_file?id=279931) includes N and mg with angle near 45°. Keep map geometry, mark right wall, x and origin. |
+| 97075 | [jar.svg](../../maps/22/fig/jar.svg) | R · P1 H | A upper left, C at rim, B in right corner as in 2017 paper 16. C merges with rod. BA requires 36.87° to horizontal, SVG about 31°. Use 4:3 and BC/BA = 0.8. |
+| 20560 | [jar.svg](../../maps/22/fig/jar.svg) | R · P1 H | Same geometry acceptable, contacts match 2010 paper 103 B3. Use leader for C and leave components to student. |
+| 14414 | [ledge.svg](../../maps/22/fig/ledge.svg) | R · P1 H | AC at y=140, center A near y=145, so tension line passes above A if read literally. Align them, distinguish string from floor by color or dashes and show angle from vertical. |
+| 14415 | [ledge.svg](../../maps/22/fig/ledge.svg) | R · P1 H | Floor reaction should act at A. Circle resembles hinge. Remove fixing symbol, label smooth floor and height BC. |
+| 14416 | [ledge.svg](../../maps/22/fig/ledge.svg) | R · P1 H | Correct 45° slope. Ledge touches beam side near end, about 2.5 cm beyond B. Magnify detail to separate edge and end. Avoid suggesting end contact with a vertical wall. |
 
-## Сравнение с шестью карточками «Решу ЕГЭ»
+## Six Reshu EGE comparisons
 
-Ссылки ведут прямо на просмотренные изображения площадки. Их принадлежность условию проверена по расположению относительно начала блока решения. Это сверка с редакцией сайта, не доказательство вида экзаменационного листа.
+Links open the inspected site images. Placement relative to the solution start established which belonged to the statement. This documents the site version only. Exam sheet appearance remains unproven.
 
-| ID | Файл | Класс | Наблюдение и предлагаемая правка |
+| ID | File | Grade | Observation and proposed change |
 |---|---|---|---|
-| r3306 | [r3306.svg](../../maps/22/fig/r3306.svg) | М · P1 В | В [условии](https://phys-ege.sdamgia.ru/get_file?id=94217) рукоять горизонтальна влево, F не дана. На карте наклон вправо и почти перпендикулярная F уже решают задачу о минимуме. Оставить барабан, касательную нить, R и l. Убрать F до разбора. |
-| r3418 | [r3418.svg](../../maps/22/fig/r3418.svg) | К · P0 В | В условии есть [балка с упором](https://phys-ege.sdamgia.ru/get_file?id=163637) и [график](https://phys-ege.sdamgia.ru/get_file?id=94192) с α в рад, нулём силы при π/2, сеткой и делениями 100 Н. На карте только F(h), нет геометрии, подпись подсказывает 400 Н. Вернуть обе части и дать считать F₀ самостоятельно. Одной замены буквы у оси недостаточно. |
-| r9099 | [r9099.svg](../../maps/22/fig/r9099.svg) | М · P2 В | [Стрелки сил](https://phys-ege.sdamgia.ru/get_file?id=163646) только в решении. На карте 60° от вертикали, перепад 90 при пробеге 156. Угол корректен. Показать схему после самостоятельного выбора угла, сомкнуть стержень со стеной. |
-| r9130 | [r9130.svg](../../maps/22/fig/r9130.svg) | О · P2 В | [Рисунок](https://phys-ege.sdamgia.ru/get_file?id=163647) тоже только в решении. Отсчёт 30° верен, перепад 156 при пробеге 90. На телефоне знак градуса касается синей линии. Сместить надпись вниз. |
-| r37904 | [r37904.svg](../../maps/22/fig/r37904.svg) | Р · P1 В | [Условие](https://phys-ege.sdamgia.ru/get_file?id=171838) показывает L и L/4, центр груза над концом. На карте доля верна, центр квадрата внутри доски. Условно обозначить точку действия над торцом. |
-| r51041 | [r51041.svg](../../maps/22/fig/r51041.svg) | Р · P1 В | В [условии](https://phys-ege.sdamgia.ru/get_file?id=277886) тот же первый свес, край грузика совмещён с концом. Общая картинка с r37904 допустима только для первого положения. Уточнить точечную модель. Рисунок не устанавливает предельность 250 г. |
+| r3306 | [r3306.svg](../../maps/22/fig/r3306.svg) | M · P1 H | [Statement](https://phys-ege.sdamgia.ru/get_file?id=94217) shows handle horizontally left, F unspecified. Map’s rightward tilt and nearly perpendicular F solve the minimization. Keep drum, tangent string, R and l. Hide F until discussion. |
+| r3418 | [r3418.svg](../../maps/22/fig/r3418.svg) | C · P0 H | Statement has [beam with stop](https://phys-ege.sdamgia.ru/get_file?id=163637) and [graph](https://phys-ege.sdamgia.ru/get_file?id=94192) with α in radians, zero force at π/2, grid and 100 N divisions. Map shows only F(h), lacks geometry and reveals 400 N in caption. Restore both parts and let students read F₀. Relabeling axis alone is insufficient. |
+| r9099 | [r9099.svg](../../maps/22/fig/r9099.svg) | M · P2 H | [Force arrows](https://phys-ege.sdamgia.ru/get_file?id=163646) only in solution. Map gives correct 60° from vertical, rise 90 over run 156. Show after independent angle choice and close gap between rod and wall. |
+| r9130 | [r9130.svg](../../maps/22/fig/r9130.svg) | O · P2 H | [Figure](https://phys-ege.sdamgia.ru/get_file?id=163647) also only in solution. Correct 30°, rise 156 over run 90. Degree symbol touches blue line on phone. Move label down. |
+| r37904 | [r37904.svg](../../maps/22/fig/r37904.svg) | R · P1 H | [Statement](https://phys-ege.sdamgia.ru/get_file?id=171838) shows L and L/4, load center above end. Map fraction correct but square center inside board. Mark application point above end. |
+| r51041 | [r51041.svg](../../maps/22/fig/r51041.svg) | R · P1 H | [Statement](https://phys-ege.sdamgia.ru/get_file?id=277886) shows same first overhang, weight edge aligned with end. Shared r37904 image valid only for first position. Specify point model. Figure cannot establish 250 g as limiting. |
 
-## Читаемость
+## Readability
 
-В раскрытых карточках на 375 px доступно около 312 px для рисунка. У схем шириной 380 px шрифт размером 15 становится примерно 12,3 px, индексы ещё меньше. На 1366 px восемь схем с одним viewBox занимают около 452×240 px. Остальные сохраняют ширину 300–380 px. На общем графе миниатюры практики 80×36 до масштабирования. Вся карта на телефоне годится для навигации при увеличении. Размеры и подписи проверять в открытой панели. **P2 В** — дать увеличение и содержательные текстовые описания, прежде всего числовых графиков. Сейчас alt повторяет код, а подпись r3418 выдаёт ключевое значение.
+At 375 px, open cards allow about 312 px for the figure. For 380 px diagrams, size 15 text becomes about 12.3 px with smaller subscripts. At 1366 px, eight diagrams sharing a viewBox take about 452×240 px. Others retain 300–380 px width. Practice thumbnails on the graph are 80×36 before zoom. Use zoom for phone navigation and inspect dimensions and labels in the open panel. **P2 H** add zoom and informative descriptions, especially for numerical graphs. Current alt repeats the code and r3418 caption reveals the key value.
 
-**P1 С** — для пяти добавленных схем 14419–14423 и двух лестниц предусмотреть отдельный показ после попытки. Это сохраняет проверку самостоятельного построения. Отсутствие рисунков у пяти школьных задач известно только по figNote. У лестниц оно проверено непосредственно. Для 150010 и 14414–14416 внешние исходные рисунки не найдены, проверена совместимость с условием. Приведённые правки остаются предложениями.
+**P1 M** reveal the five added diagrams 14419–14423 and both ladders separately after an attempt to preserve independent drawing. Missing figures for five school problems are known only from figNote. Ladder omissions were verified directly. For 150010 and 14414–14416, no external originals were found. Compatibility with statements was checked. All changes remain proposals.

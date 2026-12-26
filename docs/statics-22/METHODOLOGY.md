@@ -1,70 +1,70 @@
-# Статика №22. Аудит учебного маршрута
+# Statics 22 learning route audit
 
-[Сводка](SUMMARY.md) · [Источники](SOURCES.md) · [Решения](PHYSICS.md) · [Рисунки](FIGURES.md)
+[Summary](SUMMARY.md) · [Sources](SOURCES.md) · [Solutions](PHYSICS.md) · [Figures](FIGURES.md)
 
-## Что проверяется на экзамене
+## Exam scope
 
-В [навигаторе ФИПИ 2026 по механике](https://doc.fipi.ru/navigator-podgotovki/navigator-ege/2026/fi-1-mehanika.pdf#page=7), с. 7, для позиции 22 в числе тем указана статика. В [спецификации 2027](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip), таблица 1 и приложение, позиция 22 допускает также молекулярную физику и термодинамику. Это расчётная задача повышенного уровня на 2 балла с явно заданной физической моделью. Здесь оценивается только статика абсолютно твёрдого тела без гидростатики. Основа в кодификаторе — момент силы и условия равновесия в ИСО, раздел 1.3. Наличие темы в кодификаторе не гарантирует её в конкретном варианте.
+The [2026 FIPI mechanics navigator](https://doc.fipi.ru/navigator-podgotovki/navigator-ege/2026/fi-1-mehanika.pdf#page=7) p. 7 lists statics for position 22. The [2027 specification](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip) table 1 and appendix also allow molecular physics and thermodynamics. This is a two-point advanced calculation with an explicit model. This review covers rigid-body statics excluding hydrostatics. Section 1.3 of the syllabus covers force moments and equilibrium in inertial frames. Listing a topic cannot guarantee it on any given paper.
 
-**P1 В.** Просить назвать тело и взаимодействия, выбрать ось и записать достаточные уравнения, показать преобразования и ответ с единицей либо долей. Силовой рисунок полезен для проверки понимания. Не вводить автоматически критерий обоснования из №26. Старые короткие задания годятся для тренировки отдельных действий, после них нужна задача на развёрнутую запись. Не путать А22 2013 года с современной позицией.
+**P1 H.** Ask students to identify the body and interactions, choose an axis, write sufficient equations, show rearrangements and give an answer with units or a fraction. A force diagram helps check understanding. Do not automatically import #26’s justification criterion. Follow older short skill drills with a full written problem. Distinguish 2013 A22 from today’s position.
 
-P0 — до выдачи, P1 — при редактуре, P2 — планово. В и С — высокая и средняя уверенность. Оценка пригодности предполагает исправление замечаний к [условиям](PHYSICS.md).
+P0 before assignment, P1 during editing, P2 scheduled. H and M mean high and medium confidence. Suitability assumes corrections to [statements](PHYSICS.md).
 
-## Все узлы и практика
+## All nodes and practice
 
-| Главная | Практика | Роль и проверка переноса | Рекомендация |
+| Main | Practice | Role and transfer check | Recommendation |
 |---|---|---|---|
-| 14420 | 14421 | Шаг 1. Моменты двух сил. Главная задаёт неизвестную ось, обратная — неизвестную массу. Полезный контраст для начала, проще начать с фиксированной оси. | P1 В. Спросить, от какого груза отсчитан x. В формуле узла x идёт от m₁, в вопросе от большего m₂. Дать 14421 первой, если ученик путает плечи. |
-| 14423 | 14422, 150010 | Шаг 2. Собственный вес в середине и знаки моментов. 14422 проверяет обратный ход. В 150010 неизвестно, по какую сторону опоры окажется промежуточный груз. | P1 В. Главную сохранить по назначению. В 150010 убрать «в середине пролёта», точка на 36%, учить проверке стороны оси. |
-| 14419 | — | Позже. Два равновесия, перестановка и исключение отношения плеч. Не обычное чтение шкалы. | P0 В. Только после исправления весов. Оставить как алгебраическое расширение. Нет основания для вывода о всей истории ЕГЭ. |
-| 34599 | 93792, 14417 | Шаг 3. Исключение реакции шарнира, сила на конце. Главная — полноценный пример ФИПИ. В 93792 тот же ход с другими числами, в 14417 другое неизвестное и покой. | P1 В. 93792 оставить для самостоятельной проверки, 14417 для перехода к обратным задачам. Сравнить равновесие и квазистатику. |
-| 86311 | r3306 | Шаг 4. Моменты на валу. Главная даёт перпендикулярную силу, в r3306 надо оптимизировать плечо и отличить направление вращения от его уравновешивания. | P1 В. Основная подходит. Лебёдку давать после вопроса о максимуме момента при заданной силе. На плане стержень и вал показаны в одной плоскости, теряется навык пространственного чтения. |
-| 94030 | 169712, 64973 | Шаг 5. В главной L входит дважды, в 169712 b единожды, данные восстанавливают 34599. В 64973 внутренний шарнир меняет плечо тяжести и знак момента. | P0 В. Сохранить главную. 169712 использовать как проверку предыдущего решения. 64973 давать после исправления отдельно как перенос с изменением оси. |
-| r3418 | — | Расширение. Единственный график. Главный навык — выбрать состояние и извлечь значение. Знания полной функции не требуется. | P0 В. Восстановить упор и график, удалить подсказку о 400 Н. Проверить, почему выбрана начальная точка. |
-| 102953 | 27741, r51041 | Шаг 6. Граница опрокидывания и два опыта. Главная подтверждена разбором ФИПИ. В 27741 ищут разность, в r51041 долю и требуется распознать нехватку данных. | P0 В. Сопоставить свес, приращение и долю в единой таблице. r51041 до уточнения использовать лишь как контрпример на достаточность данных. |
-| 64701 | r37904 | Шаг 7. Граничная масса при заданной доле. Одинаковые доли в обеих карточках, коэффициент пересчёта один. Длина избыточна. | P2 В. Как закрепление работает одна из двух. Вторую оставить на отсроченное повторение с переводом единиц. Отдельный шаг полезен при трудностях с обратной постановкой. |
-| 81710 | 171251, 189673 | Шаг 8. Ось в углу исключает две силы. Чтобы перейти от левой стенки к правой, нужна сумма проекций. У практики одинаковая обратная постановка и отсчёт сверху. | P1 В. Главная подходит. Требовать показать три реакции. Одну обратную решить на занятии, вторую оставить для самостоятельной проверки. Не объявлять пересдачу «основной волной» без уточнения. |
-| 97075 | 20560 | Шаг 9. Две проекции и модуль реакции. Не требуется находить угол, выбирать ось и вычислять моменты. В 20560 обратный порядок восстановления компонент. | P1 В. Главная подходит для сравнения с ящиком. Убрать требование найти угол. Обязательно различить силы на сосуд и на стержень. Уточнить, что край действует иначе, чем плоская стенка. |
-| 14414 | 14415, 14416 | Расширение. Выступ даёт наклонную нормаль. Во всех трёх одни и те же данные. Решение 14414 уже содержит ответ 14416, для 14415 остаётся вертикальная проекция. | P1 В. Для опоры на образец идти 14416 → 14414 → 14415 как по частям одного разбора. Для самостоятельного контроля дать только одну карточку до обсуждения. |
-| r9099 | r9130 | Расширение. Момент нормали стены и сила трения через нижнюю точку. Отличия — угол и округление. Оба примера полезны для проверки роста реакции при удалении основания от стены. | P2 В. Сначала прогноз отношения реакций, затем расчёт. Спросить, достаточно ли трения для покоя. Это дополняет механическую подстановку. |
+| 14420 | 14421 | Step 1. Two force moments. Main asks for pivot, inverse for mass. Useful opening contrast. Fixed pivot is easier. | P1 H. Ask which load defines x. Node formula measures from m₁, question from heavier m₂. Start with 14421 if arms cause confusion. |
+| 14423 | 14422, 150010 | Step 2. Weight at midpoint and moment signs. 14422 tests inverse reasoning. In 150010 the intermediate load’s side of support is initially unknown. | P1 H. Keep main role. Remove “midspan” in 150010 because the point is at 36%. Teach pivot-side check. |
+| 14419 | — | Later. Two equilibria, swapping and eliminating arm ratio go beyond reading scales. | P0 H. Only after correcting balance. Keep as algebra extension. No basis for claims about all EGE history. |
+| 34599 | 93792, 14417 | Step 3. Eliminate hinge reaction, force at end. Main is a full FIPI example. 93792 changes numbers, 14417 changes unknown and uses rest. | P1 H. Keep 93792 for independent checking and 14417 to introduce inverse problems. Compare equilibrium and quasistatics. |
+| 86311 | r3306 | Step 4. Shaft moments. Main gives perpendicular force. r3306 requires optimizing arm and distinguishing rotation from counteraction. | P1 H. Main suitable. Ask about maximum moment for fixed force before winch. Plan shows rod and shaft in one plane, losing perspective practice. |
+| 94030 | 169712, 64973 | Step 5. L appears twice in main, b once in 169712, whose data recover 34599. In 64973 interior hinge changes weight arm and moment sign. | P0 H. Keep main. Use 169712 to check previous solution. After correction, assign 64973 separately to test transfer to changed pivot. |
+| r3418 | — | Extension. Only graph. Select state and extract value without needing entire function. | P0 H. Restore stop and graph, remove 400 N hint. Ask why initial point was chosen. |
+| 102953 | 27741, r51041 | Step 6. Tipping threshold and two trials. FIPI analysis confirms main. 27741 asks for difference, r51041 for fraction and recognition of missing data. | P0 H. Compare overhang, increment and fraction in one table. Until clarified use r51041 only as counterexample on data sufficiency. |
+| 64701 | r37904 | Step 7. Limiting mass for a given fraction. Same fractions and conversion factor in both. Length redundant. | P2 H. Use one for reinforcement and save other for delayed review with unit conversion. Separate step useful if inverse setup is difficult. |
+| 81710 | 171251, 189673 | Step 8. Corner pivot eliminates two forces. Relating left and right walls requires summing components. Both practice problems invert setup and measure from top. | P1 H. Main suitable. Require all three reactions. Solve one inverse in class and save other for independent checking. Clarify before calling a resit a main session. |
+| 97075 | 20560 | Step 9. Two components and reaction magnitude. No need for angle, pivot or moments. 20560 reverses component recovery order. | P1 H. Compare main with box. Remove angle requirement. Distinguish forces on vessel and rod. Explain how an edge differs from a flat wall. |
+| 14414 | 14415, 14416 | Extension. Ledge gives inclined normal. Identical data throughout. Solving 14414 gives 14416. Only vertical component remains for 14415. | P1 H. For guided practice use 14416 → 14414 → 14415 as one worked example. For independent assessment give only one card before discussion. |
+| r9099 | r9130 | Extension. Wall normal moment and friction through lower point. Angle and rounding differ. Both test increasing reaction as base moves away from wall. | P2 H. Predict reaction ratio before calculating. Ask whether friction suffices for rest to go beyond substitution. |
 
-## Проверка 12 связей
+## Review of 12 edges
 
-Стрелка означает «сначала источник, затем цель». Обязательность оценивается по знанию, без которого не воспроизвести предложенный способ решения. Эквивалентная подготовка возможна вне карты.
+Arrows mean source before target. Required knowledge is essential to reproduce the proposed method. Equivalent preparation outside the map is possible.
 
-| Из | В | Сейчас | Решение и основание |
+| From | To | Current | Decision and rationale |
 |---|---|---|---|
-| 14420 | 14423 | нужно | P1 В. Оставить. К двум моментам добавляется вес стержня. |
-| 14420 | 14419 | полезно | P2 С. Для начинающих сделать обязательной либо входной проверкой. Без двухплечего рычага оба уравнения не составить. |
-| 14420 | 86311 | нужно | P2 В. Оставить. Плечом становится радиус, предварительно разобрать касательную. |
-| 14423 | 34599 | нужно | P1 В. Оставить. Центр масс и нулевой момент реакции сохраняются при смене опоры. |
-| 34599 | 94030 | нужно | P1 В. Оставить. Нужна общая формула до выделения L. |
-| 34599 | r3418 | полезно | P2 В. Оставить. Аналогия действует при выбранной оси, график требует отдельной подготовки. |
-| 14423 | 102953 | нужно | P1 В. Оставить. Добавить понятие предельного положения равнодействующей. |
-| 102953 | 64701 | нужно | P2 С. Можно смягчить до полезной после освоения границы. Это две постановки одной формулы, фиксированная последовательность не обязательна. |
-| 34599 | 81710 | нужно | P1 С. Сохранить для текущего маршрута, но добавить проекции реакций и геометрию. Одного шарнира недостаточно. |
-| 81710 | 97075 | полезно | P1 В. Сохранить. В «Уметь заранее» заменить обязательный ящик на разложение вектора и контакт с кромкой. |
-| 81710 | 14414 | нужно | P1 С. Сохранить при нынешней последовательности. Выступ требует ещё одного навыка — построить наклонную нормаль. |
-| 81710 | r9099 | нужно | P2 С. Рассмотреть «полезно». Лестница может первой знакомить с наклонными плечами, поскольку не требует равенства двух горизонтальных реакций стенок. |
+| 14420 | 14423 | required | P1 H. Keep. Add rod weight to two moments. |
+| 14420 | 14419 | useful | P2 M. Require or pretest for beginners. Both equations need a two-arm lever. |
+| 14420 | 86311 | required | P2 H. Keep. Radius becomes arm. Cover tangent first. |
+| 14423 | 34599 | required | P1 H. Keep. Center of mass and zero reaction moment survive support change. |
+| 34599 | 94030 | required | P1 H. Keep. Need general formula before isolating L. |
+| 34599 | r3418 | useful | P2 H. Keep. Analogy holds for chosen pivot. Graph needs separate preparation. |
+| 14423 | 102953 | required | P1 H. Keep. Introduce limiting position of resultant. |
+| 102953 | 64701 | required | P2 M. May relax to useful after threshold mastery. Two forms of one formula need no fixed order. |
+| 34599 | 81710 | required | P1 M. Keep for current route, add reaction components and geometry. Hinge alone insufficient. |
+| 81710 | 97075 | useful | P1 H. Keep. Replace mandatory box prerequisite with vector resolution and edge contact. |
+| 81710 | 14414 | required | P1 M. Keep in current sequence. Ledge additionally requires drawing inclined normal. |
+| 81710 | r9099 | required | P2 M. Consider useful. Ladder can introduce inclined arms first since it needs no equality of two horizontal wall reactions. |
 
-**P1 В.** Предложить полезную связь 97075 → 14414 для нормали к гладкой кромке. В 81710 и r9099 добавить вход «перпендикуляр от оси к линии действия». В 86311 и r3418 оговорить квазистатику и для r3418 чтение осей графика. На шаге 6 ввести односторонность контакта. На шаге 9 отличать компоненты силы от отдельных сил.
+**P1 H.** Propose useful edge 97075 → 14414 for smooth-edge normal. Add perpendicular from pivot to line of action as prerequisite for 81710 and r9099. Specify quasistatics for 86311 and r3418 and graph axes for r3418. Introduce unilateral contact at step 6. Distinguish force components from separate forces at step 9.
 
-**P2 С.** Входы из динамики сейчас текстовые. Кандидаты из [карты №26](../../maps/26/data.js) по смыслу — 125663 для натяжения нити, 47412 для проекций и нормали, 18307 для границ покоя. Достаточны отдельные навыки, проходить полные задачи №26 заранее не требуется. Никаких связей в данных не добавлено.
+**P2 M.** Dynamics prerequisites are textual. Candidates from [map 26](../../maps/26/data.js) are 125663 for string tension, 47412 for components and normal, 18307 for limits of rest. Individual skills suffice without completing full #26 problems first. No edges added to data.
 
-## Охват
+## Coverage
 
-В режиме всех задач покрыты обе части равновесия, но нагрузка неравномерна. A — 6 карточек, B — 9, C — 5, D — 10. Шесть используют hinge, ещё пять посвящены двум опытам у края. Число карточек завышает разнообразие учебных действий. Из 17 практических карточек прямой повтор алгоритма особенно заметен у 93792, r37904, пары 171251/189673 и r9130. Остальные меняют вопрос, физические предпосылки либо являются этапами одного решения.
+All-problems mode covers both equilibrium conditions unevenly. A has 6 cards, B 9, C 5, D 10. Six use hinge and five cover two edge trials. Card count overstates skill diversity. Of 17 practice cards, direct algorithm repeats stand out in 93792, r37904, 171251/189673 and r9130. Others change question or assumptions or form parts of one solution.
 
-В [каталоге 275](https://phys-ege.sdamgia.ru/test?filter=all&category_id=275) нашлось семь головных задач с отметкой 1.3.1 или 1.3.2. Шесть представлены по содержанию — 3306, 3418, 9099, 25401 (27741), 26733 (34599), 51276 (189673). На странице 15 есть ещё [39935](https://phys-ege.sdamgia.ru/problem?id=39935) и её аналог [39961](https://phys-ege.sdamgia.ru/problem?id=39961). Это СтатГрад, 16.10.2024, ФИ2410101 и ФИ2410102. В данных карты нет объяснения их отсутствия. Нельзя заключать, что их обязательно следовало включать. Доля 6 из 7 относится к конкретному фильтру конкретного каталога на дату проверки, а не к вероятности на ЕГЭ.
+[Catalog 275](https://phys-ege.sdamgia.ru/test?filter=all&category_id=275) had seven main problems marked 1.3.1 or 1.3.2. Six are represented in substance (3306, 3418, 9099, 25401 (27741), 26733 (34599), 51276 (189673)). Page 15 also lists [39935](https://phys-ege.sdamgia.ru/problem?id=39935) and analogue [39961](https://phys-ege.sdamgia.ru/problem?id=39961), StatGrad 16.10.2024 FI2410101 and FI2410102. Map data neither explains their absence nor establishes a duty to include them. Six of seven applies only to that catalog filter on the review date. It cannot estimate exam probability.
 
-- **P1 В.** Решить судьбу предельного трения. В 39935 при угле α со стеной N = T = mg tan α, Fтр = mg, откуда μ tan α ≥ 1. Это интервал, в отличие от поиска одной реакции у лестницы. Есть проверяемый пример №22, но тренировочного происхождения.
-- **P2 С.** Как кандидаты для диагностики — реакция шарнира как искомая величина, наклонная внешняя сила, две разнесённые опоры и условие потери контакта. Первые навыки можно проверить устно на имеющихся схемах. [№25744](https://phys-ege.sdamgia.ru/problem?id=25744) иллюстрирует соседнюю более сложную постановку, автоматически включать её в №22 оснований нет.
-- **P2 С.** Проверить равновесие узла нитей без ненулевых моментов и давление нити на ось. [ID 10981](https://100points.ru/bank/ege/physics/kim-22/) показывает смежный сюжет. Сначала разграничить с динамикой, не расширять карту только ради рубрики другого сайта.
+- **P1 H.** Decide whether to cover limiting friction. In 39935 at angle α to wall, N = T = mg tan α, F_friction = mg, hence μ tan α ≥ 1. This yields an interval versus the ladder’s single reaction. Verifiable #22 example from practice.
+- **P2 M.** Consider diagnostic questions about unknown hinge reaction, inclined external force, two separated supports and loss of contact. Test initial skills orally on existing diagrams. [#25744](https://phys-ege.sdamgia.ru/problem?id=25744) illustrates a harder adjacent setup with no automatic case for inclusion in #22.
+- **P2 M.** Check equilibrium of a string junction without nonzero moments and string force on axle. [ID 10981](https://100points.ru/bank/ege/physics/kim-22/) illustrates a related setup. Define the boundary with dynamics first. Avoid expanding solely to match another site’s heading.
 
-## Исключённые
+## Exclusions
 
-| ID | Причина и проверка | Рекомендация |
+| ID | Reason and check | Recommendation |
 |---|---|---|
-| 201293 | Моменты применимы. При неподвижной позе и вертикальных реакциях x от стоп равен 1,60·50/70 ≈ 1,14 м. «При отжимании» не гарантирует покоя, показание весов может зависеть от ускорения. | P2 В. Сохранить исключение по решению преподавателя и неопределённости режима. Не называть чуждым статике. |
-| 14392 | Для призмы p = ρgh. Без принятой плотности сосны нет единственного числа. Сюжет о давлении, моментов не требует. | P2 В. Оставить вне данной карты по цели курса. |
-| 147699 | Тема равновесия подходит, но пути нити и крепления блока нет. При правом креплении 0,60 м из моментов x = 0,50−0,10 Fправ/Fлев. Без рисунка отношение сил неизвестно. | P2 В. Сохранить исключение как тренировочной. Если вернуться к отбору, сначала установить геометрию. |
+| 201293 | Moments apply. With stationary pose and vertical reactions x from feet equals 1.60·50/70 ≈ 1.14 m. During a push-up, acceleration can affect scale reading. | P2 H. Retain exclusion by teacher decision and uncertain regime. Acknowledge relevance to statics. |
+| 14392 | Prism pressure p = ρgh. Without assumed pine density no unique number. Pressure needs no moments. | P2 H. Keep outside this map given course aims. |
+| 147699 | Equilibrium fits but string path and pulley attachment missing. With right attachment at 0.60 m moments give x = 0.50−0.10 F_right/F_left. Force ratio unknown without diagram. | P2 H. Keep excluded as practice. Establish geometry before reconsidering. |

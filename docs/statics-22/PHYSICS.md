@@ -1,77 +1,77 @@
-# Статика №22. Разбор для преподавателя
+# Statics 22 teacher solutions
 
-[Сводка](SUMMARY.md) · [Источники](SOURCES.md) · [Рисунки](FIGURES.md) · [Методика](METHODOLOGY.md)
+[Summary](SUMMARY.md) · [Sources](SOURCES.md) · [Figures](FIGURES.md) · [Methodology](METHODOLOGY.md)
 
-Расчёт по карточкам на `d190930`. Ответы относятся к описанной модели. В колонке справа указаны необходимые оговорки и рекомендации. P0 — разобраться до выдачи, P1 — исправить при ближайшей редактуре, P2 — улучшение. В и С — высокая и средняя уверенность в рекомендации. Вычисления при указанных допущениях проверяет [verify.py](verify.py).
+Calculations use cards at `d190930`. Answers depend on the stated models. The right column gives caveats and recommendations. P0 resolve before assignment, P1 next edit, P2 improvement. H and M mean high and medium confidence in the recommendation. [verify.py](verify.py) checks calculations under these assumptions.
 
-Принято g = 10 м/с², стержни жёсткие, подвесы лёгкие, грузы точечные, опоры идеальные. Где это существенно и не задано, оговорка приведена отдельно. Силы в Н, моменты в Н·м, массы в кг и длины в м, кроме явно отмеченных г и см. Общий контроль для плоской системы — обе суммы проекций и сумма моментов равны нулю. Реакция гладкой поверхности нормальна к ней. Сила на опору противоположна силе на тело. Сила тяжести стержня приложена в середине **только при соответствующем распределении массы**. Если точность не задана, предпочтительна точная форма, десятичные значения ниже справочные.
+Assume g = 10 m/s², rigid rods, light suspensions, point loads and ideal supports. Material unstated assumptions appear below. Use N, N·m, kg and m unless g or cm are specified. For planar equilibrium, both component sums and the moment sum vanish. A smooth surface reacts normally. The force on a support opposes its force on the body. Rod weight acts at midpoint **only with appropriate mass distribution**. Prefer exact answers unless precision is specified. Decimals are for reference.
 
-## A. Выбор точки опоры
+## A. Choosing the support
 
-Пусть ось x идёт от левого конца. Для параллельных сил R = gΣmᵢ вверх. Относительно левого конца R x = gΣmᵢxᵢ. Независимая проверка — моменты относительно самой опоры. Реакция при этом исчезает.
+Measure x from the left end. For parallel forces R = gΣmᵢ upward. About the left end R x = gΣmᵢxᵢ. Independently take moments about the support to eliminate its reaction.
 
-| ID | Расчёт | Ответ | Оценка и действие |
+| ID | Calculation | Answer | Assessment and action |
 |---|---|---|---|
-| 14420 | От тяжёлого конца 3x = 1(1−x), R = 40. От левого конца координата 3/4. | 25 см от 3 кг | P1 В. «С разных сторон» не фиксирует подвес на концах. Уточнить концы и раздельные подвесы. Не путать искомое с координатой от m₁ в подсказке узла. |
-| 14421 | 3·0,25 = m₂·0,75, R = 40. | 1 кг | P1 В. Приняты подвес на первом конце и одна точка опоры. Множественное «опоры» допускает разные реакции и плечи. Указать цель равновесия. |
-| 14423 | 7x = 2(1−x) + (0,5−x), R = 100. Центр масс системы (2 + 0,5)/10. | 25 см от 7 кг | P1 В. Нужны концы и однородность. При центре стержня c вместо 0,5 получаем (2+c)/10. |
-| 14422 | 7·0,25 = 1·0,25 + m₂·0,75, R = 100. | 2 кг | P1 В. Указать одну опору, первый груз на конце, равновесие и центр масс. При c = 0,65 м вышло бы 1,8 кг. |
-| 150010 | 10,5x = 2·0,5 + 0,5·0,36 + 0,5·1. Проверка 7,5·0,16 = 2·0,34 + 0,5·0,20 + 0,5·0,84. R = 105. | 16 см от m₁ | P1 В. Уточнить однородность и крайние подвесы. Дать размер 36 см прямо от m₁. x меньше 36 см, момент m₂ направлен как у m₃. |
-| 14419 | После тарировки пустых весов Pa = 40b, Pb = 10a. Перемножение даёт P² = 400, a/b = 2 при этой нумерации. | 20 Н | P0 В. Назвать 40 и 10 Н весами гирь, уравновешивающих тело по очереди при перестановке. Собственный вес покоящегося тела от чашки не меняется. Без тарировки добавочный момент неизвестен. |
+| 14420 | From heavy end 3x = 1(1−x), R = 40. Coordinate from left 3/4. | 25 cm from 3 kg | P1 H. “On opposite sides” leaves positions open. Specify separate end suspensions. Distinguish unknown from node hint’s coordinate measured from m₁. |
+| 14421 | 3·0.25 = m₂·0.75, R = 40. | 1 kg | P1 H. Assume first suspension at end and single support. Plural supports allow other reactions and arms. State equilibrium goal. |
+| 14423 | 7x = 2(1−x) + (0.5−x), R = 100. System center of mass (2 + 0.5)/10. | 25 cm from 7 kg | P1 H. Require ends and uniformity. Rod center c instead of 0.5 gives (2+c)/10. |
+| 14422 | 7·0.25 = 1·0.25 + m₂·0.75, R = 100. | 2 kg | P1 H. Specify single support, first load at end, equilibrium and center of mass. At c = 0.65 m result would be 1.8 kg. |
+| 150010 | 10.5x = 2·0.5 + 0.5·0.36 + 0.5·1. Check 7.5·0.16 = 2·0.34 + 0.5·0.20 + 0.5·0.84. R = 105. | 16 cm from m₁ | P1 H. Specify uniformity and outer end suspensions. Give 36 cm directly from m₁. Since x < 36 cm, m₂ and m₃ moments act in the same sense. |
+| 14419 | After zeroing empty scales Pa = 40b, Pb = 10a. Multiplication gives P² = 400, a/b = 2 with these labels. | 20 N | P0 H. Identify 40 and 10 N as weights successively balancing the body after swapping sides. The resting body’s own weight is independent of pan. Without calibration there is an unknown extra moment. |
 
-Для весов реакция оси направлена вверх, в двух опытах равна весу прибора плюс 60 или 30 Н. Если обе записи составлены как «левый момент = правый», вторую можно записать 10a = Pb и делить уравнения. Само указание «делить» в узле допустимо при таком порядке.
+The pivot reaction acts upward and equals instrument weight plus 60 or 30 N in the two trials. Writing both equations as left moment = right moment gives 10a = Pb for the second. The node’s division instruction works in this order.
 
-## B. Шарнир, ворот и подъём
+## B. Hinge, winch and lifting
 
-В пяти однотипных задачах шарнир на левом конце, вверх действует F справа. Для горизонтального стержня FL = Mgb + mgL/2, Rᵧ = (M+m)g − F, Rₓ = 0. Проверка относительно правого конца даёт RᵧL = Mg(L−b) + mgL/2. При квазистатическом подъёме, пока стержень не вертикален, все плечи вертикальных сил содержат один и тот же косинус наклона. Малой скорости самой по себе недостаточно, пренебрегаем ускорениями и инерционными моментами. Сравнить с [демоверсией 2022](SOURCES.md), где это приближение оговорено в решении.
+Five related problems hinge at the left end with F upward at the right. For a horizontal rod FL = Mgb + mgL/2, Rᵧ = (M+m)g − F, Rₓ = 0. Check about the right end with RᵧL = Mg(L−b) + mgL/2. During quasistatic lifting before vertical, every vertical force arm shares the cosine of inclination. Low speed alone is insufficient. Neglect accelerations and inertial moments. Compare the [2022 sample](SOURCES.md) solution’s explicit approximation.
 
-| ID | Расчёт | Ответ | Оценка и действие |
+| ID | Calculation | Answer | Assessment and action |
 |---|---|---|---|
-| 34599 | F = 750·1,6/4 + 100/2, Rᵧ = 500. | 350 Н вверх | P2 В. Эталон для полного решения. Отдельно обосновать T ≈ Mg и квазистатику. |
-| 93792 | F = 800·1/4 + 200/2, Rᵧ = 700. | 300 Н вверх | P1 В. Сохранить как перенос. Объяснить смысл «медленно», а не утверждать строгое отсутствие ускорений. |
-| 14417 | Mg = (400−100)·4/1, Rᵧ = 1000. | 120 кг | P1 В. Точка приложения и знак силы читаются по схеме. Явно указать идеальный шарнир и правый конец при автономном использовании. |
-| 94030 | (350−100)L = 750·1, Rᵧ = 600. | 3 м | P1 В. Условие без рисунка не задаёт направления и точки F. При данном рисунке L > b и F > mg/2. |
-| 169712 | b = (350−50)·4/750, Rᵧ = 500. | 1,6 м | P2 В. Обратная к 34599. При заданной длине b — расстояние вдоль стержня, для горизонтального оно же плечо. |
-| 64973 | По рисунку (300−150)L = 1200, Rᵧ = 1200. По примечанию при крайних силах 1200 = 300(L−1)+300(L/2−1), Rᵧ = 1800. | 8 м по SVG или 4 м по примечанию | P0 В. Не давать до выбора геометрии. Рисунки в перепечатках 2017 и 2021 поддерживают второй случай, в решении 2021 дано 4. |
-| 86311 | T = 300, Fl = TR, l = 300·0,15/75. Обе силы на вал вниз, реакция оси 375 вверх по схеме. | 0,60 м | P1 В. Сила в плоскости вращения, касательно, нить без проскальзывания. На пространственном рисунке перпендикулярности одной рукоятке недостаточно. |
-| r3306 | Fl sin β = mgR = 75 Н·м. Минимум при sin β = 1, касательная противоположна вращению от груза. | 75 Н | P1 В. Нельзя задавать оптимальное направление в подсказке до решения. Реакция оси компенсирует векторную сумму F и тяги нити. |
-| r3418 | В момент отрыва при α = 0, F₀L = mgL/2, m = 2·400/10. Вертикальная реакция в оставшемся контакте равна 400, горизонтальная нулевая. | 80 кг при плавном начале | P0 В. Восстановить исходную переменную и опору. Нужен квазистатический подъём, при угловом ускорении возникает инерционный член и одной точки графика недостаточно. |
+| 34599 | F = 750·1.6/4 + 100/2, Rᵧ = 500. | 350 N up | P2 H. Model full solution. Justify T ≈ Mg and quasistatics separately. |
+| 93792 | F = 800·1/4 + 200/2, Rᵧ = 700. | 300 N up | P1 H. Keep for transfer. Interpret “slowly” without claiming exactly zero acceleration. |
+| 14417 | Mg = (400−100)·4/1, Rᵧ = 1000. | 120 kg | P1 H. Diagram gives force location and sign. Specify ideal hinge and right end for standalone use. |
+| 94030 | (350−100)L = 750·1, Rᵧ = 600. | 3 m | P1 H. Text alone lacks direction and point of F. With this figure L > b and F > mg/2. |
+| 169712 | b = (350−50)·4/750, Rᵧ = 500. | 1.6 m | P2 H. Inverse of 34599. For given length b measures along rod and equals the moment arm when horizontal. |
+| 64973 | Diagram (300−150)L = 1200, Rᵧ = 1200. Note with end forces 1200 = 300(L−1)+300(L/2−1), Rᵧ = 1800. | 8 m by SVG or 4 m by note | P0 H. Withhold until geometry chosen. Reprint figures in 2017 and 2021 support second case. 2021 solution gives 4. |
+| 86311 | T = 300, Fl = TR, l = 300·0.15/75. Both forces on shaft downward, axle reaction 375 up as drawn. | 0.60 m | P1 H. Tangential force in rotation plane, no string slip. In perspective, perpendicularity to handle alone is insufficient. |
+| r3306 | Fl sin β = mgR = 75 N·m. Minimum at sin β = 1, tangent opposes rotation due to load. | 75 N | P1 H. Never reveal optimal direction before solution. Axle reaction balances vector sum of F and string pull. |
+| r3418 | At lift-off α = 0, F₀L = mgL/2, m = 2·400/10. Remaining contact reaction 400 vertical, zero horizontal. | 80 kg for gradual start | P0 H. Restore original variable and support. Require quasistatic lifting. Angular acceleration adds inertia so one graph point no longer suffices. |
 
-**Проверки вне основной формулы.** Для 64973 относительно конца с грузом во втором случае 1800·1 = 300·4 + 300·2. В первом относительно свободного конца 1200·8 = 1200·7 + 300·4. Если груз установлен не на конце во втором случае, появляется дополнительная неизвестная. У ворота при повороте на dφ работа Fl dφ равна mgR dφ. Для балки при неподвижном нижнем конце F L dα = mg d[(L/2)sin α], так что F = 400 cos α. При h = L sin α это 400√(1−h²/L²). График от высоты физически возможен, но заменяет исходное задание. Реакция нижнего упора при наклоне имеет составляющие F sin α вправо и mg−F cos α вверх для исходного рисунка.
+**Independent checks.** For 64973 case two about the loaded end, 1800·1 = 300·4 + 300·2. For case one about the free end, 1200·8 = 1200·7 + 300·4. Moving the load off the end in case two adds an unknown. For winch rotation dφ, work Fl dφ equals mgR dφ. For the beam with fixed lower end F L dα = mg d[(L/2)sin α], hence F = 400 cos α. At h = L sin α this becomes 400√(1−h²/L²). A height plot is physically possible but changes the original task. In the original figure the inclined beam’s lower stop reaction has components F sin α right and mg−F cos α up.
 
-## C. У края стола
+## C. Table edge
 
-Пусть L — длина однородной линейки, x — **полный** свес, M — её масса, m — масса точечного груза над концом. Опора под линейкой может дать только направленную вверх реакцию (M+m)g. Её линия проходит через общий центр масс. Он не должен выйти за край, т.е. (ML/2+mL)/(M+m) ≤ L−x. Независимо из моментов у края M(L/2−x) ≥ mx. Только на границе x/L = M/[2(M+m)]. Для первого опыта при предельном m₁ и x = L/4 выходит M = m₁. В остальных положениях результирующая реакции вообще не обязана проходить через край.
+Let L and M be uniform ruler length and mass, x the **total** overhang and m a point load over the end. Support below supplies only upward reaction (M+m)g through the combined center of mass. This center must stay within the edge, so (ML/2+mL)/(M+m) ≤ L−x. Independently, moments about the edge give M(L/2−x) ≥ mx. Only at the limit does x/L = M/[2(M+m)]. In trial one with limiting m₁ and x = L/4, M = m₁. Elsewhere the resultant reaction need not pass through the edge.
 
-| ID | Расчёт | Ответ | Оценка и действие |
+| ID | Calculation | Answer | Assessment and action |
 |---|---|---|---|
-| 102953 | M = 250 г, x₂ = 60·250/(2·375) см, x₁ = 15 см. | 20 см полный свес | P1 В. В ФИПИ явно дан такой ответ. Если прочитать как дополнительный сдвиг, получится 5 см. Спросить максимальный полный свес. |
-| 27741 | M = 250 г, x₂ = 30 см, x₁ = 22,5 см. | 7,5 см дополнительно | P1 В. Считать от первого положения. После упомянутого сдвига «на некоторое расстояние» остаток хода без его величины неизвестен. |
-| r51041 | x₁ = 12 см, M ≥ 250 г. Если 250 г — максимум, x₂ = 16 см. Иначе зависит от M. | Условно 1/3 длины | P0 В. Заменить в первом опыте на «максимальная масса равна 250 г». Без этого единственного ответа нет. |
-| 64701 | M = 100 г. При x₂ = L/3 имеем m₂ = M·(L/6)/(L/3). | 50 г | P1 В. Подчеркнуть, что 1/3 — полный второй свес. Длина 90 см сокращается. |
-| r37904 | M = 0,25 кг. На границе m₂ = M/2. | 0,125 кг | P1 В. Уточнить однородность и что выдвигают четверть длины доски. Сохранить как тренировку единиц. |
+| 102953 | M = 250 g, x₂ = 60·250/(2·375) cm, x₁ = 15 cm. | 20 cm total overhang | P1 H. Explicit FIPI answer. Additional displacement would give 5 cm. Ask for maximum total overhang. |
+| 27741 | M = 250 g, x₂ = 30 cm, x₁ = 22.5 cm. | 7.5 cm additional | P1 H. Measure from first position. After shifting “some distance”, remaining travel depends on that unspecified shift. |
+| r51041 | x₁ = 12 cm, M ≥ 250 g. If 250 g is maximum, x₂ = 16 cm. Otherwise depends on M. | Conditionally 1/3 of length | P0 H. Specify “maximum mass is 250 g” in trial one. Otherwise no unique answer. |
+| 64701 | M = 100 g. At x₂ = L/3, m₂ = M·(L/6)/(L/3). | 50 g | P1 H. Emphasize 1/3 is total second overhang. Length 90 cm cancels. |
+| r37904 | M = 0.25 kg. At limit m₂ = M/2. | 0.125 kg | P1 H. Specify uniformity and extension by one quarter of board length. Keep for unit practice. |
 
-В 102953, 27741, 64701, r37904 принято обычное экзаменационное чтение «не более» как **точной границы**, что лучше сказать прямо. Во всей пятёрке при неизвестном центре масс данных в общем случае недостаточно. Для r51041 даже однородная линейка массой 500 г выдержит в первом опыте 250 г, а во втором даёт 2/5 длины (19,2 см). Это контрпример к выводу M = 250 г в [решении площадки](https://phys-ege.sdamgia.ru/problem?id=51041). Доля 1/3 гарантирована при любом M ≥ 250 г и минимальна среди предельных долей. Вопрос о максимуме для конкретной линейки иной. Вывод относится к доступной записи, подлинного КИМ этого дня нет.
+For 102953, 27741, 64701 and r37904, read “no more than” in the usual exam sense as an **exact limit**. Say this explicitly. For all five, an unknown center of mass generally leaves insufficient data. In r51041 even a uniform 500 g ruler supports 250 g in trial one and gives 2/5 of its length (19.2 cm) in trial two. This counters M = 250 g in the [site solution](https://phys-ege.sdamgia.ru/problem?id=51041). A fraction of 1/3 is guaranteed for any M ≥ 250 g and is the smallest limiting fraction. The maximum for a particular ruler is a different question. This conclusion covers the available record. The actual paper for that day is missing.
 
-## D. Два контакта
+## D. Two contacts
 
-В ящике от верхнего конца до подвеса x, от нижнего s = L−x. Левая стенка толкает вправо, правая влево, дно вверх. Из проекций Nл = Nпр = N и Nд = mg. Взяв моменты внизу, получаем N L cos α = mg s sin α, где α отсчитывается от вертикали. Проверка относительно верхнего конца даёт mg L sin α = N L cos α + mg x sin α. Угол 30° не означает, что горизонтальное плечо равно L cos 30°.
+In the box, suspension distance from top is x and from bottom s = L−x. Left wall pushes right, right wall left, bottom up. Components give N_left = N_right = N and N_bottom = mg. Taking moments at bottom gives N L cos α = mg s sin α, with α from vertical. About the top, mg L sin α = N L cos α + mg x sin α. At 30° the horizontal arm is not L cos 30°.
 
-| ID | Расчёт | Ответ | Оценка и действие |
+| ID | Calculation | Answer | Assessment and action |
 |---|---|---|---|
-| 81710 | s = 2, L = 3, N = 50·(2/3)tan 60°, Nд = 50. | 100√3/3 Н ≈ 57,74 Н | P2 В. Подвес отсчитан снизу. Для проверки не требовать округления до 58 Н. |
-| 171251 | x = 2(1−15√3/50), Nд = 50. | 2−0,6√3 м ≈ 0,961 м | P1 В. Не остановиться на s ≈ 1,039 м. Из рисунка x не измерять. |
-| 189673 | x = 4(1−7,5√3/20), Nд = 20. | 4−1,5√3 м ≈ 1,402 м | P2 В. 1,4 м у площадки — приближение. Проверить 0 < x < L. |
-| 97075 | В B реакция влево и вверх. В C вправо и вверх, Cₓ = 0,3, Cᵧ = √(0,5²−0,3²) = 0,4. mg = 0,6+0,4. | 1 Н | P1 В. Указать сторону нормали к стержню по контакту с кромкой. Искать силу, не массу. |
-| 20560 | mg = 1, Cᵧ = 1−0,6 = 0,4. Модуль Bₓ = Cₓ = √(0,5²−0,4²). | 0,3 Н | P1 В. Для действия на сосуд знак противоположен. Угол и длина не нужны. |
-| 14416 | AB = 1,75/cos 45°. Nᵦ AB = 700·1,25 sin 45°. | 250 Н | P1 В. B — гладкая кромка под балкой, реакция вверх и влево по нормали к балке. AB ≈ 2,475 м меньше 2,5 м. |
-| 14414 | Из тех же моментов Nᵦ = 250. По горизонтали T = Nᵦ cos 45° вправо. | 125√2 Н ≈ 176,78 Н | P1 В. Верёвка горизонтальна и закреплена в A. При смещении от A её момент пришлось бы учесть. |
-| 14415 | Nп = 700−250 sin 45°, вверх. | (700−125√2) Н ≈ 523,22 Н | P1 В. Проверить Nп > 0. Силу на выступ нельзя целиком вычесть из веса. |
-| r9099 | N L cos 60° = 200·(L/2) sin 60°. Трение равно N и направлено к стене, реакция пола по нормали 200. | 100√3 Н ≈ 173,21 Н | P1 В. Покой возможен при μₛ ≥ √3/2. В «Решу ЕГЭ» 173 Н, точность в условии не задана. |
-| r9130 | N = 100 tan 30°, нормаль пола 200, трение к стене равно N. | 100/√3 Н ≈ 58 Н до целого | P2 В. Нужно μₛ ≥ 1/(2√3). Округлить только в конце. |
+| 81710 | s = 2, L = 3, N = 50·(2/3)tan 60°, N_bottom = 50. | 100√3/3 N ≈ 57.74 N | P2 H. Suspension measured from bottom. Do not require rounding to 58 N. |
+| 171251 | x = 2(1−15√3/50), N_bottom = 50. | 2−0.6√3 m ≈ 0.961 m | P1 H. Continue beyond s ≈ 1.039 m. Never measure x from figure. |
+| 189673 | x = 4(1−7.5√3/20), N_bottom = 20. | 4−1.5√3 m ≈ 1.402 m | P2 H. Site’s 1.4 m is approximate. Check 0 < x < L. |
+| 97075 | B reacts left and up. C right and up, Cₓ = 0.3, Cᵧ = √(0.5²−0.3²) = 0.4. mg = 0.6+0.4. | 1 N | P1 H. Choose normal side from rim contact. Find force, not mass. |
+| 20560 | mg = 1, Cᵧ = 1−0.6 = 0.4. Magnitude of Bₓ = Cₓ = √(0.5²−0.4²). | 0.3 N | P1 H. Reverse sign for force on vessel. Angle and length unnecessary. |
+| 14416 | AB = 1.75/cos 45°. Nᵦ AB = 700·1.25 sin 45°. | 250 N | P1 H. B is a smooth edge below beam, reaction up and left normal to beam. AB ≈ 2.475 m < 2.5 m. |
+| 14414 | Same moments give Nᵦ = 250. Horizontally T = Nᵦ cos 45° right. | 125√2 N ≈ 176.78 N | P1 H. Horizontal rope attached at A. Offset would require including its moment. |
+| 14415 | N_floor = 700−250 sin 45°, up. | (700−125√2) N ≈ 523.22 N | P1 H. Check N_floor > 0. Only the vertical component reduces floor load. |
+| r9099 | N L cos 60° = 200·(L/2) sin 60°. Friction equals N toward wall, floor normal 200. | 100√3 N ≈ 173.21 N | P1 H. Rest possible for μₛ ≥ √3/2. Reshu EGE gives 173 N. No precision specified. |
+| r9130 | N = 100 tan 30°, floor normal 200, friction N toward wall. | 100/√3 N ≈ 58 N rounded to integer | P2 H. Require μₛ ≥ 1/(2√3). Round only at end. |
 
-**Дополнительный контроль.** В банке из направления нормали (0,6, 0,8) следует единичное направление BA (−0,8, 0,6). Моменты около B дают 0,5·BC = 1·0,8·BA/2, то есть BC/BA = 0,8. Это реализуемо, но наклон на схеме условен. Для выступа берём моменты в B, где горизонтальная проекция AB равна высоте H. Тогда Nп H = TH + 700(H−1,25/√2). Вместе с Nп + T = 700 получаем тот же T. Для лестницы через верхнюю точку сумма моментов даёт (200−100)L sin α = Fтр L cos α. Реакция стены направлена от стены. Шероховатость сама по себе не гарантирует покоя, значение μ не нужно для вычисления N при заданном покое.
+**Additional checks.** For the jar, normal direction (0.6, 0.8) implies unit BA (−0.8, 0.6). Moments about B give 0.5·BC = 1·0.8·BA/2, so BC/BA = 0.8. Feasible, though diagram slope is schematic. For the ledge, take moments at B where horizontal projection of AB equals height H. Thus N_floor H = TH + 700(H−1.25/√2). With N_floor + T = 700 this gives the same T. For the ladder, moments at top give (200−100)L sin α = F_friction L cos α. Wall reaction points away from wall. Roughness alone cannot ensure rest. Given rest, calculating N needs no μ.
 
-## Граница применения
+## Scope
 
-Все 30 карточек разобраны по текущим данным. Числовой результат при допущениях не гарантирует однозначности текста. Для №22 нужны модель, физические законы, вычисления и размерный ответ (для доли — безразмерный). Для старых коротких задач это дополнительное учебное требование. Разбор исключений и пригодность каждого узла — в [методике](METHODOLOGY.md).
+All 30 cards use current data. A numerical result under assumptions cannot guarantee unambiguous wording. For #22 require a model, physical laws, calculations and an answer with units (fractions dimensionless). This adds a teaching requirement for older short problems. See [methodology](METHODOLOGY.md) for exclusions and node suitability.

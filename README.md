@@ -1,19 +1,19 @@
-# Карты задач ЕГЭ по физике
+# Physics EGE problem maps
 
-[Открыть сайт](https://ddphys-roadmap.beautifulflair1.chatgpt.site) · [Локальная главная страница](index.html)
+[Open the site](https://ddphys-roadmap.beautifulflair1.chatgpt.site) · [Local catalog](index.html)
 
-Каталог объединяет две интерактивные карты для подготовки занятий. Скачайте репозиторий целиком и откройте `index.html` в браузере. Для локального сервера выполните `python -m http.server 8000` из корня и откройте `http://localhost:8000`.
+Use these interactive maps to plan lessons for Russia’s Unified State Exam (EGE). Download the whole repository and open `index.html` in a browser. To serve it locally, run `python -m http.server 8000` from the repository root and visit `http://localhost:8000`.
 
-| Карта | Содержание |
-| --- | --- |
-| [№22 · Статика](maps/22/statics.html) | 30 задач в 13 узлах, ещё 3 исключены и сохранены в реестре |
-| [№26 · Динамика](maps/26/dynamics.html) | 85 задач в 43 узлах, ещё 34 исключены и сохранены в реестре |
+| Map | Included | Excluded but listed in the register |
+| --- | --- | --- |
+| [22 · Statics](maps/22/statics.html) | 30 problems in 13 nodes | 3 |
+| [26 · Dynamics](maps/26/dynamics.html) | 85 problems in 43 nodes | 34 |
 
-По ссылке «Все карты» в шапке каждой карты можно вернуться к выбору задания.
+Use the “All maps” link in either map’s header to return to the catalog.
 
-## Где что лежит
+## Repository guide
 
-- `index.html` и `assets/catalog.css` отвечают за меню.
-- В `maps/22/data.js` хранятся задачи, узлы и связи статики. В `maps/22/fig/` находятся схемы. 11 рисунков взяты из файлов проекта, ещё для 19 задач схемы построены по условиям. Категории источников предварительные.
-- В `maps/26/` лежат страница динамики, данные и код интерфейса. [Заметки по динамике](docs/dynamics-26.md) описывают отбор и пополнение задач.
-- [Материалы для статики №26](docs/statics-26.md) относятся к будущей карте. Подборки задач по этому разделу пока нет.
+- `index.html` and `assets/catalog.css` define the menu.
+- `maps/22/data.js` holds the statics problems, nodes and edges. Of the 30 problems, 11 use figures from project files and 19 use diagrams drawn from the statements. See `maps/22/fig/`. Source categories are provisional.
+- `maps/26/` contains the dynamics page, data and interface code. See [selection and expansion notes](docs/dynamics-26.md).
+- [Statics 26](docs/statics-26.md) is planned. We still need the problem set.

@@ -1,77 +1,81 @@
-# Промпт: карта задач №26 ЕГЭ по физике, статика
+# Prompt for a Physics EGE Statics 26 map
 
-Подготовь карту по статике для преподавателя, используя карту динамики как образец. Сначала покажи инвентаризацию банка и предложи ветки. Уточни спорные задачи и согласуй состав веток до сборки. Отвечай кратко, эмодзи используй по минимуму.
+Prepare a statics map for the teacher using the dynamics map as a model. Show the bank inventory and propose branches first. Resolve disputed problems and agree on branch contents before building. Keep replies short and emoji rare.
 
-## 1. Что приложено
+## 1. Inputs
 
-Файлы в корне проекта roadmap и в папке sources:
+Use these files in the roadmap project and `sources/`.
 
-1. [Карта динамики](../maps/26/dynamics.html) — рабочий референс. Изучи обзор веток, общую карту, карточки с условиями и рисунками, связи с объяснениями, маршруты, поиск, легенду, реестр и подсказку при первом открытии. Данные находятся в `window.MAP_DATA`.
-2. [README.md](../README.md) — решения преподавателя, правила отбора и текущее состояние.
-3. [PDF ранее исключённых задач](../sources/excluded-original.pdf) — справочный материал по динамике. Актуальный статус каждой задачи смотри в HTML.
-4. Отдельно преподаватель передаст PDF банка задач № 26 по статике. Для инвентаризации используй условия, строки источников, рисунки и ссылки в аннотациях PDF.
+1. Study the [working dynamics map](../maps/26/dynamics.html), including the branch overview, full map, statement and figure cards, explained dependencies, routes, search, legend, register and first-visit hint. Data is in `window.MAP_DATA`.
+2. Check [README.md](../README.md) for teacher decisions, selection rules and current status.
+3. Use the [PDF of previously excluded problems](../sources/excluded-original.pdf) as a dynamics reference. Check the HTML for each problem’s current status.
+4. The teacher will provide a separate Statics 26 bank PDF. Use its statements, source lines, figures and annotation links for the inventory.
 
-## 2. Задача
+## 2. Scope
 
-Составить такую же карту для статики: те же ветки-модели, узлы-задачи, зависимости между ними, маршруты, источники. Только статика: равновесие тел, моменты сил, опоры, шарниры, лестницы, рычаги, центр масс, опрокидывание и скольжение. Динамику и законы сохранения в эту карту не включай. Если в PDF попадётся не статика, покажи мне список и спроси.
+Use the same model-based branches, problem nodes, dependencies, routes and sources. Cover only statics, including equilibrium, moments of forces, supports, hinges, ladders, levers, centers of mass, tipping and sliding. Exclude dynamics and conservation laws. List any off-topic PDF problems and ask me about them.
 
-Скорее всего, статика опирается на навыки из динамики (проекции сил, предел трения покоя, нить и блок, сила нормальной реакции). Такие входы пометь в карточке как «вход из динамики» с названием узла из динамической карты. Линии между двумя картами не рисуй.
+Statics likely depends on dynamics skills such as resolving forces, limiting static friction, strings and pulleys, and normal reactions. Mark each such prerequisite on the card as an input from dynamics and name the dynamics node. Do not draw lines between maps.
 
-## 3. Что делать, по шагам
+## 3. Procedure
 
-### Шаг 1. Инвентаризация
-Извлеки из PDF каждую задачу: ID, номер в подтеме, текст условия, строку источника, ссылку на оригинал, рисунки. Покажи мне сводку: сколько задач, какие источники встречаются, какие подтемы, есть ли дубли и не статика. Для привязки рисунков к ID используй маркеры «#ID» и «Сообщить».
+### Step 1. Inventory
 
-### Шаг 2. Отбор по моим правилам
-- Исключаются задачи, у которых в источнике указаны олимпиады (Физтех, Всероссийская, Курчатов, Росатом, Ломоносов и подобные) и вступительные экзамены вузов (МФТИ, ДВИ МГУ). Это делаем автоматически по строке источника.
-- Потом по каждой задаче без источника или с олимпиадным источником проверь поиском в интернете, не встречается ли она на ЕГЭ-ресурсах. Одна и та же задача может быть и в олимпиаде, и на ЕГЭ. Укажи, какие источники удалось проверить.
-- Если задача олимпиадная, но конструкция есть в материалах ФИПИ, не решай сам: покажи мне и спроси.
-- Решу ЕГЭ: у каждой найденной страницы смотри тип. Если «Д29» (или другое старое обозначение), это устаревший прототип, не №26. Если «Тип 26», это современная нумерация. Если на странице указан экзамен (дата, волна), укажи его.
-- Для сверки используй открытый банк ФИПИ, демоверсии и рекомендации по итогам ЕГЭ. Если нужный документ недоступен, укажи, какой PDF нужен от преподавателя.
+Extract every problem’s ID, subtopic number, statement, source line, original link and figures. Use the `#ID` and “Report” markers in the PDF to match figures to IDs. Summarize the count, sources, subtopics, duplicates and off-topic problems.
 
-### Шаг 3. Категории источников (мои три категории)
-1. ФИПИ и составители экзамена: реальные экзамены с указанными годом и волной, демоверсии, ЕГКР, сборники Демидовой. Опора наверняка.
-2. Архив и сомнительные: архивные задачи Решу ЕГЭ (в том числе Д29), тренировочные варианты, источник не найден, но задача есть в банках. Конструкция вероятна.
-3. Найдено только в олимпиадах и на вступительных: на ЕГЭ-сайтах не найдено. Сохраняй ID и причину исключения в третьем списке.
+### Step 2. Apply my selection rules
 
-Строгость:
-- Метка «реальный экзамен» только при указанных году и варианте. «Найдено поиском» экзаменом не считается.
-- Категорию 1 присваивай только по исходному PDF или по документам ФИПИ. Находки из интернета в категорию 1 автоматически не переводи. Пока нет сверки с ФИПИ, помечай разметку как предварительную.
+- Automatically exclude problems whose source line names an olympiad (Phystech, All-Russian, Kurchatov, Rosatom, Lomonosov or similar) or university entrance exam (MIPT, MSU additional entrance test).
+- Then search EGE sites for every unsourced or olympiad problem. A problem can appear in both. Report which sources you verified.
+- If an olympiad problem’s setup appears in FIPI material, show me and ask before deciding.
+- On every Reshu EGE page, check the type. D29 or another old designation means an obsolete prototype. Type 26 uses current numbering. Record any exam date and session listed.
+- Check the FIPI open bank, sample papers and post-exam recommendations. If a document is unavailable, identify the PDF the teacher must supply.
 
-Выпуск:
-- Три списка по категориям (отдельные md-файлы).
-- Одна HTML-карта с переключателем «Подтверждённые / С сомнительными»: в первом режиме показывай задачи категории 1, во втором добавляй категорию 2. Проверяй категорию каждой задачи, включая варианты для практики. В референсе переключатель лишь приглушает узлы по категории главной задачи. Категория 3 в карте не участвует.
+### Step 3. Assign my three source categories
 
-### Шаг 4. Структура карты
-- Ветки: сначала предложи свои по реальным задачам, не навязывай заранее. Возможные ветки как гипотеза: условие равновесия сил, моменты сил и рычаг, стержень на шарнире или на нити, лестница у стены с трением, опрокидывание или скольжение, центр масс составных тел, блоки и полиспасты в равновесии. Согласуй список веток со мной, потом строй.
-- Узлы: один узел это одна ключевая модель или приём, у узла главная задача и несколько вариантов (практика). Поля узла: название, ветка, маршрут (основной, расширенный, можно отложить), порядок для основного маршрута, сложность 1 до 5 с объяснением, модель, приём, зачем нужна, что уметь заранее, новая идея, что сложнее, почему так в маршруте.
-- Связи: обязательная (req) или полезная (use), у каждой текстовое объяснение. Внутри ветки связи можно, между ветками только действительно нужные. Не перегружай схему линиями.
-- Основной маршрут: упорядоченная цепочка, где обязательные предпосылки всегда стоят раньше.
-- Не включай в карту решения, ответы, прогресс учеников. Обоснование применимости законов пока не учитываем.
+1. **FIPI and exam authors.** Reliable core material from real exams with year and session, sample papers, EGKR assessments and Demidova collections.
+2. **Archival or uncertain.** Archived Reshu EGE problems (including D29), practice papers and bank problems with no identified source. The setup is plausible.
+3. **Olympiad or entrance exam only.** No match on EGE sites. Keep IDs and exclusion reasons in the third list.
 
-### Шаг 5. Данные и проверки
-Формат данных тот же, что в референсе (`window.MAP_DATA`: meta, branches, nodes, edges, tasks). У задач и узлов есть категория `cat` (1, 2 или 3). Перед сборкой прогони проверки:
-- нет дублей ID, каждая включённая задача принадлежит ровно одному узлу;
-- исключённые и категории 3 не используются в узлах;
-- все связи ссылаются на существующие узлы, нет циклов среди обязательных;
-- у основного маршрута нет пропусков в порядке, обязательные предпосылки основных узлов тоже основные и стоят раньше;
-- у каждой связи есть объяснение;
-- нет длинных тире в текстах;
-- у каждой включённой задачи есть условие и ссылка на оригинал.
+A real exam label requires both year and paper. A search hit alone does not qualify. Assign category 1 only from the original PDF or FIPI documents. Never promote web finds automatically. Mark classifications provisional pending FIPI checks.
 
-### Шаг 6. Оформление (как в референсе)
-- Условия задач берутся дословно из PDF, рядом рисунок, метка источника и ссылка «Открыть оригинал».
-- В картах и текстах нигде не упоминается Школково (кроме самой ссылки на оригинал). Фирменный зелёный из рисунков Школково заменяется на синий (перекраска оттенков зелёного в синий, квантование палитры).
-- У каждой ветки своя иллюстрация (SVG, цвета из токенов страницы), единые заголовки ветки в её цвете, в карточке задачи миниатюра рисунка.
-- Минимализм без вида дешёвого прототипа, без «нейрослопа». Светлая и тёмная темы.
-- Плавное масштабирование и перемещение (колесо, перетаскивание, щипок), текст не выделяется при перетаскивании, клик после перетаскивания не открывает карточку.
-- Внутри файла все библиотеки (например, dagre для раскладки графа) должны быть встроены, чтобы карта работала без интернета.
+Produce three separate Markdown lists and one HTML map with two modes. “Confirmed” shows category 1. “Include uncertain” adds category 2. Check every problem’s own category, including practice variants. The reference only dims nodes by their main problem’s category. Keep category 3 off the map.
 
-### Шаг 7. Проверка и выдача
-- Протестируй в браузере (Playwright): нет ошибок скриптов, переключатель категорий, маршруты, поиск, карточки, мобильная ширина, скриншоты ключевых экранов посмотри глазами на пересечения и обрезания.
-- Выдай: одну автономную HTML-карту, три списка по категориям, обновлённый README с состоянием раздела и открытыми вопросами.
-- Скажи отдельно, что осталось неподтверждённым и что нужно от меня.
+### Step 4. Design the map
 
-## Что дальше
+- Propose branches from actual problems. Possibilities include force equilibrium, moments and levers, hinged or suspended rods, a ladder against a wall with friction, tipping versus sliding, composite centers of mass, and pulleys and tackle in equilibrium. Agree on branches with me before building.
+- Each node teaches one key model or technique through a main problem and practice variants. Include title, branch, route (core, extended or deferrable), core order, difficulty from 1 to 5 with rationale, model, technique, purpose, prerequisites, new idea, added difficulty and reason for route placement.
+- Explain each required (`req`) or useful (`use`) edge. Within-branch links are fine. Link branches only when needed. Avoid clutter.
+- Order the core route so required prerequisites always come first.
+- Omit solutions, answers and student progress. For now, disregard justification of why laws apply.
 
-Получить PDF банка задач №26 по статике, провести инвентаризацию и согласовать состав веток с преподавателем.
+### Step 5. Check the data before building
+
+Use the reference schema (`window.MAP_DATA` with `meta`, `branches`, `nodes`, `edges`, `tasks`). Give problems and nodes a `cat` of 1, 2 or 3.
+
+- IDs are unique. Every included problem belongs to exactly one node.
+- No node uses an excluded or category 3 problem.
+- All edge endpoints exist. Required edges form no cycles.
+- Core order has no gaps. All required prerequisites of core nodes are earlier core nodes.
+- Every edge has an explanation.
+- Text contains no em dashes.
+- Every included problem has a statement and original link.
+
+### Step 6. Match the reference design
+
+- Copy statements verbatim from the PDF. Show the figure, source label and “Open original” link alongside.
+- Never mention Shkolkovo in maps or text except in the original link. Convert its branded green shades to blue in figures and quantize the palette.
+- Give each branch an SVG illustration using page color tokens. Style branch headings consistently in the branch color. Include a figure thumbnail on each problem card.
+- Use a polished minimal design with light and dark themes. Avoid a cheap prototype look and generic AI clutter.
+- Support smooth zoom and pan by wheel, drag and pinch. Prevent text selection during drags and card openings on clicks immediately after dragging.
+- Embed all libraries, including any graph layout library such as dagre, in the file for offline use.
+
+### Step 7. Test and deliver
+
+Use Playwright to check for script errors and test the category switch, routes, search, cards and mobile widths. Visually inspect screenshots of key views for overlap and clipping.
+
+Deliver one standalone HTML map, three category lists and an updated README with section status and open questions. Report unconfirmed items and what you need from me separately.
+
+## Next steps
+
+Get the Statics 26 bank PDF, take inventory and agree on branch contents with the teacher.
