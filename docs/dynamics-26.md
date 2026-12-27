@@ -16,7 +16,7 @@ Originally, 32 problems had exam labels and 53 were archival or uncertain. The m
 
 ## Next steps
 
-Review the [119-problem audit](dynamics-26/README.md) and agree on the category 1 criterion and selection changes. Distinguish matching statements from similar models. A real exam label requires a year and paper. D29 denotes an archival prototype.
+Review the [119-problem audit](dynamics-26/README.md) and agree on the category 1 criterion and selection changes. Check the exact paper code, requested quantity and units against the statement. Distinguish a friction coefficient (dimensionless) from a friction force (N), and wall contact force (N) from pressure (Pa). In mass ratios, 2m means twice mass m. Distinguish matching statements from similar models. A real exam label requires a year and paper. Д29 denotes an archival prototype.
 
 Of six unlabeled problems, 47218 has an original olympiad source and 60888 a secondary publication. Keep searching for 37589, 87048, 19941 and 53846.
 

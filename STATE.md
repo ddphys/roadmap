@@ -1,6 +1,6 @@
 # Project status
 
-Current as of 2026-12-26, Statics 22 and Dynamics 26 checked against `c613827` on `main`. Statics 26 follows the 2026-12-04 summary.
+Current as of 2026-12-26, Statics 22 and Dynamics 26 checked against `01b3ecf` on `main`. Statics 26 follows the 2026-12-04 summary.
 
 ## Workstreams
 

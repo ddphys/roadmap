@@ -19,11 +19,11 @@ Headings use bank IDs. Map labels below quote the original records. Each publica
 **Finding 5 · Secondary source match.** Confidence is medium.
 
 - [Shabalin et al. · problem archive · 2011 · paper / group 01-2 · № С2](https://sverh-zadacha.ucoz.ru/ege/shabalin/mehanika/mehanika.html) — match (secondary source).
-- [Reshu EGE · Type D29 C2 · № 7984](https://phys-ege.sdamgia.ru/problem?id=7984) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 7984](https://phys-ege.sdamgia.ru/problem?id=7984) — match (secondary source).
 - [Reshu EGE · Type 26 · № 25727](https://phys-ege.sdamgia.ru/problem?id=25727) — match (secondary source).
 - [Mechanics C · archive · № 29](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — match (secondary source).
 
-μ=0.1 and 45→30° match. C2 omits justification. The archive gives 2011 paper 01-2 and D29 #7984 reserve day 24.06.2016 paper 2. Neither settles 2012.
+μ=0.1 and 45→30° match. С2 omits justification. The archive gives 2011 paper 01-2 and Д29 #7984 reserve day 24.06.2016 paper 2. Neither settles 2012.
 
 **Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
@@ -38,7 +38,7 @@ Headings use bank IDs. Map labels below quote the original records. Each publica
 **Finding 2 · Numerical variant.** Confidence is medium.
 
 - [Shabalin et al. · problem archive · 2011 · paper / group 01-2 · № С2](https://sverh-zadacha.ucoz.ru/ege/shabalin/mehanika/mehanika.html) — numbers (secondary source).
-- [Reshu EGE · Type D29 C2 · № 7984](https://phys-ege.sdamgia.ru/problem?id=7984) — numbers (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 7984](https://phys-ege.sdamgia.ru/problem?id=7984) — numbers (secondary source).
 - [Reshu EGE · Type 26 · № 25727](https://phys-ege.sdamgia.ru/problem?id=25727) — numbers (secondary source).
 - [Mechanics C · archive · № 29](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — numbers (secondary source).
 
@@ -50,7 +50,7 @@ Prototype μ=0.1 and 45→30° versus 0.2 and 60→45° here. Same question and 
 
 ### ID 186552
 
-**Sliding off a board, find friction** · 07-05 · main · #186552 “Block sliding off board”
+**Block sliding off a board, find the coefficient of friction** · 07-05 · main · #186552 “Block sliding off board”
 
 **Map · 1.** ЕГЭ 2026 резервная волна, Центр
 
@@ -66,7 +66,7 @@ The 22.06.2026 reserve entry cites Shkolkovo. Both use 2 kg and 8 N with similar
 
 ### ID 158831
 
-**4 kg board, minimum friction** · 07-08 · practice · #158974 “Board on rough table”
+**4 kg board, minimum coefficient of friction μ₁ between load and board** · 07-08 · practice · #158974 “Board on rough table”
 
 **Map · 1.** ЕГКР 18.12.25
 
@@ -94,7 +94,7 @@ Copy 952 matches 4 and 1 kg, a 25 N rightward pull on the board, μ₂=0.15 and 
 - [OnlyEGE · dating EGKR 18.12 · 2025](https://onlyege.ru/egkr-po-fizike-18-dekabrya-2025-goda-11-klass-moskva-varianty-i-razbor/) — control (secondary source).
 - [EGKR 18.12 · OnlyEGE copy bearing FIPI mark · 2025 · paper / group 952 · № 26 · PDF p. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var952.pdf#page=7) — prototype (secondary source).
 
-Copy 951 matches 6 and 1 kg, 0.35 and 0.25, and Fmax as unknown. Paper 952 asks for minimum friction. Paper number visible on form.
+Copy 951 matches 6 and 1 kg, 0.35 and 0.25, and Fmax as unknown. Paper 952 asks for the minimum coefficient of friction μ₁ between load and board. Paper number visible on form.
 
 **Proposed category 1.** Retain provisionally based on a complete numbered EGKR copy. Move to 2 if an official host is required.
 
@@ -102,7 +102,7 @@ Copy 951 matches 6 and 1 kg, 0.35 and 0.25, and Fmax as unknown. Paper 952 asks 
 
 ### ID 177351
 
-**48 N leftward pull, minimum friction** · 07-11 · practice · #158974 “Board on rough table”
+**48 N leftward pull, minimum coefficient of friction μ₁ between block and board** · 07-11 · practice · #158974 “Board on rough table”
 
 **Map · 1.** ФИПИ
 
@@ -143,11 +143,11 @@ Copy 951 matches 6 and 1 kg, 0.35 and 0.25, and Fmax as unknown. Paper 952 asks 
 **Finding 5 · Secondary source match.** Confidence is medium.
 
 - [Sverh-Zadacha archive · early session · 2015 · paper / group 010 · № 29](https://sverh-zadacha.ucoz.ru/ege/2015real/010-do/2015-010.htm) — match (secondary source).
-- [Reshu EGE · Type D29 C2 · № 6910](https://phys-ege.sdamgia.ru/problem?id=6910) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 6910](https://phys-ege.sdamgia.ru/problem?id=6910) — match (secondary source).
 - [Reshu EGE · Type 26 · № 25717](https://phys-ege.sdamgia.ru/problem?id=25717) — match (secondary source).
 - [VPR-EGE · Mechanics · № 130 · PDF p. 9](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=9) — match (secondary source).
 
-010 and D29 match 1 kg, 30°, 0.2, uniform motion and unknown F. #6910 gives 21.03.2015. #25717 adds justification. Number 010 comes from a reprint.
+010 and Д29 match 1 kg, 30°, 0.2, uniform motion and unknown F. #6910 gives 21.03.2015. #25717 adds justification. Number 010 comes from a reprint.
 
 **Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
@@ -249,7 +249,7 @@ Given 200 g, 0.5, 0.3, a=1 and F=6 N, find M. FIPI gives M=0.8 kg and asks for F
 
 **Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Reshu EGE · Type D29 C2 · № 7988](https://phys-ege.sdamgia.ru/problem?id=7988) — numbers (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 7988](https://phys-ege.sdamgia.ru/problem?id=7988) — numbers (secondary source).
 - [Reshu EGE · Type 26 · № 25726](https://phys-ege.sdamgia.ru/problem?id=25726) — numbers (secondary source).
 - [Reshu EGE · Type 26 · № 38623](https://phys-ege.sdamgia.ru/problem?id=38623) — prototype (secondary source).
 
@@ -316,11 +316,11 @@ Here m₁=m₂=0.4 kg, find M. The sample and paper 201 give M=1.2 kg and ask fo
 - [Reshu EGE · Type 26 · № 38482](https://phys-ege.sdamgia.ru/problem?id=38482) — match (secondary source).
 - [Mechanics C · archive · № 35](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — match (secondary source).
 
-M=1.2 kg, μ=0.2, m₁=m₂=m, find the range of m. Second scenario in sample #30. Archives for 2011 and 2016 omit modern justification. Copy FI24105 matches. #26772 gives 04.06.2024. The approval mark cannot establish the day.
+M=1.2 kg, μ=0.2, m₁=m₂=m, find the range of m. Second scenario in sample #30. Archives for 2011 and 2016 omit modern justification. Copy ФИ24105 matches. #26772 gives 04.06.2024. The approval mark cannot establish the day.
 
 **Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Still to check.** Check Demidova 2019 separately and verify the day for FI24105.
+**Still to check.** Check Demidova 2019 separately and verify the day for ФИ24105.
 
 ### ID 38781
 
@@ -343,11 +343,11 @@ M=1.2 kg, μ=0.2, m₁=m₂=m, find the range of m. Second scenario in sample #3
 - [Reshu EGE · Type 26 · № 29780](https://phys-ege.sdamgia.ru/problem?id=29780) — match (secondary source).
 - [FIPI · open paper · 2026 · № 26 · PDF p. 7](https://doc.fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege/2026/Fiz_1_ege2026.zip) — prototype (official publication).
 
-800 and 400 g, k=80 N/m, 10 cm, μ=0.2, find L. Same question in FI24109 and the recommendations. The 2026 publications repeat the ID. #29780 gives 06.06.2022 and collection 30.6 gives 2020. Open 2026 changes masses and asks for k.
+800 and 400 g, k=80 N/m, 10 cm, μ=0.2, find L. Same question in ФИ24109 and the recommendations. The 2026 publications repeat the ID. #29780 gives 06.06.2022 and collection 30.6 gives 2020. Open 2026 changes masses and asks for k.
 
 **Proposed category 1.** FIPI published this statement. Verify specific exam dates separately.
 
-**Still to check.** Check original 2020 and 2022 papers, FI24109 and early 2026.
+**Still to check.** Check original 2020 and 2022 papers, ФИ24109 and early 2026.
 
 ### ID 177763
 
@@ -467,11 +467,11 @@ Example 22 asks for M and requires justification, omitted on the map. 100 g, 0.8
 **Finding 5 · Secondary source match.** Confidence is medium.
 
 - [Reshu EGE · Type 26 · № 25751](https://phys-ege.sdamgia.ru/problem?id=25751) — match (secondary source).
-- [Reshu EGE · Type D29 C2 · № 19927](https://phys-ege.sdamgia.ru/problem?id=19927) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 19927](https://phys-ege.sdamgia.ru/problem?id=19927) — match (secondary source).
 - [EGE 100 Points · collection · 2020 · № 29(3) · PDF p. 13](https://onlyege.ru/wp-content/uploads/2020/09/fizika2020real-ege100ballov.pdf#page=13) — prototype (secondary source).
 - [FIPI · sample paper · 2012 · № С2 · PDF p. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — prototype (official publication).
 
-#25751 matches m=1 kg, 30°, μ=0.2 and minimum M. The 08.07.2026 Far East label cites Shkolkovo. D29 has the same data. The 2020 collection asks for minimum m at μ=0.3 and sample 2012 for maximum m.
+#25751 matches m=1 kg, 30°, μ=0.2 and minimum M. The 08.07.2026 Far East label cites Shkolkovo. Д29 has the same data. The 2020 collection asks for minimum m at μ=0.3 and sample 2012 for maximum m.
 
 **Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
@@ -617,7 +617,7 @@ M=1 kg, m=0.2 kg, 30°, 0.6. The open paper asks for forces on the block and the
 
 - [Reshu EGE · Type 26 · № 46135](https://phys-ege.sdamgia.ru/problem?id=46135) — numbers (secondary source).
 
-StatGrad FI2510201 dated 02.12.2025 gives 500 and 800 g, 6 N versus 2:1 and 5 N here. Angle 30°, μ=0.2 and unknown T match.
+StatGrad ФИ2510201 dated 02.12.2025 gives 500 and 800 g, 6 N versus 2:1 and 5 N here. Angle 30°, μ=0.2 and unknown T match.
 
 **Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
@@ -633,7 +633,7 @@ StatGrad FI2510201 dated 02.12.2025 gives 500 and 800 g, 6 N versus 2:1 and 5 N 
 
 - [Reshu EGE · Type 26 · № 46135](https://phys-ege.sdamgia.ru/problem?id=46135) — numbers (secondary source).
 
-Ratio 1:3 and 2 N replace 500 and 800 g and 6 N. Same angle, friction and unknown T. #190829 uses different numbers.
+Ratio 1:3 and 2 N replace 500 and 800 g and 6 N. Same angle, coefficient of friction and unknown T. #190829 uses different numbers.
 
 **Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
@@ -668,7 +668,7 @@ Three publications give the roadster 4.8 s versus 2.7 s here. Both ask for react
 - [Sverh-Zadacha archive · 2018 · paper / group 527 · № 29](https://sverh-zadacha.ucoz.ru/ege/2018-real/527/2018-527.htm) — match (secondary source).
 - [EGKR 18.12 · OnlyEGE copy bearing FIPI mark · 2025 · paper / group 951 · № 26 · PDF p. 7](https://onlyege.ru/wp-content/uploads/2025/12/Fizika_11kl_Egkr_18.12.2025_var951.pdf#page=7) — numbers (secondary source).
 
-Paper 527 #29 matches 0.5 and 1 kg, 0.35 and 0.2 and the maximum sought. EGKR 951 changes masses and table friction. Archive cannot certify exam use.
+Paper 527 #29 matches 0.5 and 1 kg, 0.35 and 0.2 and the maximum sought. EGKR 951 changes the masses and the coefficient of friction at the table. Archive cannot certify exam use.
 
 **Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
@@ -676,14 +676,14 @@ Paper 527 #29 matches 0.5 and 1 kg, 0.35 and 0.2 and the maximum sought. EGKR 95
 
 ### ID 168102
 
-**String at 30°, friction coefficient** · 07-14 · practice · #18315 “Block on string above board”
+**String at 30°, find the coefficient of friction μ between block and board** · 07-14 · practice · #18315 “Block on string above board”
 
 **Map · 2.** Вариант задачи ЕГЭ 21.03.2015, досрочная волна [Д29, старая нумерация; экзамен указан на странице]
 
 **Finding 3 · Close prototype.** Confidence is medium.
 
 - [Sverh-Zadacha archive · early session · 2015 · paper / group 010 · № 29](https://sverh-zadacha.ucoz.ru/ege/2015real/010-do/2015-010.htm) — prototype (secondary source).
-- [Reshu EGE · Type D29 C2 · № 6910](https://phys-ege.sdamgia.ru/problem?id=6910) — prototype (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 6910](https://phys-ege.sdamgia.ru/problem?id=6910) — prototype (secondary source).
 - [VPR-EGE · Mechanics · № 130 · PDF p. 9](https://vpr-ege.ru/images/ege/ege2021-fiz-mehanika-z.pdf#page=9) — prototype (secondary source).
 
 Archive 010, #6910 and #130 give μ=0.2 and ask for F. Same 1 kg and angle here, given F=1.5 N, find μ.
@@ -786,7 +786,7 @@ Sample has two friction interfaces. Here table smooth and masses 2 and 1 kg. Oly
 **Finding 3 · Close prototype.** Confidence is medium.
 
 - [Reshu EGE · Type 26 · № 38623](https://phys-ege.sdamgia.ru/problem?id=38623) — prototype (secondary source).
-- [Reshu EGE · Type D29 C2 · № 7988](https://phys-ege.sdamgia.ru/problem?id=7988) — prototype (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 7988](https://phys-ege.sdamgia.ru/problem?id=7988) — prototype (secondary source).
 
 #38623 has the same 9:1 ratio but gives only ratio and regime. Map specifies 1800 and 200 g. #7988 asks for hanging mass. South 04.06.2024 paper unchecked.
 
@@ -831,7 +831,7 @@ Given v=0.7 m/s, find L. Both samples give L=32 cm and ask for v with identical 
 
 ### ID 178307
 
-**Board 4m, minimum friction** · 07-35 · main · #178307 “String pulling upper load”
+**Board of mass 4m, minimum coefficient of friction between load and board** · 07-35 · main · #178307 “String pulling upper load”
 
 **Map · 2.** Статград 17.04.2026
 
@@ -840,11 +840,11 @@ Given v=0.7 m/s, find L. Both samples give L=32 cm and ask for v with identical 
 - [Reshu EGE · Type 26 · № 51407](https://phys-ege.sdamgia.ru/problem?id=51407) — match (secondary source).
 - [Reshu EGE · Type 26 · № 51381](https://phys-ege.sdamgia.ru/problem?id=51381) — prototype (secondary source).
 
-FI2510502 dated 17.04.2026 matches 4m, 3m, 3m, string at upper load and minimum μ. Companion 0501 asks for maximum m₃.
+ФИ2510502 dated 17.04.2026 matches 4m, 3m, 3m, string at upper load and minimum μ. Companion 0501 asks for maximum m₃.
 
 **Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Still to check.** Check full StatGrad FI2510502 form. This is practice.
+**Still to check.** Check full StatGrad ФИ2510502 form. This is practice.
 
 ### ID 25392
 
@@ -867,7 +867,7 @@ Phystech matches ratio 1:2, common μ and both parts. FIPI uses two coefficients
 
 ### ID 178370
 
-**Board 6m, limiting hanging mass** · 07-37 · practice · #178307 “String pulling upper load”
+**Board of mass 6m, maximum hanging mass** · 07-37 · practice · #178307 “String pulling upper load”
 
 **Map · 2.** Статград 17.04.2026
 
@@ -876,11 +876,11 @@ Phystech matches ratio 1:2, common μ and both parts. FIPI uses two coefficients
 - [Reshu EGE · Type 26 · № 51381](https://phys-ege.sdamgia.ru/problem?id=51381) — match (secondary source).
 - [Reshu EGE · Type 26 · № 51407](https://phys-ege.sdamgia.ru/problem?id=51407) — prototype (secondary source).
 
-FI2510501 dated 17.04.2026 gives 6m and 3m, m=2 kg, 0.2, find m₃. In 0502 friction is unknown.
+ФИ2510501 dated 17.04.2026 gives 6m and 3m, m=2 kg, 0.2, find m₃. Paper 0502 asks for the minimum coefficient of friction between load and board.
 
 **Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Still to check.** Find original practice form FI2510501.
+**Still to check.** Find original practice form ФИ2510501.
 
 ### ID 166022
 
@@ -1028,7 +1028,7 @@ Saved link points to Christmas Physics #37 but label says sverh-zadacha. #37 and
 **Finding 6 · Source not found.** Confidence is low.
 
 - [MathUs · inclined plane · 2014 · paper / group ШЭ-11 · № 18 · PDF p. 5](https://mathus.ru/phys/naplos.pdf#page=5) — model (secondary source).
-- [Reshu EGE · Type D2 B2 · № 10700](https://phys-ege.sdamgia.ru/problem?id=10700) — model (secondary source).
+- [Reshu EGE · Type Д2 B2 · № 10700](https://phys-ege.sdamgia.ru/problem?id=10700) — model (secondary source).
 
 30°, 10 m/s, μ=0.6 exceeds tan 30°. #18 requires return with μ below tan α. #10700 compares forces at two angles. Neither specifies this distance.
 
@@ -1044,14 +1044,14 @@ Saved link points to Christmas Physics #37 but label says sverh-zadacha. #37 and
 
 **Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Reshu EGE · Type D29 C2 · № 8878](https://phys-ege.sdamgia.ru/problem?id=8878) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 8878](https://phys-ege.sdamgia.ru/problem?id=8878) — match (secondary source).
 - [Reshu EGE · Type 26 · № 25728](https://phys-ege.sdamgia.ru/problem?id=25728) — match (secondary source).
 
-μ=0.35, tan α=0.15, same speed, find distance ratio. D29 omits the new justification that #25728 includes. No source date.
+μ=0.35, tan α=0.15, same speed, find distance ratio. Д29 omits the new justification that #25728 includes. No source date.
 
 **Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Still to check.** Find original C2 and revision date.
+**Still to check.** Find original С2 and revision date.
 
 ### ID 168120
 
@@ -1061,7 +1061,7 @@ Saved link points to Christmas Physics #37 but label says sverh-zadacha. #37 and
 
 **Finding 3 · Close prototype.** Confidence is medium.
 
-- [Reshu EGE · Type D29 C2 · № 8878](https://phys-ege.sdamgia.ru/problem?id=8878) — prototype (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 8878](https://phys-ege.sdamgia.ru/problem?id=8878) — prototype (secondary source).
 - [Reshu EGE · Type 26 · № 25728](https://phys-ege.sdamgia.ru/problem?id=25728) — prototype (secondary source).
 
 Same tan α=0.15, ratio 2.5 given, find μ. #8878 and #25728 give μ=0.35 and ask for ratio.
@@ -1149,7 +1149,7 @@ Map points (0,12), (6,0), (12,8). Archive #2 changes both axis scales. MIPT has 
 - [OnlyEGE · reconstruction, printed p. 17 · 2024 · paper / group ФИ24101 · № 26 · PDF p. 9](https://onlyege.ru/wp-content/uploads/2024/04/dosrok-ege2024-fizika.pdf#page=9) — model (secondary source).
 - [MathUs · inclined plane · 1995 · paper / group МФТИ · № 37 · PDF p. 10](https://mathus.ru/phys/naplos.pdf#page=10) — model (secondary source).
 
-FI24101 #26 and #37 also have horizontal force but use a smooth wedge and ask for force on wall. Here surface rough, find body acceleration.
+ФИ24101 #26 and #37 also have horizontal force but use a smooth wedge and ask for the force exerted by the wedge on the wall. Here surface rough, find body acceleration.
 
 **Proposed category 2.** A shared model alone cannot justify promotion.
 
@@ -1164,7 +1164,7 @@ FI24101 #26 and #37 also have horizontal force but use a smooth wedge and ask fo
 **Finding 2 · Numerical variant.** Confidence is medium.
 
 - [Reshu EGE · Type 26 · № 25730](https://phys-ege.sdamgia.ru/problem?id=25730) — numbers (secondary source).
-- [Reshu EGE · Type D29 C2 · № 9239](https://phys-ege.sdamgia.ru/problem?id=9239) — numbers (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 9239](https://phys-ege.sdamgia.ru/problem?id=9239) — numbers (secondary source).
 
 30° and force direction match. Bank uses 500 g and 0.7 versus 1 kg and 0.8 and specifies rounding. #9239 archival.
 
@@ -1174,7 +1174,7 @@ FI24101 #26 and #37 also have horizontal force but use a smooth wedge and ask fo
 
 ### ID 168122
 
-**Transverse motion at 4.8 N, find μ** · 08-13 · practice · #18313 “Force along lower edge”
+**Transverse motion at 4.8 N, find the coefficient of friction μ** · 08-13 · practice · #18313 “Force along lower edge”
 
 **Map · 2.** Тренировочные задания · Решу ЕГЭ №25754 и №25952 (варианты), источник там не указан
 
@@ -1218,7 +1218,7 @@ EGEHub repeats 1.2 and 1 kg, 30°, μ=0.2 and direction question. Sample covers 
 - [Mechanics C · sample papers · № 3](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — numbers (secondary source).
 - [Sverh-Zadacha archive · 2016 · paper / group 058 · № 29](https://sverh-zadacha.ucoz.ru/ege/2016real/058/2016_058_II.htm) — numbers (secondary source).
 
-At M=1 kg and 30°, sample C2 and paper 058 #29 also ask for maximum m but use μ=0.3. Sample requires a drawing. #160101 asks for minimum.
+At M=1 kg and 30°, sample С2 and paper 058 #29 also ask for maximum m but use μ=0.3. Sample requires a drawing. #160101 asks for minimum.
 
 **Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
@@ -1226,7 +1226,7 @@ At M=1 kg and 30°, sample C2 and paper 058 #29 also ask for maximum m but use �
 
 ### ID 87048
 
-**Descending 1.5 kg load, find friction** · 08-19 · main · #87048 “Slope and hanging load”
+**Descending 1.5 kg load, find the coefficient of friction μ between block and slope** · 08-19 · main · #87048 “Slope and hanging load”
 
 **Map · 2.** Unlabeled
 
@@ -1235,7 +1235,7 @@ At M=1 kg and 30°, sample C2 and paper 058 #29 also ask for maximum m but use �
 - [Reshu EGE · Type 26 · № 39939](https://phys-ege.sdamgia.ru/problem?id=39939) — model (secondary source).
 - [FIPI · sample paper · 2012 · № С2 · PDF p. 7](https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2012/phiEGE2012.zip) — model (official publication).
 
-At 30° given 0.5 and 1.5 kg, a=6 m/s². StatGrad FI2410101 uses 0.1 and 0.15 kg and asks for speed after 2 s given μ. Sample covers limiting equilibrium.
+At 30° given 0.5 and 1.5 kg, a=6 m/s². StatGrad ФИ2410101 uses 0.1 and 0.15 kg and asks for speed after 2 s given μ. Sample covers limiting equilibrium.
 
 **Proposed category 2.** Keep for practice in the broader set pending a source.
 
@@ -1297,7 +1297,7 @@ Uniform motion relative to wedge retained, but given F and M, find m. Publicatio
 
 ### ID 168123
 
-**At rest on wedge at 0.17 m/s², minimum μ** · 08-28 · practice · #47411 “Body on accelerating wedge”
+**Rest on a wedge accelerating at 0.17 m/s², minimum coefficient of friction μ** · 08-28 · practice · #47411 “Body on accelerating wedge”
 
 **Map · 2.** Вариант задачи группы (источник не подтверждён)
 
@@ -1355,9 +1355,9 @@ Even 2 kg, 0.75 kg, 10 N and direction match, but here find acceleration of m an
 **Finding 5 · Secondary source match.** Confidence is medium.
 
 - [Reshu EGE · Type 26 · № 25719](https://phys-ege.sdamgia.ru/problem?id=25719) — match (secondary source).
-- [Reshu EGE · Type D29 C2 · № 23316](https://phys-ege.sdamgia.ru/problem?id=23316) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 23316](https://phys-ege.sdamgia.ru/problem?id=23316) — match (secondary source).
 
-Three masses 3, 2, 2 kg, two pulleys, two strings, same question. #23316 is D29 and #25719 requires justification. Undated.
+Three masses 3, 2, 2 kg, two pulleys, two strings, same question. #23316 is Д29 and #25719 requires justification. Undated.
 
 **Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
@@ -1389,7 +1389,7 @@ Both strings, lower pulley attached to middle load, right end fixed below and re
 
 **Finding 6 · Source not found.** Confidence is low.
 
-- [Reshu EGE · Type D29 C2 · № 9010](https://phys-ege.sdamgia.ru/problem?id=9010) — model (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 9010](https://phys-ege.sdamgia.ru/problem?id=9010) — model (secondary source).
 - [MathUs · constrained dynamics · 2017 · paper / group МОШ-9 · № 18 · PDF p. 5](https://mathus.ru/phys/kinsv.pdf#page=5) — model (secondary source).
 
 #9010 has the same numbers but shows two loads on table and asks for acceleration of hanging m₃. Here only m₃ rests on table and m₂ hangs from axle. Moscow Olympiad has two bodies on table.
@@ -1406,32 +1406,32 @@ Both strings, lower pulley attached to middle load, right end fixed below and re
 
 **Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Reshu EGE · Type D29 C2 · № 7805](https://phys-ege.sdamgia.ru/problem?id=7805) — match (secondary source).
-- [Reshu EGE · Type D29 C2 · № 25718](https://phys-ege.sdamgia.ru/problem?id=25718) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 7805](https://phys-ege.sdamgia.ru/problem?id=7805) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 25718](https://phys-ege.sdamgia.ru/problem?id=25718) — match (secondary source).
 
-Two D29 cards match diagram and question about M. #25718 requires justification like the map. Both IDs belong to one site.
+Two Д29 cards match diagram and question about M. #25718 requires justification like the map. Both IDs belong to one site.
 
 **Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
-**Still to check.** Check printed C2 and edition.
+**Still to check.** Check printed С2 and edition.
 
 ### ID 19909
 
-**Movable pulley, table friction** · 09-11 · main · #19909 “Movable pulley and friction”
+**Movable pulley, find the coefficient of friction μ between body and table** · 09-11 · main · #19909 “Movable pulley and friction”
 
 **Map · 2.** Вариант задачи ЕГЭ части C прошлых лет (тело 3 кг, груз 2 кг, a = 1 м/с²)
 
 **Finding 2 · Numerical variant.** Confidence is medium.
 
-- [Reshu EGE · Type D29 C2 · № 25715](https://phys-ege.sdamgia.ru/problem?id=25715) — numbers (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 25715](https://phys-ege.sdamgia.ru/problem?id=25715) — numbers (secondary source).
 - [Sverh-Zadacha · Newton’s laws · № 37](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — numbers (secondary source).
 - [Mechanics C · archive · № 36](https://xn--80aaehfbdnibse7ai3audo8byp.xn--p1ai/ege/uroven_C/mehanika_C/mehanika_C.html) — numbers (secondary source).
 
-Map gives 1 and 3 kg, 2 m/s². #25715 gives 2 and 2.5 kg, 2 m/s². Two collections give 3 and 2 kg, 1 m/s². All ask for μ.
+Map gives 1 and 3 kg, 2 m/s². #25715 gives 2 and 2.5 kg, 2 m/s². Two collections give 3 and 2 kg, 1 m/s². All ask for the coefficient of friction μ.
 
 **Proposed category 2.** Data changed. FIPI has yet to independently confirm this variant.
 
-**Still to check.** Seek map’s numerical triple in C2 papers.
+**Still to check.** Seek map’s numerical triple in С2 papers.
 
 ### ID 60888
 
@@ -1458,10 +1458,10 @@ Full question, justification, 2 and 4 kg, fixed left pulley and right axle conne
 
 **Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Reshu EGE · Type D29 C2 · № 6837](https://phys-ege.sdamgia.ru/problem?id=6837) — match (secondary source).
-- [Reshu EGE · Type D30 C7 · № 25716](https://phys-ege.sdamgia.ru/problem?id=25716) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 6837](https://phys-ege.sdamgia.ru/problem?id=6837) — match (secondary source).
+- [Reshu EGE · Type Д30 C7 · № 25716](https://phys-ege.sdamgia.ru/problem?id=25716) — match (secondary source).
 
-1 and 11 kg, 0.25, attachment to right pulley axle and unknown a₁ match. #6837 is D29 and #25716 D30 with justification.
+1 and 11 kg, 0.25, attachment to right pulley axle and unknown a₁ match. #6837 is Д29 and #25716 Д30 with justification.
 
 **Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
@@ -1475,11 +1475,11 @@ Full question, justification, 2 and 4 kg, fixed left pulley and right axle conne
 
 **Finding 7 · Attribution error.** Confidence is high.
 
-- [Reshu EGE · Type D29 C2 · № 10962](https://phys-ege.sdamgia.ru/problem?id=10962) — wrong link (secondary source).
-- [Reshu EGE · Type D29 C2 · № 11003](https://phys-ege.sdamgia.ru/problem?id=11003) — match (secondary source).
-- [Reshu EGE · Type D29 C2 · № 25741](https://phys-ege.sdamgia.ru/problem?id=25741) — prototype (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 10962](https://phys-ege.sdamgia.ru/problem?id=10962) — wrong link (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 11003](https://phys-ege.sdamgia.ru/problem?id=11003) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 25741](https://phys-ege.sdamgia.ru/problem?id=25741) — prototype (secondary source).
 
-#10962 and #25741 ask about m₃. With the same 1, 3, 0.5 kg and beam symmetry, #11003 asks about m₁. Diagrams match. All three D29.
+#10962 and #25741 ask about m₃. With the same 1, 3, 0.5 kg and beam symmetry, #11003 asks about m₁. Diagrams match. All three Д29.
 
 **Proposed category 2.** Correct the link or label. Primary exam document unidentified.
 
@@ -1493,7 +1493,7 @@ Full question, justification, 2 and 4 kg, fixed left pulley and right axle conne
 
 **Finding 6 · Source not found.** Confidence is low.
 
-- [Reshu EGE · Type D29 C2 · № 25706](https://phys-ege.sdamgia.ru/problem?id=25706) — model (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 25706](https://phys-ege.sdamgia.ru/problem?id=25706) — model (secondary source).
 - [MathUs · constrained dynamics · 2020 · paper / group Росатом-9–10 · № 16 · PDF p. 5](https://mathus.ru/phys/kinsv.pdf#page=5) — model (secondary source).
 
 Here two pulleys, loads 2 and 4 kg and upward force on upper axle. #25706 applies downward force to lower axle with two bodies on table. #16 asks about onset of slip.
@@ -1511,10 +1511,10 @@ Here two pulleys, loads 2 and 4 kg and upward force on upper axle. #25706 applie
 **Finding 5 · Secondary source match.** Confidence is medium.
 
 - [Sverh-Zadacha · Newton’s laws · № 33](https://sverh-zadacha.ucoz.ru/ege/RaznoeC/mehanika/dinam.html) — match (secondary source).
-- [Reshu EGE · Type D29 C2 · № 4107](https://phys-ege.sdamgia.ru/problem?id=4107) — match (secondary source).
-- [Reshu EGE · Type D29 C2 · № 25706](https://phys-ege.sdamgia.ru/problem?id=25706) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 4107](https://phys-ege.sdamgia.ru/problem?id=4107) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 25706](https://phys-ege.sdamgia.ru/problem?id=25706) — match (secondary source).
 
-0.5 and 2 kg, 4 N downward, two fixed pulleys and one movable. Archive and both D29 cards match question. Justification requirements vary.
+0.5 and 2 kg, 4 N downward, two fixed pulleys and one movable. Archive and both Д29 cards match question. Justification requirements vary.
 
 **Proposed category 2.** Secondary publication. This exact statement lacks official confirmation for category 1.
 
@@ -1643,7 +1643,7 @@ Tension before break and acceleration of m₁ immediately after match. Year 1995
 
 ### ID 126094
 
-**Stationary prism on rough table** · 08-01 · excluded · no node
+**Friction force between stationary prism and rough table** · 08-01 · excluded · no node
 
 **Map · 3.** Вступительный экзамен МФТИ, 1995 (найдено поиском). · [original card, p. 4](../../sources/excluded-original.pdf#page=4)
 
@@ -1651,7 +1651,7 @@ Tension before break and acceleration of m₁ immediately after match. Year 1995
 
 - [MathUs · inclined plane · 1995 · paper / group МФТИ · № 36 · PDF p. 10](https://mathus.ru/phys/naplos.pdf#page=10) — match (secondary source).
 
-Worksheet has same symbolic data, sliding block and stationary prism. Find friction between prism and table.
+Worksheet has same symbolic data, sliding block and stationary prism. Find the friction force between prism and table.
 
 **Proposed category 3.** A reprint supports exclusion. Check the original set.
 
@@ -1659,7 +1659,7 @@ Worksheet has same symbolic data, sliding block and stationary prism. Find frict
 
 ### ID 86862
 
-**Friction under prism, 5 kg block** · 08-02 · excluded · no node
+**Friction force between prism and table with a 5 kg block** · 08-02 · excluded · no node
 
 **Map · 3.** Вступительный экзамен МФТИ, 1995 (найдено поиском). · [original card, p. 5](../../sources/excluded-original.pdf#page=5)
 
@@ -1675,7 +1675,7 @@ Worksheet gives symbolic m, μ and α. Map uses 5 kg, 0.1 and 30° and adds just
 
 ### ID 84096
 
-**Puck under 5 N, wedge force on wall** · 08-11 · excluded · no node
+**Puck pushed with 5 N, find the force exerted by the wedge on the wall** · 08-11 · excluded · no node
 
 **Map · 3.** Вступительный экзамен МФТИ, 1995 (найдено поиском). · [original card, p. 5](../../sources/excluded-original.pdf#page=5)
 
@@ -1684,7 +1684,7 @@ Worksheet gives symbolic m, μ and α. Map uses 5 kg, 0.1 and 30° and adds just
 - [OnlyEGE · reconstruction, printed p. 17 · 2024 · paper / group ФИ24101 · № 26 · PDF p. 9](https://onlyege.ru/wp-content/uploads/2024/04/dosrok-ege2024-fizika.pdf#page=9) — match (secondary source).
 - [MathUs · inclined plane · 1995 · paper / group МФТИ · № 37 · PDF p. 10](https://mathus.ru/phys/naplos.pdf#page=10) — prototype (secondary source).
 
-FI24101 matches full question with justification, m=0.1 kg, 5 N, 30°, smooth wall on right. Yakovlev’s MIPT version is only a symbolic prototype. Exact early collection match weighs more for selection but paper authenticity remains unproven.
+ФИ24101 matches full question with justification, m=0.1 kg, 5 N, 30°, smooth wall on right. Yakovlev’s MIPT version is only a symbolic prototype. Exact early collection match weighs more for selection but paper authenticity remains unproven.
 
 **Proposed category 2.** Consider reinstating for practice. An exam collection matches exactly but evidence for category 1 is limited.
 
@@ -1725,7 +1725,7 @@ M=2m, m and 2m, π/6. All three questions on acceleration, tension and reaction 
 
 ### ID 27621
 
-**Accelerating prism, onset of motion of 2m** · 08-30 · excluded · no node
+**Accelerating prism, onset of leftward sliding of the block of mass 2m** · 08-30 · excluded · no node
 
 **Map · 3.** МФТИ, 2004 · Вступительный экзамен вуза: МФТИ, 2004. Убрано по решению преподавателя. · [original card, p. 11](../../sources/excluded-original.pdf#page=11)
 
@@ -1806,7 +1806,7 @@ Task 3 part 5. Mass 1 kg, 45°, μ=0.1, find F. Lower string segment by support.
 
 ### ID 146325
 
-**Wedge at wall, pressure at 6 m/s²** · 08-35 · excluded · no node
+**Force exerted by the wedge on the wall as the block accelerates at 6 m/s²** · 08-35 · excluded · no node
 
 **Map · 3.** ДВИ МГУ 2007 · Вступительный экзамен вуза: ДВИ МГУ 2007. Убрано по решению преподавателя. · [original card, p. 15](../../sources/excluded-original.pdf#page=15)
 
@@ -1815,7 +1815,7 @@ Task 3 part 5. Mass 1 kg, 45°, μ=0.1, find F. Lower string segment by support.
 - [MathUs · inclined plane · 1995 · paper / group МФТИ · № 37 · PDF p. 10](https://mathus.ru/phys/naplos.pdf#page=10) — model (secondary source).
 - [OnlyEGE · reconstruction, printed p. 17 · 2024 · paper / group ФИ24101 · № 26 · PDF p. 9](https://onlyege.ru/wp-content/uploads/2024/04/dosrok-ege2024-fizika.pdf#page=9) — model (secondary source).
 
-Find pressure as 0.1 kg slides freely down. Both analogues push the body up. Neither confirms the 2007 entrance test, which predates both MSU collections’ coverage.
+Find the force exerted by the wedge on the wall as a 0.1 kg block slides down without friction. Both analogues push the body up. Neither confirms the 2007 entrance test, which predates both MSU collections’ coverage.
 
 **Proposed category 3.** Verify the grounds for exclusion. Retain the decision pending teacher review.
 
@@ -1823,7 +1823,7 @@ Find pressure as 0.1 kg slides freely down. Both analogues push the body up. Nei
 
 ### ID 146328
 
-**Two slopes, ascent of 2m** · 08-36 · excluded · no node
+**Two slopes, minimum acceleration for the block of mass 2m to move up BD** · 08-36 · excluded · no node
 
 **Map · 3.** МФТИ, 2004 · Вступительный экзамен вуза: МФТИ, 2004. Убрано по решению преподавателя. · [original card, p. 16](../../sources/excluded-original.pdf#page=16)
 
@@ -1855,7 +1855,7 @@ Paper 3 #1 gives 3 kg rope, 2m block, μ=0.3 and AB=AC/3. Here 0.5 kg block, 3m 
 
 ### ID 146331
 
-**Blocks m and 4m on slope, minimum friction** · 08-38 · excluded · no node
+**Blocks of masses m and 4m on a slope, minimum coefficient of friction k between them** · 08-38 · excluded · no node
 
 **Map · 3.** МФТИ, 1998 · Вступительный экзамен вуза: МФТИ, 1998. Убрано по решению преподавателя. · [original card, p. 18](../../sources/excluded-original.pdf#page=18)
 
@@ -1863,7 +1863,7 @@ Paper 3 #1 gives 3 kg rope, 2m block, μ=0.3 and AB=AC/3. Here 0.5 kg block, 3m 
 
 - [MathUs · inclined plane · 1998 · paper / group МФТИ · № 40 · PDF p. 10](https://mathus.ru/phys/naplos.pdf#page=10) — match (secondary source).
 
-Source has same smooth 30° plane, friction between blocks and rest condition. No substantive difference found.
+The source also asks for the minimum coefficient of friction k that keeps the blocks at rest on a smooth 30° plane. No substantive difference found.
 
 **Proposed category 3.** A reprint supports exclusion. Check the original set.
 
@@ -1984,7 +1984,7 @@ Outer loads 0.1 kg each, middle 3m, H=0.5 m, find V₁ and T₂. Both parts of p
 - [MSU · additional entrance test, 2026 ed., printed p. 11 · 2023 · № 23.I.1 · PDF p. 13](https://www.phys.msu.ru/abiturientam/zadachi-i-posobiya/%D0%94%D0%92%D0%98-%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0-2015-2025.pdf#page=13) — prototype (official publication).
 - [MSU · additional entrance test, 2018 ed., mechanics · 2011–2017 · № 11 · PDF p. 11](https://www.phys.msu.ru/rus/entrants/publications/DVI7.pdf#page=11) — prototype (official publication).
 
-MSU gives both masses and asks for a₁. Here a₁=0.2 m/s², find m₁/m₂. Angle and friction match. Register already flags variant.
+MSU gives both masses and asks for a₁. Here a₁=0.2 m/s², find m₁/m₂. Angle and coefficient of friction match. Register already flags variant.
 
 **Proposed category 3.** Verify the grounds for exclusion. Retain the decision pending teacher review.
 
@@ -2016,9 +2016,9 @@ MSU gives both masses and asks for a₁. Here a₁=0.2 m/s², find m₁/m₂. An
 
 **Finding 5 · Secondary source match.** Confidence is medium.
 
-- [Reshu EGE · Type D29 C2 · № 4402](https://phys-ege.sdamgia.ru/problem?id=4402) — match (secondary source).
+- [Reshu EGE · Type Д29 C2 · № 4402](https://phys-ege.sdamgia.ru/problem?id=4402) — match (secondary source).
 
-D29 also gives 10 t, mechanical advantage 5 and α=0.1. Adds slipway introduction. Despite bank’s dynamics heading, quasistatic balance suffices and acceleration is never requested.
+Д29 also gives 10 t, mechanical advantage 5 and α=0.1. Adds slipway introduction. Despite bank’s dynamics heading, quasistatic balance suffices and acceleration is never requested.
 
 **Proposed category 3.** Statics. Keep outside dynamics regardless of archive heading.
 

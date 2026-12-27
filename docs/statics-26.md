@@ -21,20 +21,20 @@ Statics likely depends on dynamics skills such as resolving forces, limiting sta
 
 ### Step 1. Inventory
 
-Extract every problem’s ID, subtopic number, statement, source line, original link and figures. Use the `#ID` and “Report” markers in the PDF to match figures to IDs. Summarize the count, sources, subtopics, duplicates and off-topic problems.
+Extract every problem’s ID, subtopic number, statement, source line, original link and figures. Use the `#ID` and `Сообщить` (“Report”) markers in the PDF to match figures to IDs. Summarize the count, sources, subtopics, duplicates and off-topic problems.
 
 ### Step 2. Apply my selection rules
 
 - Automatically exclude problems whose source line names an olympiad (Phystech, All-Russian, Kurchatov, Rosatom, Lomonosov or similar) or university entrance exam (MIPT, MSU additional entrance test).
 - Then search EGE sites for every unsourced or olympiad problem. A problem can appear in both. Report which sources you verified.
 - If an olympiad problem’s setup appears in FIPI material, show me and ask before deciding.
-- On every Reshu EGE page, check the type. D29 or another old designation means an obsolete prototype. Type 26 uses current numbering. Record any exam date and session listed.
+- On every Reshu EGE page, check the type. Д29 or another old designation means an obsolete prototype. `Тип 26` (Type 26) uses current numbering. Record any exam date and session listed.
 - Check the FIPI open bank, sample papers and post-exam recommendations. If a document is unavailable, identify the PDF the teacher must supply.
 
 ### Step 3. Assign my three source categories
 
 1. **FIPI and exam authors.** Reliable core material from real exams with year and session, sample papers, EGKR assessments and Demidova collections.
-2. **Archival or uncertain.** Archived Reshu EGE problems (including D29), practice papers and bank problems with no identified source. The setup is plausible.
+2. **Archival or uncertain.** Archived Reshu EGE problems (including Д29), practice papers and bank problems with no identified source. The setup is plausible.
 3. **Olympiad or entrance exam only.** No match on EGE sites. Keep IDs and exclusion reasons in the third list.
 
 A real exam label requires both year and paper. A search hit alone does not qualify. Assign category 1 only from the original PDF or FIPI documents. Never promote web finds automatically. Mark classifications provisional pending FIPI checks.

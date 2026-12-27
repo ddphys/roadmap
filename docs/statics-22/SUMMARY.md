@@ -34,8 +34,8 @@ The [README](../../README.md) and plan report 11 original and 19 reconstructed f
 
 ## Evidence and proposed classification
 
-- **Three** of 30 match FIPI documents directly in content. 34599 (sample 2022 #25), 14417 (sample 2013 A22, choices removed), 102953 (2021 recommendations, example 19).
-- **Two** appear in complete numbered archival exam copies. 14417 (2012, including paper 104 A22) and 20560 (2010, including paper 103 B3). Overlap at 14417 gives **four distinct IDs**. Label both exam attributions as archival copies. Statements cannot establish the edition used by the school.
+- **Three** of 30 match FIPI documents directly in content. 34599 (sample 2022 #25), 14417 (sample 2013 А22, choices removed), 102953 (2021 recommendations, example 19).
+- **Two** appear in complete numbered archival exam copies. 14417 (2012, including paper 104 А22) and 20560 (2010, including paper 103 В3). Overlap at 14417 gives **four distinct IDs**. Label both exam attributions as archival copies. Statements cannot establish the edition used by the school.
 - **Five** more correspond to Demidova reprints, from matches to adaptations. 64973, 93792, 94030, 86311, 97075. Already counted 20560 under archives. Reprints carry different evidentiary weight from official material.
 - All six r-IDs were checked on the site. Four lack exam references. Dated collections for r37904 and r51041 lack confirmed paper numbers. HTTP 503 left **0** direct open bank codes verified. EGKR 21.12.2023 text unavailable. Lack of confirmation cannot rule out exam use.
 - Overlapping status counts for 1–7 among the 30 are **4, 6, 13, 7, 15, 13, 0**. Editorial differences or a missing paper number alone cannot disprove a date.
