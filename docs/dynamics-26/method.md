@@ -12,8 +12,8 @@ Each `evidence` item pairs a problem with one publication location. Record URL, 
 
 ## Search and comparison
 
-1. Separate statement, question and diagram. Record masses, angles, coefficients, regime boundary, motion direction, body receiving the force and string attachments. Axle acceleration, tension and suspended load acceleration are different unknowns.
-2. Gather documents by year. Check C2, positions 28–30, #26 and recommendations regardless of example number. Inspect both alternatives in samples. Check Type 26 separately from archives including D29 and D30. D29 alone establishes an archival prototype.
+1. Separate statement, question and diagram. Record masses, angles, coefficients, regime boundary, motion direction, body receiving the force and string attachments. Copy paper identifiers exactly, including their alphabet. Name the unknown and its unit or state that it is dimensionless. Axle acceleration, tension and suspended load acceleration are different unknowns.
+2. Gather documents by year. Check С2, positions 28–30, #26 and recommendations regardless of example number. Inspect both alternatives in samples. Check Type 26 separately from archives including Д29 and Д30. Д29 alone establishes an archival prototype.
 3. Extract PDF pages with PyMuPDF and HTML with BeautifulSoup. Include formula image alt text. Lowercase, normalize Russian letters (including yo/e and short i) and strip soft hyphens. Build sets of consecutive word triples using `[а-я]{3,}`. For initial ranking, trim standard endings asking which laws apply, requesting a drawing or requiring justification. Require at least three shared triples and at least 16% of statement triples for candidate retrieval only.
 4. Also search distinctive phrases, equivalent units, answers and setups. Read adjacent problems and papers. Use Russian OCR for scans and inspect the page image. Compare signs, subscripts, graphs and diagrams visually. Search hits alone prove nothing. For example, 1, 2 and 3 kg falsely connect #19941 to #9010.
 5. Challenge each hypothesis by varying the unknown, year and diagram orientation. Read the original link and direct card. Record earlier evidence without claiming first use. Check a control statement from that year’s official paper without generalizing to other sets.
@@ -38,7 +38,7 @@ Separate publication type from evidence of exam use. The latter needs a year, sp
 - The FIPI bank, old print path and card requests returned HTTP 503 without statements. The 2026 navigator p. 10 lists `587384 5D4738 AB3A90 DB33E7 8D9256 3ECDA4 24D9C3 338EF9 C594F9 4F0963` for #26. All ten were retried. When access returns, open physics project `BA1F39653304A5B041B656915DC36B38` on ege.fipi.ru. Check each code and save text, figure and access date. No code has been assigned yet.
 - The review covered open papers and available FIPI documents below. Early, main, reserve and resit sessions were searched separately. No complete official archive covered all days and regions. Some dates have only reprints. Page search excluded 2007 DOC and 2008 RAR. The 2002 sample original remains unconfirmed.
 - No complete verifiably paginated copy of the required Demidova 2019 edition or Strygin 2026 book was located. Abstracts and video pages did not count. Obtain title pages, publication details and paper pages. Check each version separately.
-- [Reshu EGE 26](https://phys-ege.sdamgia.ru/test?theme=402&ttest=true), [D29](https://phys-ege.sdamgia.ru/test?theme=305&ttest=true), [D30](https://phys-ege.sdamgia.ru/test?theme=416&ttest=true), [D28](https://phys-ege.sdamgia.ru/test?theme=271&ttest=true), [D14](https://phys-ege.sdamgia.ru/test?theme=324&ttest=true) yielded 49, 81, 6, 52 and 8 cards respectively on reviewed pages. Additional searches used IDs and wording. A Shkolkovo collection label may lead back to the same bank. Do not count MathUs summaries and individual papers, organizer problems and solutions, repeated recommendations or mirrors as independent evidence.
+- [Reshu EGE 26](https://phys-ege.sdamgia.ru/test?theme=402&ttest=true), [Д29](https://phys-ege.sdamgia.ru/test?theme=305&ttest=true), [Д30](https://phys-ege.sdamgia.ru/test?theme=416&ttest=true), [Д28](https://phys-ege.sdamgia.ru/test?theme=271&ttest=true), [Д14](https://phys-ege.sdamgia.ru/test?theme=324&ttest=true) yielded 49, 81, 6, 52 and 8 cards respectively on reviewed pages. Additional searches used IDs and wording. A Shkolkovo collection label may lead back to the same bank. Do not count MathUs summaries and individual papers, organizer problems and solutions, repeated recommendations or mirrors as independent evidence.
 - All evidence URLs returned HTTP 200 at collection time only. Compare changed files against the SHA-256 values below for extracted PDFs, including those in ZIPs. Text search covered 1,537 pages in 42 documents. Manual inspection covered candidates and disputed passages. Image-only scans, line breaks or paraphrases can hide matches.
 
 ## FIPI documents
@@ -106,6 +106,7 @@ md = (folder / "register.md").read_text(encoding="utf-8")
 ids = [a["id"] for a in audit]
 assert len(ids) == len(set(ids)) == 119 and set(ids) == set(tasks)
 assert re.findall(r"^### ID (\d+)$", md, re.M) == ids
+cards = dict(zip(ids, re.split(r"^### ID \d+$", md, flags=re.M)[1:]))
 pairs = [(i, n) for n in nodes for i in [n["id"]] + n["practice"]]
 assert len(nodes) == 43 and len(pairs) == len(dict(pairs)) == 85
 assert set(dict(pairs)) == {i for i, t in tasks.items() if t["cat"] != 3}
@@ -125,7 +126,11 @@ for a in audit:
         assert a["original"][key] == t.get(key)
     assert all(a[k] for k in ("evidence", "description", "differences", "remaining", "reason", "confidence", "match"))
     assert a["status"] in range(1, 8) and a["recommended_category"] in (1, 2, 3)
-    assert all(e["url"] in md for e in a["evidence"])
+    card = cards[i]
+    assert all(e["url"] in card for e in a["evidence"])
+    if a["role"] == role:
+        assert all(a[key] in card for key in ("description", "differences", "remaining"))
+        assert all(e["title"] in card for e in a["evidence"])
 assert Counter(a["category"] for a in audit) == {1: 32, 2: 53, 3: 34}
 assert Counter(a["recommended_category"] for a in audit) == {1: 13, 2: 72, 3: 34}
 assert sum(a["category"] != a["recommended_category"] for a in audit) == 21

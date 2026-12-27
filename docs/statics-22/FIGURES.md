@@ -39,7 +39,7 @@ Grade reflects the most serious issue. **C** changes calculation or inputs, **R*
 | 171251 | [box30.svg](../../maps/22/fig/box30.svg) | R · P1 H | arctan(66/114) ≈ 30°. Suspension 40% from top, sought fraction about 48%. Mark x along rod from top without numerical hint. |
 | 189673 | [box30.svg](../../maps/22/fig/box30.svg) | R · P1 H | Required fraction about 35%. Drawn 40% is illustrative. [#51276](https://phys-ege.sdamgia.ru/get_file?id=279931) includes N and mg with angle near 45°. Keep map geometry, mark right wall, x and origin. |
 | 97075 | [jar.svg](../../maps/22/fig/jar.svg) | R · P1 H | A upper left, C at rim, B in right corner as in 2017 paper 16. C merges with rod. BA requires 36.87° to horizontal, SVG about 31°. Use 4:3 and BC/BA = 0.8. |
-| 20560 | [jar.svg](../../maps/22/fig/jar.svg) | R · P1 H | Same geometry acceptable, contacts match 2010 paper 103 B3. Use leader for C and leave components to student. |
+| 20560 | [jar.svg](../../maps/22/fig/jar.svg) | R · P1 H | Same geometry acceptable, contacts match 2010 paper 103 В3. Use leader for C and leave components to student. |
 | 14414 | [ledge.svg](../../maps/22/fig/ledge.svg) | R · P1 H | AC at y=140, center A near y=145, so tension line passes above A if read literally. Align them, distinguish string from floor by color or dashes and show angle from vertical. |
 | 14415 | [ledge.svg](../../maps/22/fig/ledge.svg) | R · P1 H | Floor reaction should act at A. Circle resembles hinge. Remove fixing symbol, label smooth floor and height BC. |
 | 14416 | [ledge.svg](../../maps/22/fig/ledge.svg) | R · P1 H | Correct 45° slope. Ledge touches beam side near end, about 2.5 cm beyond B. Magnify detail to separate edge and end. Avoid suggesting end contact with a vertical wall. |

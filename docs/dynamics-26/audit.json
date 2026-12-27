@@ -51,7 +51,7 @@
         "relation": "match"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=7984",
         "official": false,
         "year": null,
@@ -82,7 +82,7 @@
         "relation": "match"
       }
     ],
-    "differences": "μ=0.1 and 45→30° match. C2 omits justification. The archive gives 2011 paper 01-2 and D29 #7984 reserve day 24.06.2016 paper 2. Neither settles 2012.",
+    "differences": "μ=0.1 and 45→30° match. С2 omits justification. The archive gives 2011 paper 01-2 and Д29 #7984 reserve day 24.06.2016 paper 2. Neither settles 2012.",
     "recommended_category": 2,
     "reason": "Secondary publication. This exact statement lacks official confirmation for category 1.",
     "remaining": "Find scans for 2012 and 01-2 to check reuse."
@@ -126,7 +126,7 @@
         "relation": "numbers"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=7984",
         "official": false,
         "year": null,
@@ -166,7 +166,7 @@
     "id": "186552",
     "section": "07",
     "index": 5,
-    "description": "Sliding off a board, find friction",
+    "description": "Block sliding off a board, find the coefficient of friction",
     "node_id": "186552",
     "node": "Брусок соскальзывает с доски",
     "role": "main",
@@ -211,7 +211,7 @@
     "id": "158831",
     "section": "07",
     "index": 8,
-    "description": "4 kg board, minimum friction",
+    "description": "4 kg board, minimum coefficient of friction μ₁ between load and board",
     "node_id": "158974",
     "node": "Доска на шероховатом столе",
     "role": "practice",
@@ -330,7 +330,7 @@
         "relation": "prototype"
       }
     ],
-    "differences": "Copy 951 matches 6 and 1 kg, 0.35 and 0.25, and Fmax as unknown. Paper 952 asks for minimum friction. Paper number visible on form.",
+    "differences": "Copy 951 matches 6 and 1 kg, 0.35 and 0.25, and Fmax as unknown. Paper 952 asks for the minimum coefficient of friction μ₁ between load and board. Paper number visible on form.",
     "recommended_category": 1,
     "reason": "Retain provisionally based on a complete numbered EGKR copy. Move to 2 if an official host is required.",
     "remaining": "Check date and file against the EGKR organizer’s archive."
@@ -339,7 +339,7 @@
     "id": "177351",
     "section": "07",
     "index": 11,
-    "description": "48 N leftward pull, minimum friction",
+    "description": "48 N leftward pull, minimum coefficient of friction μ₁ between block and board",
     "node_id": "158974",
     "node": "Доска на шероховатом столе",
     "role": "practice",
@@ -482,7 +482,7 @@
         "relation": "match"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=6910",
         "official": false,
         "year": null,
@@ -513,7 +513,7 @@
         "relation": "match"
       }
     ],
-    "differences": "010 and D29 match 1 kg, 30°, 0.2, uniform motion and unknown F. #6910 gives 21.03.2015. #25717 adds justification. Number 010 comes from a reprint.",
+    "differences": "010 and Д29 match 1 kg, 30°, 0.2, uniform motion and unknown F. #6910 gives 21.03.2015. #25717 adds justification. Number 010 comes from a reprint.",
     "recommended_category": 2,
     "reason": "Secondary publication. This exact statement lacks official confirmation for category 1.",
     "remaining": "Get original early paper 010."
@@ -864,7 +864,7 @@
     "confidence": "medium",
     "evidence": [
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=7988",
         "official": false,
         "year": null,
@@ -1219,10 +1219,10 @@
         "relation": "match"
       }
     ],
-    "differences": "M=1.2 kg, μ=0.2, m₁=m₂=m, find the range of m. Second scenario in sample #30. Archives for 2011 and 2016 omit modern justification. Copy FI24105 matches. #26772 gives 04.06.2024. The approval mark cannot establish the day.",
+    "differences": "M=1.2 kg, μ=0.2, m₁=m₂=m, find the range of m. Second scenario in sample #30. Archives for 2011 and 2016 omit modern justification. Copy ФИ24105 matches. #26772 gives 04.06.2024. The approval mark cannot establish the day.",
     "recommended_category": 1,
     "reason": "FIPI published this statement. Verify specific exam dates separately.",
-    "remaining": "Check Demidova 2019 separately and verify the day for FI24105."
+    "remaining": "Check Demidova 2019 separately and verify the day for ФИ24105."
   },
   {
     "id": "38781",
@@ -1391,10 +1391,10 @@
         "relation": "prototype"
       }
     ],
-    "differences": "800 and 400 g, k=80 N/m, 10 cm, μ=0.2, find L. Same question in FI24109 and the recommendations. The 2026 publications repeat the ID. #29780 gives 06.06.2022 and collection 30.6 gives 2020. Open 2026 changes masses and asks for k.",
+    "differences": "800 and 400 g, k=80 N/m, 10 cm, μ=0.2, find L. Same question in ФИ24109 and the recommendations. The 2026 publications repeat the ID. #29780 gives 06.06.2022 and collection 30.6 gives 2020. Open 2026 changes masses and asks for k.",
     "recommended_category": 1,
     "reason": "FIPI published this statement. Verify specific exam dates separately.",
-    "remaining": "Check original 2020 and 2022 papers, FI24109 and early 2026."
+    "remaining": "Check original 2020 and 2022 papers, ФИ24109 and early 2026."
   },
   {
     "id": "177763",
@@ -1860,7 +1860,7 @@
         "as_reported": "Источник: ЕГЭ−2026. Основная волна, пересдача 08.07.2026. Дальний Восток. Вариант Школково"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=19927",
         "official": false,
         "year": null,
@@ -1890,7 +1890,7 @@
         "relation": "prototype"
       }
     ],
-    "differences": "#25751 matches m=1 kg, 30°, μ=0.2 and minimum M. The 08.07.2026 Far East label cites Shkolkovo. D29 has the same data. The 2020 collection asks for minimum m at μ=0.3 and sample 2012 for maximum m.",
+    "differences": "#25751 matches m=1 kg, 30°, μ=0.2 and minimum M. The 08.07.2026 Far East label cites Shkolkovo. Д29 has the same data. The 2020 collection asks for minimum m at μ=0.3 and sample 2012 for maximum m.",
     "recommended_category": 2,
     "reason": "Secondary publication. This exact statement lacks official confirmation for category 1.",
     "remaining": "Check 2020 and resit papers with unknown M."
@@ -2403,7 +2403,7 @@
         "as_reported": "Источник: СтатГрад: Тренировочная работа по физике 02.12.2025, вариант ФИ2510201"
       }
     ],
-    "differences": "StatGrad FI2510201 dated 02.12.2025 gives 500 and 800 g, 6 N versus 2:1 and 5 N here. Angle 30°, μ=0.2 and unknown T match.",
+    "differences": "StatGrad ФИ2510201 dated 02.12.2025 gives 500 and 800 g, 6 N versus 2:1 and 5 N here. Angle 30°, μ=0.2 and unknown T match.",
     "recommended_category": 2,
     "reason": "Data changed. FIPI has yet to independently confirm this variant.",
     "remaining": "Identify Strygin 2026 edition and page with 5 N."
@@ -2448,7 +2448,7 @@
         "as_reported": "Источник: СтатГрад: Тренировочная работа по физике 02.12.2025, вариант ФИ2510201"
       }
     ],
-    "differences": "Ratio 1:3 and 2 N replace 500 and 800 g and 6 N. Same angle, friction and unknown T. #190829 uses different numbers.",
+    "differences": "Ratio 1:3 and 2 N replace 500 and 800 g and 6 N. Same angle, coefficient of friction and unknown T. #190829 uses different numbers.",
     "recommended_category": 2,
     "reason": "Data changed. FIPI has yet to independently confirm this variant.",
     "remaining": "Check Strygin’s data and 2 N force arrow."
@@ -2584,7 +2584,7 @@
         "relation": "numbers"
       }
     ],
-    "differences": "Paper 527 #29 matches 0.5 and 1 kg, 0.35 and 0.2 and the maximum sought. EGKR 951 changes masses and table friction. Archive cannot certify exam use.",
+    "differences": "Paper 527 #29 matches 0.5 and 1 kg, 0.35 and 0.2 and the maximum sought. EGKR 951 changes the masses and the coefficient of friction at the table. Archive cannot certify exam use.",
     "recommended_category": 2,
     "reason": "Secondary publication. This exact statement lacks official confirmation for category 1.",
     "remaining": "Seek scan 527 with 2018 details, then consider promotion."
@@ -2593,7 +2593,7 @@
     "id": "168102",
     "section": "07",
     "index": 14,
-    "description": "String at 30°, friction coefficient",
+    "description": "String at 30°, find the coefficient of friction μ between block and board",
     "node_id": "18315",
     "node": "Брусок на нити, доска под ним",
     "role": "practice",
@@ -2637,7 +2637,7 @@
         "relation": "prototype"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=6910",
         "official": false,
         "year": null,
@@ -3012,7 +3012,7 @@
         "as_reported": "Источник: ЕГЭ по физике 04.06.2024. Основная волна. ЮГ"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=7988",
         "official": false,
         "year": null,
@@ -3170,7 +3170,7 @@
     "id": "178307",
     "section": "07",
     "index": 35,
-    "description": "Board 4m, minimum friction",
+    "description": "Board of mass 4m, minimum coefficient of friction between load and board",
     "node_id": "178307",
     "node": "Нить тянет верхний груз",
     "role": "main",
@@ -3217,10 +3217,10 @@
         "as_reported": "Источник: СтатГрад: Тренировочная работа по физике 17.04.2026, вариант ФИ2510501"
       }
     ],
-    "differences": "FI2510502 dated 17.04.2026 matches 4m, 3m, 3m, string at upper load and minimum μ. Companion 0501 asks for maximum m₃.",
+    "differences": "ФИ2510502 dated 17.04.2026 matches 4m, 3m, 3m, string at upper load and minimum μ. Companion 0501 asks for maximum m₃.",
     "recommended_category": 2,
     "reason": "Secondary publication. This exact statement lacks official confirmation for category 1.",
-    "remaining": "Check full StatGrad FI2510502 form. This is practice."
+    "remaining": "Check full StatGrad ФИ2510502 form. This is practice."
   },
   {
     "id": "25392",
@@ -3309,7 +3309,7 @@
     "id": "178370",
     "section": "07",
     "index": 37,
-    "description": "Board 6m, limiting hanging mass",
+    "description": "Board of mass 6m, maximum hanging mass",
     "node_id": "178307",
     "node": "Нить тянет верхний груз",
     "role": "practice",
@@ -3356,10 +3356,10 @@
         "as_reported": "Источник: СтатГрад: Тренировочная работа по физике 17.04.2026, вариант ФИ2510502"
       }
     ],
-    "differences": "FI2510501 dated 17.04.2026 gives 6m and 3m, m=2 kg, 0.2, find m₃. In 0502 friction is unknown.",
+    "differences": "ФИ2510501 dated 17.04.2026 gives 6m and 3m, m=2 kg, 0.2, find m₃. Paper 0502 asks for the minimum coefficient of friction between load and board.",
     "recommended_category": 2,
     "reason": "Secondary publication. This exact statement lacks official confirmation for category 1.",
-    "remaining": "Find original practice form FI2510501."
+    "remaining": "Find original practice form ФИ2510501."
   },
   {
     "id": "166022",
@@ -3884,7 +3884,7 @@
         "relation": "model"
       },
       {
-        "title": "Reshu EGE · Type D2 B2",
+        "title": "Reshu EGE · Type Д2 B2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=10700",
         "official": false,
         "year": null,
@@ -3937,7 +3937,7 @@
     "confidence": "medium",
     "evidence": [
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=8878",
         "official": false,
         "year": null,
@@ -3957,10 +3957,10 @@
         "relation": "match"
       }
     ],
-    "differences": "μ=0.35, tan α=0.15, same speed, find distance ratio. D29 omits the new justification that #25728 includes. No source date.",
+    "differences": "μ=0.35, tan α=0.15, same speed, find distance ratio. Д29 omits the new justification that #25728 includes. No source date.",
     "recommended_category": 2,
     "reason": "Secondary publication. This exact statement lacks official confirmation for category 1.",
-    "remaining": "Find original C2 and revision date."
+    "remaining": "Find original С2 and revision date."
   },
   {
     "id": "168120",
@@ -4000,7 +4000,7 @@
     "confidence": "medium",
     "evidence": [
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=8878",
         "official": false,
         "year": null,
@@ -4308,7 +4308,7 @@
         "relation": "model"
       }
     ],
-    "differences": "FI24101 #26 and #37 also have horizontal force but use a smooth wedge and ask for force on wall. Here surface rough, find body acceleration.",
+    "differences": "ФИ24101 #26 and #37 also have horizontal force but use a smooth wedge and ask for the force exerted by the wedge on the wall. Here surface rough, find body acceleration.",
     "recommended_category": 2,
     "reason": "A shared model alone cannot justify promotion.",
     "remaining": "Seek symbolic version with m, F, μ, α."
@@ -4361,7 +4361,7 @@
         "relation": "numbers"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=9239",
         "official": false,
         "year": null,
@@ -4381,7 +4381,7 @@
     "id": "168122",
     "section": "08",
     "index": 13,
-    "description": "Transverse motion at 4.8 N, find μ",
+    "description": "Transverse motion at 4.8 N, find the coefficient of friction μ",
     "node_id": "18313",
     "node": "Сила вдоль нижнего ребра",
     "role": "practice",
@@ -4575,7 +4575,7 @@
         "relation": "numbers"
       }
     ],
-    "differences": "At M=1 kg and 30°, sample C2 and paper 058 #29 also ask for maximum m but use μ=0.3. Sample requires a drawing. #160101 asks for minimum.",
+    "differences": "At M=1 kg and 30°, sample С2 and paper 058 #29 also ask for maximum m but use μ=0.3. Sample requires a drawing. #160101 asks for minimum.",
     "recommended_category": 2,
     "reason": "Data changed. FIPI has yet to independently confirm this variant.",
     "remaining": "Check parallel 0.2 version. Strong candidate if numerical variants qualify."
@@ -4584,7 +4584,7 @@
     "id": "87048",
     "section": "08",
     "index": 19,
-    "description": "Descending 1.5 kg load, find friction",
+    "description": "Descending 1.5 kg load, find the coefficient of friction μ between block and slope",
     "node_id": "87048",
     "node": "Наклонная + висящий груз",
     "role": "main",
@@ -4625,7 +4625,7 @@
         "relation": "model"
       }
     ],
-    "differences": "At 30° given 0.5 and 1.5 kg, a=6 m/s². StatGrad FI2410101 uses 0.1 and 0.15 kg and asks for speed after 2 s given μ. Sample covers limiting equilibrium.",
+    "differences": "At 30° given 0.5 and 1.5 kg, a=6 m/s². StatGrad ФИ2410101 uses 0.1 and 0.15 kg and asks for speed after 2 s given μ. Sample covers limiting equilibrium.",
     "recommended_category": 2,
     "reason": "Keep for practice in the broader set pending a source.",
     "remaining": "Seek 6 m/s² and 1.5 kg together with unknown μ."
@@ -4851,7 +4851,7 @@
     "id": "168123",
     "section": "08",
     "index": 28,
-    "description": "At rest on wedge at 0.17 m/s², minimum μ",
+    "description": "Rest on a wedge accelerating at 0.17 m/s², minimum coefficient of friction μ",
     "node_id": "47411",
     "node": "Тело на ускоряющемся клине",
     "role": "practice",
@@ -5075,7 +5075,7 @@
         "relation": "match"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=23316",
         "official": false,
         "year": null,
@@ -5085,7 +5085,7 @@
         "relation": "match"
       }
     ],
-    "differences": "Three masses 3, 2, 2 kg, two pulleys, two strings, same question. #23316 is D29 and #25719 requires justification. Undated.",
+    "differences": "Three masses 3, 2, 2 kg, two pulleys, two strings, same question. #23316 is Д29 and #25719 requires justification. Undated.",
     "recommended_category": 2,
     "reason": "Secondary publication. This exact statement lacks official confirmation for category 1.",
     "remaining": "Find exam paper or edition for both versions."
@@ -5173,7 +5173,7 @@
     "confidence": "low",
     "evidence": [
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=9010",
         "official": false,
         "year": null,
@@ -5236,7 +5236,7 @@
     "confidence": "medium",
     "evidence": [
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=7805",
         "official": false,
         "year": null,
@@ -5246,7 +5246,7 @@
         "relation": "match"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=25718",
         "official": false,
         "year": null,
@@ -5256,16 +5256,16 @@
         "relation": "match"
       }
     ],
-    "differences": "Two D29 cards match diagram and question about M. #25718 requires justification like the map. Both IDs belong to one site.",
+    "differences": "Two Д29 cards match diagram and question about M. #25718 requires justification like the map. Both IDs belong to one site.",
     "recommended_category": 2,
     "reason": "Secondary publication. This exact statement lacks official confirmation for category 1.",
-    "remaining": "Check printed C2 and edition."
+    "remaining": "Check printed С2 and edition."
   },
   {
     "id": "19909",
     "section": "09",
     "index": 11,
-    "description": "Movable pulley, table friction",
+    "description": "Movable pulley, find the coefficient of friction μ between body and table",
     "node_id": "19909",
     "node": "Подвижный блок + трение",
     "role": "main",
@@ -5299,7 +5299,7 @@
     "confidence": "medium",
     "evidence": [
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=25715",
         "official": false,
         "year": null,
@@ -5329,10 +5329,10 @@
         "relation": "numbers"
       }
     ],
-    "differences": "Map gives 1 and 3 kg, 2 m/s². #25715 gives 2 and 2.5 kg, 2 m/s². Two collections give 3 and 2 kg, 1 m/s². All ask for μ.",
+    "differences": "Map gives 1 and 3 kg, 2 m/s². #25715 gives 2 and 2.5 kg, 2 m/s². Two collections give 3 and 2 kg, 1 m/s². All ask for the coefficient of friction μ.",
     "recommended_category": 2,
     "reason": "Data changed. FIPI has yet to independently confirm this variant.",
-    "remaining": "Seek map’s numerical triple in C2 papers."
+    "remaining": "Seek map’s numerical triple in С2 papers."
   },
   {
     "id": "60888",
@@ -5422,7 +5422,7 @@
     "confidence": "medium",
     "evidence": [
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=6837",
         "official": false,
         "year": null,
@@ -5432,7 +5432,7 @@
         "relation": "match"
       },
       {
-        "title": "Reshu EGE · Type D30 C7",
+        "title": "Reshu EGE · Type Д30 C7",
         "url": "https://phys-ege.sdamgia.ru/problem?id=25716",
         "official": false,
         "year": null,
@@ -5442,7 +5442,7 @@
         "relation": "match"
       }
     ],
-    "differences": "1 and 11 kg, 0.25, attachment to right pulley axle and unknown a₁ match. #6837 is D29 and #25716 D30 with justification.",
+    "differences": "1 and 11 kg, 0.25, attachment to right pulley axle and unknown a₁ match. #6837 is Д29 and #25716 Д30 with justification.",
     "recommended_category": 2,
     "reason": "Secondary publication. This exact statement lacks official confirmation for category 1.",
     "remaining": "Check primary publication and year."
@@ -5485,7 +5485,7 @@
     "confidence": "high",
     "evidence": [
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=10962",
         "official": false,
         "year": null,
@@ -5495,7 +5495,7 @@
         "relation": "wrong link"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=11003",
         "official": false,
         "year": null,
@@ -5505,7 +5505,7 @@
         "relation": "match"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=25741",
         "official": false,
         "year": null,
@@ -5515,7 +5515,7 @@
         "relation": "prototype"
       }
     ],
-    "differences": "#10962 and #25741 ask about m₃. With the same 1, 3, 0.5 kg and beam symmetry, #11003 asks about m₁. Diagrams match. All three D29.",
+    "differences": "#10962 and #25741 ask about m₃. With the same 1, 3, 0.5 kg and beam symmetry, #11003 asks about m₁. Diagrams match. All three Д29.",
     "recommended_category": 2,
     "reason": "Correct the link or label. Primary exam document unidentified.",
     "remaining": "Agree on link replacement. Check Yandex T3838 separately."
@@ -5544,7 +5544,7 @@
     "confidence": "low",
     "evidence": [
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=25706",
         "official": false,
         "year": null,
@@ -5617,7 +5617,7 @@
         "relation": "match"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=4107",
         "official": false,
         "year": null,
@@ -5627,7 +5627,7 @@
         "relation": "match"
       },
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=25706",
         "official": false,
         "year": null,
@@ -5637,7 +5637,7 @@
         "relation": "match"
       }
     ],
-    "differences": "0.5 and 2 kg, 4 N downward, two fixed pulleys and one movable. Archive and both D29 cards match question. Justification requirements vary.",
+    "differences": "0.5 and 2 kg, 4 N downward, two fixed pulleys and one movable. Archive and both Д29 cards match question. Justification requirements vary.",
     "recommended_category": 2,
     "reason": "Secondary publication. This exact statement lacks official confirmation for category 1.",
     "remaining": "Check printed source #33."
@@ -5984,7 +5984,7 @@
     "id": "126094",
     "section": "08",
     "index": 1,
-    "description": "Stationary prism on rough table",
+    "description": "Friction force between stationary prism and rough table",
     "node_id": null,
     "node": null,
     "role": "excluded",
@@ -6014,7 +6014,7 @@
         "relation": "match"
       }
     ],
-    "differences": "Worksheet has same symbolic data, sliding block and stationary prism. Find friction between prism and table.",
+    "differences": "Worksheet has same symbolic data, sliding block and stationary prism. Find the friction force between prism and table.",
     "recommended_category": 3,
     "reason": "A reprint supports exclusion. Check the original set.",
     "remaining": "Check 1995 paper number and figure."
@@ -6023,7 +6023,7 @@
     "id": "86862",
     "section": "08",
     "index": 2,
-    "description": "Friction under prism, 5 kg block",
+    "description": "Friction force between prism and table with a 5 kg block",
     "node_id": null,
     "node": null,
     "role": "excluded",
@@ -6062,7 +6062,7 @@
     "id": "84096",
     "section": "08",
     "index": 11,
-    "description": "Puck under 5 N, wedge force on wall",
+    "description": "Puck pushed with 5 N, find the force exerted by the wedge on the wall",
     "node_id": null,
     "node": null,
     "role": "excluded",
@@ -6102,7 +6102,7 @@
         "relation": "prototype"
       }
     ],
-    "differences": "FI24101 matches full question with justification, m=0.1 kg, 5 N, 30°, smooth wall on right. Yakovlev’s MIPT version is only a symbolic prototype. Exact early collection match weighs more for selection but paper authenticity remains unproven.",
+    "differences": "ФИ24101 matches full question with justification, m=0.1 kg, 5 N, 30°, smooth wall on right. Yakovlev’s MIPT version is only a symbolic prototype. Exact early collection match weighs more for selection but paper authenticity remains unproven.",
     "recommended_category": 2,
     "reason": "Consider reinstating for practice. An exam collection matches exactly but evidence for category 1 is limited.",
     "remaining": "Agree on return to 2 and check original 02.04.2024. Do not claim confirmed exam use."
@@ -6204,7 +6204,7 @@
     "id": "27621",
     "section": "08",
     "index": 30,
-    "description": "Accelerating prism, onset of motion of 2m",
+    "description": "Accelerating prism, onset of leftward sliding of the block of mass 2m",
     "node_id": null,
     "node": null,
     "role": "excluded",
@@ -6434,7 +6434,7 @@
     "id": "146325",
     "section": "08",
     "index": 35,
-    "description": "Wedge at wall, pressure at 6 m/s²",
+    "description": "Force exerted by the wedge on the wall as the block accelerates at 6 m/s²",
     "node_id": null,
     "node": null,
     "role": "excluded",
@@ -6479,7 +6479,7 @@
         "relation": "model"
       }
     ],
-    "differences": "Find pressure as 0.1 kg slides freely down. Both analogues push the body up. Neither confirms the 2007 entrance test, which predates both MSU collections’ coverage.",
+    "differences": "Find the force exerted by the wedge on the wall as a 0.1 kg block slides down without friction. Both analogues push the body up. Neither confirms the 2007 entrance test, which predates both MSU collections’ coverage.",
     "recommended_category": 3,
     "reason": "Verify the grounds for exclusion. Retain the decision pending teacher review.",
     "remaining": "Seek 2007 entrance papers and test name. Do not automatically reverse exclusion."
@@ -6488,7 +6488,7 @@
     "id": "146328",
     "section": "08",
     "index": 36,
-    "description": "Two slopes, ascent of 2m",
+    "description": "Two slopes, minimum acceleration for the block of mass 2m to move up BD",
     "node_id": null,
     "node": null,
     "role": "excluded",
@@ -6576,7 +6576,7 @@
     "id": "146331",
     "section": "08",
     "index": 38,
-    "description": "Blocks m and 4m on slope, minimum friction",
+    "description": "Blocks of masses m and 4m on a slope, minimum coefficient of friction k between them",
     "node_id": null,
     "node": null,
     "role": "excluded",
@@ -6611,7 +6611,7 @@
         "relation": "match"
       }
     ],
-    "differences": "Source has same smooth 30° plane, friction between blocks and rest condition. No substantive difference found.",
+    "differences": "The source also asks for the minimum coefficient of friction k that keeps the blocks at rest on a smooth 30° plane. No substantive difference found.",
     "recommended_category": 3,
     "reason": "A reprint supports exclusion. Check the original set.",
     "remaining": "Find original MIPT 1998 paper."
@@ -6999,7 +6999,7 @@
         "relation": "prototype"
       }
     ],
-    "differences": "MSU gives both masses and asks for a₁. Here a₁=0.2 m/s², find m₁/m₂. Angle and friction match. Register already flags variant.",
+    "differences": "MSU gives both masses and asks for a₁. Here a₁=0.2 m/s², find m₁/m₂. Angle and coefficient of friction match. Register already flags variant.",
     "recommended_category": 3,
     "reason": "Verify the grounds for exclusion. Retain the decision pending teacher review.",
     "remaining": "Trace inverse problem and check whether exclusion covers adaptations."
@@ -7092,7 +7092,7 @@
     "confidence": "medium",
     "evidence": [
       {
-        "title": "Reshu EGE · Type D29 C2",
+        "title": "Reshu EGE · Type Д29 C2",
         "url": "https://phys-ege.sdamgia.ru/problem?id=4402",
         "official": false,
         "year": null,
@@ -7102,7 +7102,7 @@
         "relation": "match"
       }
     ],
-    "differences": "D29 also gives 10 t, mechanical advantage 5 and α=0.1. Adds slipway introduction. Despite bank’s dynamics heading, quasistatic balance suffices and acceleration is never requested.",
+    "differences": "Д29 also gives 10 t, mechanical advantage 5 and α=0.1. Adds slipway introduction. Despite bank’s dynamics heading, quasistatic balance suffices and acceleration is never requested.",
     "recommended_category": 3,
     "reason": "Statics. Keep outside dynamics regardless of archive heading.",
     "remaining": "Keep outside dynamics. Consider separately for statics."
