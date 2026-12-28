@@ -1,27 +1,29 @@
 # Состояние проекта
 
-Правила языка проверены 28.12.2026 относительно `main` на `58540f62`. См. [инструкции](AGENTS.md).
+Инструкции на 28.12.2026 сверены с `64178ab6`. См. [правила проекта](AGENTS.md). Сведения о содержании ниже сохраняют даты исходных проверок.
 
-Current as of 2026-12-26, Statics 22 and Dynamics 26 checked against `01b3ecf` on `main`. Statics 26 follows the 2026-12-04 summary.
+На 26.12.2026 статика № 22 и динамика № 26 сверены с `01b3ecf` в `main`. По статике № 26 актуальна сводка от 04.12.2026.
 
-## Workstreams
+<a id="workstreams"></a>
+## Направления
 
-| Workstream | Status | Next step | Details |
-| --- | --- | --- | --- |
-| Statics 22 | awaiting decision | Choose fixes for four disputed problems and a source confirmation criterion. | [Review](docs/statics-22/SUMMARY.md) |
-| Dynamics 26 | awaiting decision | Agree on the category 1 criterion and 21 selection proposals. | [Audit of 119 problems](docs/dynamics-26/README.md) |
-| Statics 26 | awaiting external input | Obtain the separate problem bank PDF before taking inventory. | [Next steps](docs/statics-26.md#next-steps) |
+| Карта | Статус | Следующий шаг |
+| --- | --- | --- |
+| Статика № 22 | `awaiting decision` | Выбрать исправления для четырёх спорных задач и критерий подтверждения источника. [Ревизия](docs/statics-22/SUMMARY.md) |
+| Динамика № 26 | `awaiting decision` | Согласовать критерий категории 1 и 21 предложение по отбору. [Проверка 119 задач](docs/dynamics-26/README.md) |
+| Статика № 26 | `awaiting external input` | До инвентаризации получить отдельный PDF банка задач. [План](docs/statics-26.md#next-steps) |
 
-## Open Git work
+<a id="open-git-work"></a>
+## Незавершённая работа в Git
 
-None.
+По предыдущей сводке нет.
 
-## Awaiting owner decision
+<a id="awaiting-owner-decision"></a>
+## Решения владельца
 
-Statics 22 has [questions for the teacher](docs/statics-22/SUMMARY.md#questions-for-the-teacher). The live map is unchanged.
+Ответить на [вопросы по статике № 22](docs/statics-22/SUMMARY.md#questions-for-the-teacher) и согласовать [критерии, спорные исключения и обозначения по динамике № 26](docs/dynamics-26/README.md#questions-for-the-teacher). Обе опубликованные карты без изменений.
 
-Dynamics 26 needs decisions on [criteria, disputed exclusions and labels](docs/dynamics-26/README.md#questions-for-the-teacher). The live map is unchanged.
+<a id="next-step"></a>
+## Следующий шаг
 
-## Next step
-
-After approval, refine the sources and categories for each Dynamics 26 problem, including practice variants.
+После согласования уточнить источники и категории каждой задачи по динамике № 26, включая тренировочные варианты.
