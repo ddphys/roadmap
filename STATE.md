@@ -1,4 +1,6 @@
-# Project status
+# Состояние проекта
+
+Правила языка проверены 28.12.2026 относительно `main` на `58540f62`. См. [инструкции](AGENTS.md).
 
 Current as of 2026-12-26, Statics 22 and Dynamics 26 checked against `01b3ecf` on `main`. Statics 26 follows the 2026-12-04 summary.
 

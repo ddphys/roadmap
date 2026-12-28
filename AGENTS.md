@@ -1,81 +1,88 @@
-# Physics EGE problem maps agent instructions
+# Карты задач ЕГЭ · инструкции для агентов
 
-<!-- Shared block. Keep identical across repositories. Change everywhere together. -->
-## Scope
+## Язык проекта · RU
 
-Apply these rules to repository file work. For conversation or advice, answer the question. A request for an explanation does not authorize edits.
+Принимайте запросы на любом языке. Ведите проект по-русски. Это правило охватывает инструкции, работу и переписку агентов, исследования, документацию, комментарии к коду, задачи, коммиты, PR и ревью. Владельцу всегда отвечайте по-русски, включая вопросы, согласования, отчёты, HTML и подписи инфографики.
 
-## Start
+Сохраняйте местные названия, адреса и термины в исходном написании даже при поиске. Не переводите их и не заменяйте транслитерацией. Не меняйте цитаты, оригинальные работы и ошибки учеников, пути, команды, идентификаторы, форматы данных и локализацию. Пишите кратко. Сохраняйте смысл, полномочия, условия, исключения, точные значения, источники, неопределённость, проверки и условия остановки.
 
-1. Read `STATE.md` and “This project”.
-2. Read the relevant plan in `docs/` if available.
-3. Preserve others' unfinished changes. Consult `docs/archive/` and extensive history only for specific questions.
+<!-- Общие правила. Синхронизируйте смысл во всех копиях при изменении правил. -->
+<a id="scope"></a>
+## Область действия
 
-## Project status (STATE.md)
+Эти правила относятся к работе с файлами. Если просят совета или объяснения, ответьте без правок.
 
-Always keep a short `STATE.md` at the root, even when idle.
+<a id="start"></a>
+<a id="start-a-task"></a>
+## Начало работы
 
-**At the start**, compare the “Current as of” commit with recent `main` history. Reconcile later changes before relying on the summary. Tell the user if it conflicts with files, branches or PRs.
+1. Прочитайте `STATE.md` и раздел «О проекте».
+2. Найдите план своего направления в `docs/`, если он есть.
+3. Сохраните чужие незавершённые изменения. Обращайтесь к `docs/archive/` и подробной истории только по конкретному вопросу.
 
-**At session end**, if anything changed, update `STATE.md` in the same PR. Refresh “Current as of”. Edit only your workstream's lines to avoid conflicts with parallel PRs.
+<a id="project-status-statemd"></a>
+<a id="project-state"></a>
+## Состояние проекта
 
-- Aim for at most 40 lines. Keep details in the plan. Give only status, next step and a link for each workstream.
-- Use only `in progress`, `awaiting decision`, `awaiting external input` (server, data, access) or `deferred`. Remove completed items. Git and plans retain history.
-- Under “Open Git work”, list open PRs and branches with unmerged work. Omit merged branches.
+Всегда храните краткий `STATE.md` в корне, даже во время паузы. В начале сопоставьте указанную ревизию с последними коммитами `main`. Учтите последующие изменения и сообщите владельцу о расхождениях с файлами, ветками или PR.
 
-## Preferences and constraints
+Если что-либо изменилось, в конце работы обновите дату и ревизию в том же PR. Редактируйте только строки своего направления. Ориентир — до 40 строк. Укажите статус, следующий шаг и ссылку на подробный план. Допустимые статусы — `in progress`, `awaiting decision`, `awaiting external input` (сервер, данные, доступ) и `deferred`. Завершённое удаляйте из сводки, история остаётся в Git и планах. В разделе незавершённой работы перечислите открытые PR и ветки с невлитыми изменениями, исключите влитые.
 
-Save permanent rules only on explicit user instruction. Keep one-off requests within scope. For temporary constraints, name the scope and review trigger. If an old rule materially limits a current choice, show it to the user at decision time and name the excluded option. Record standing owner decisions under “This project” in “Agreements”.
+<a id="preferences-and-constraints"></a>
+## Договорённости и ограничения
 
-## Prevent repeat mistakes
+Закрепляйте постоянные предпочтения только по прямому указанию владельца в таблице «Договорённости» раздела «О проекте». Не расширяйте разовые просьбы. У временных ограничений укажите область и повод для пересмотра. Если прежнее правило существенно сужает выбор, при принятии решения покажите владельцу правило и исключённый вариант.
 
-Check the goal early. A correct explanation may skip a step students need to solve similar problems. Catch that on the first example.
+<a id="prevent-repeat-mistakes"></a>
+<a id="prevent-repeated-mistakes"></a>
+<a id="prevent-recurring-mistakes"></a>
+## Предотвращение повторных ошибок
 
-For repeatable mistakes, find and change the cause, whether method, sequence, wording, diagram or code. Record the lesson where it will help next time. Refine ineffective rules. One-off fixes need no new rule.
+На первом примере проверьте цель. Даже верное объяснение может пропустить шаг, нужный для самостоятельного решения похожей задачи. Если ошибка повторяема, исправьте её причину в методе, порядке объяснения, условии, рисунке или коде. Запишите вывод там, где он пригодится. Уточните неработающее правило. Для разового исправления новое правило не нужно.
 
-## Git, checks and merges
+<a id="git-checks-and-merging"></a>
+<a id="git-checks-and-merges"></a>
+## Git, проверки и слияние
 
-- Branch from current `main`, commit and open a PR into `main`. Never push directly to `main`.
-- Always open the PR yourself without waiting for a separate request. The owner has authorized this.
-- For code or data, run the checks in “This project”. For docs only, check changed links and run `git diff --check`.
-- Merge your own PR once checks pass, including CI where available. This includes AI instructions (`AGENTS.md`, `CLAUDE.md`, `docs/prompts/`).
-- Only the owner may merge changes to owner decisions in “Agreements” unless the owner specifically commissioned the change. Otherwise leave the PR open and report it. Follow project-specific merge limits below.
-- Report if merging publishes the site.
-- Distinguish saved files, commits and GitHub changes (branch or `main`). If you cannot write files, provide text for manual transfer.
+- Создайте ветку от актуальной `main`, сделайте коммит и самостоятельно откройте PR в `main`. Владелец разрешил это заранее. Не отправляйте изменения напрямую в `main`.
+- Для кода и данных выполните проверки раздела «О проекте». Для документации проверьте изменённые ссылки и выполните `git diff --check`.
+- После успешных проверок, включая настроенный CI, самостоятельно влейте свой PR. Это касается и `AGENTS.md`, `CLAUDE.md`, `docs/prompts/`. Учитывайте исключения ниже.
+- Если владелец не поручил конкретную правку своего решения из «Договорённостей», влить её может только он. Оставьте такой PR открытым и сообщите о нём. Учитывайте ограничения проекта ниже.
+- Сообщите, если слияние публикует сайт. Различайте сохранённые файлы, локальные коммиты и изменения на GitHub в ветке или `main`. Если запись файлов недоступна, дайте текст для переноса.
 
-## Personal data
+<a id="personal-data"></a>
+## Личные данные
 
-Never put student names, answers, photos or secrets in files, commits or PRs.
+Не помещайте в файлы, коммиты и PR имена учеников, их ответы, фотографии и секреты.
 
-## Files
+<a id="files"></a>
+## Файлы
 
-Git history is permanent.
+Git хранит историю коммитов. Пишите материалы в Markdown, схемы и графики делайте в SVG или кодом. Сжимайте фотографии до 300 КБ. PDF, сканы, видео и другие крупные файлы храните на Google Диске владельца, в Git добавляйте только ссылки. Генерируйте производные файлы из исходников и не коммитьте их. Исключение — перечисленные в разделе «О проекте» страницы, публикуемые прямо из репозитория. Не перемещайте крупные файлы и не удаляйте их из истории без решения владельца.
 
-- Store material as Markdown and diagrams and graphs as SVG or code.
-- Compress photos to at most 300 KB before adding them.
-- Keep PDFs, scans, videos and other large files on the owner's Google Drive. Commit links only.
-- Build outputs such as PDFs from source. Commit generated pages only when “This project” identifies them as published directly from the repository.
-- Never move existing large files or purge them from history without an owner decision.
+<a id="commands"></a>
+## Команды
 
-## Commands
+Команды доступны любому ИИ-помощнику. Если он не прочитал инструкции автоматически, попросите открыть `AGENTS.md` на GitHub. Сохраняйте прежние варианты команд.
 
-These commands work with any AI assistant. If it does not read instructions automatically, ask it to open `AGENTS.md` on GitHub. Original command aliases remain valid.
+- **Ревизия проекта** (`Project review`, `Review project`) — проведите [ревизию](docs/prompts/project-review.md).
+- **Передача контекста** (`Hand off context`, `Send context`) — выполните раздел отправки в [инструкции](docs/prompts/handoff.md).
+- **Принять контекст** (`Accept context`) — выполните раздел получения в [той же инструкции](docs/prompts/handoff.md).
+<!-- Конец общих правил -->
 
-- **Project review** (`Ревизия проекта`) — run a [project review](docs/prompts/project-review.md).
-- **Send context** (`Передача контекста`) — use “Send context” in the [handoff guide](docs/prompts/handoff.md).
-- **Accept context** (`Принять контекст`) — use “Accept context” in the [same guide](docs/prompts/handoff.md).
-<!-- End shared block -->
+<a id="this-project"></a>
+<a id="about-this-project"></a>
+## О проекте
 
-## This project
+[Каталог карт](https://ddphys-roadmap.beautifulflair1.chatgpt.site) помогает планировать уроки. Каждая карта — самостоятельная страница на HTML, CSS и JavaScript.
 
-The [map catalog](https://ddphys-roadmap.beautifulflair1.chatgpt.site) supports lesson planning. Maps are standalone HTML, CSS and JavaScript pages.
+Запустите `python -m http.server 8000` из корня. При изменениях кода или данных откройте каталог и изменённые страницы по [ссылкам из README](README.md), проверьте навигацию в браузере и выполните проверки из плана соответствующей карты.
 
-Run `python -m http.server 8000` from the root. For code or data changes, open the catalog and affected pages via the [README links](README.md), test navigation in a browser and run the checks in the relevant map plan.
+<a id="agreements"></a>
+### Договорённости
 
-### Agreements
-
-| Rule | Scope | Review trigger |
+| Правило | Где действует | Пересмотр |
 | --- | --- | --- |
-| Obtain the teacher’s agreement before changing selection, branch contents or learning materials. | Maps, problem statements, sources and classification. | When the teacher agrees. |
+| Перед изменением отбора задач, состава ветвей или учебных материалов получите согласие преподавателя. | Карты, условия, источники и классификация | По согласованию с преподавателем |
 
-Map plans cover [Statics 22](docs/statics-22.md), [Dynamics 26](docs/dynamics-26.md) and [Statics 26](docs/statics-26.md).
+Планы карт — [Статика № 22](docs/statics-22.md), [Динамика № 26](docs/dynamics-26.md) и [Статика № 26](docs/statics-26.md).
