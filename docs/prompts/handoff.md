@@ -1,16 +1,24 @@
-# Session handoff
+# Передача контекста
 
-## Send context
+<a id="send"></a>
+<a id="sending"></a>
+<a id="send-context"></a>
+<a id="hand-off"></a>
+## Отправка
 
-1. Follow `AGENTS.md` to update “Current as of”, your workstream, “Open Git work” and “Next step” in `STATE.md`. For unresolved issues, say where you got stuck, what changed and how to tell if it helped.
-2. Commit and push to the working branch. Verify the commit on GitHub. List unpushed local changes and explain how to transfer them.
-3. End with this message for the next chat. If the GitHub write failed, include the full summary in the message.
+1. По правилам `AGENTS.md` обновите в `STATE.md` дату и ревизию, своё направление, незавершённую работу в Git и следующий шаг. Если застряли, укажите где, что изменили и как проверить результат.
+2. Сделайте коммит, отправьте рабочую ветку и проверьте коммит на GitHub. Перечислите оставшиеся локальные изменения и способ их передачи.
+3. Завершите сообщением для нового чата. Если запись на GitHub не удалась, включите в сообщение всю сводку.
 
-   > Accept context. Repository `<owner/repo>`, branch `<branch>`, STATE.md at `<link>`. Next, `<action>`.
+   > Принять контекст. Репозиторий `<owner/repo>`, ветка `<branch>`, файл STATE.md по ссылке `<link>`. Следующий шаг — `<action>`.
 
-## Accept context
+<a id="receive"></a>
+<a id="receiving"></a>
+<a id="accept-context"></a>
+<a id="accept"></a>
+## Получение
 
-1. Read `AGENTS.md` and `STATE.md` on the specified branch.
-2. Check “Current as of” against Git history and verify branches and PRs in “Open Git work”.
-3. Say whether work can resume at “Next step”, what changed since handoff and which file, edit or check is missing.
-4. Resume only when the user asks. First confirm what is done and what remains uncertain.
+1. Прочитайте `AGENTS.md` и `STATE.md` в указанной ветке.
+2. Сверьте ревизию с историей Git, проверьте перечисленные незавершённые ветки и PR.
+3. Сообщите, можно ли продолжать с указанного шага, что изменилось после передачи и каких файлов, правок или проверок не хватает.
+4. Продолжайте только по просьбе пользователя. Сначала подтвердите, что сделано и что остаётся под вопросом.
